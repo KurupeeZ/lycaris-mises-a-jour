@@ -1,7 +1,7 @@
 {
- "version": "1.1.8",
- "date": "2026-12-12 04:14",
- "nouveautes": "- Onze formes Lycaris redessinées et animées : Nostenfer, Arbok « Naga », Simiabraz, Métalosse, Migalarque, Ronflex « Yokozuna », Luxray, Dracaufeu « Aurore blanche », Mushana, Dodrio et Léviator « Noir et or ».\n- Méga-Ronflex revient avec la Ronflexite ! Nouveaux looks pour Méga-Dracaufeu Y et Méga-Léviator.\n- Deux nouveaux Pokémon : Manglame (évolution de Mangriff au N.40) et Vipérion (évolution de Séviper au N.40).\n- Nouveaux cris pour les nouveaux Pokémon et les Méga-Évolutions ajoutées.\n- Les formes Lycaris apprennent des attaques de leurs nouveaux types. Chenipan évolue au N.7 et Chrysacier au N.10.\n- Les dresseurs ont des Pokémon évolués quand ils ont le niveau, et Brock, Erika, Surge, Misty et le rival Azul ont des équipes revues.",
+ "version": "1.1.9",
+ "date": "2026-12-12 13:46",
+ "nouveautes": "",
  "encodage": "base64",
  "fichiers": [
   {
@@ -667,8 +667,8 @@
   {
    "chemin": "Data/species.dat",
    "taille": 1321823,
-   "crc": 1698841274,
-   "crc32": "654242ba"
+   "crc": 1250607400,
+   "crc32": "4a8ac128"
   },
   {
    "chemin": "Data/species_metrics.dat",
@@ -684,9 +684,9 @@
   },
   {
    "chemin": "Data/trainers.dat",
-   "taille": 186523,
-   "crc": 1980616906,
-   "crc32": "760dd0ca"
+   "taille": 186334,
+   "crc": 1970335970,
+   "crc32": "7570f0e2"
   },
   {
    "chemin": "Graphics/Animations/a_la_queue_moderne.png",
@@ -14556,9 +14556,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 9343,
-   "crc": 1260861032,
-   "crc32": "4b273668"
+   "taille": 9646,
+   "crc": 3877647250,
+   "crc32": "e7203392"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -14599,8 +14599,8 @@
   {
    "chemin": "PBS/pokemon.txt",
    "taille": 1591178,
-   "crc": 707756867,
-   "crc32": "2a2f8343"
+   "crc": 3326794109,
+   "crc32": "c64ad97d"
   },
   {
    "chemin": "PBS/pokemon_forms.txt",
@@ -14658,9 +14658,9 @@
   },
   {
    "chemin": "PBS/trainers.txt",
-   "taille": 243792,
-   "crc": 2285743333,
-   "crc32": "883dace5"
+   "taille": 244097,
+   "crc": 701387346,
+   "crc32": "29ce5252"
   },
   {
    "chemin": "Plugins/999_AWN_Correctifs FR 01/001_Correctifs_FR_01.rb",
