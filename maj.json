@@ -1,7 +1,7 @@
 {
- "version": "1.1.12",
- "date": "2026-12-12 17:55",
- "nouveautes": "- Combat en ligne : le jeu ne se ferme plus si la connexion échoue, il affiche l'erreur",
+ "version": "1.1.13",
+ "date": "2026-12-12 18:57",
+ "nouveautes": "",
  "encodage": "base64",
  "fichiers": [
   {
@@ -600,9 +600,9 @@
   },
   {
    "chemin": "Data/PluginScripts.rxdata",
-   "taille": 1252686,
-   "crc": 485947553,
-   "crc32": "1cf6f8a1"
+   "taille": 1253115,
+   "crc": 2228524022,
+   "crc32": "84d493f6"
   },
   {
    "chemin": "Data/Scripts.rxdata",
@@ -14556,9 +14556,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 10444,
-   "crc": 4103130641,
-   "crc32": "f490ce11"
+   "taille": 10572,
+   "crc": 952798959,
+   "crc32": "38ca8eef"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -14688,9 +14688,9 @@
   },
   {
    "chemin": "Plugins/Cable Club/[001] Cable Club Client/006_CableClub_UI.rb",
-   "taille": 62214,
-   "crc": 2139570947,
-   "crc32": "7f874303"
+   "taille": 63692,
+   "crc": 3831968988,
+   "crc32": "e46734dc"
   },
   {
    "chemin": "Plugins/Challenge Modes/002_Rule Select.rb",
