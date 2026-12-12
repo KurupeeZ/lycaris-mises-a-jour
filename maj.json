@@ -1,7 +1,7 @@
 {
- "version": "1.1.10",
- "date": "2026-12-12 17:38",
- "nouveautes": "- Combat en ligne : le code de la salle se tape sur un pavé de chiffres dans le jeu, plus besoin du clavier du téléphone",
+ "version": "1.1.11",
+ "date": "2026-12-12 17:48",
+ "nouveautes": "- Combat en ligne : si la connexion échoue, le jeu dit maintenant pourquoi au lieu d'afficher le message de fin",
  "encodage": "base64",
  "fichiers": [
   {
@@ -600,9 +600,9 @@
   },
   {
    "chemin": "Data/PluginScripts.rxdata",
-   "taille": 1252122,
-   "crc": 3703873589,
-   "crc32": "dcc4a035"
+   "taille": 1252434,
+   "crc": 3665339094,
+   "crc32": "da78a2d6"
   },
   {
    "chemin": "Data/Scripts.rxdata",
@@ -14556,9 +14556,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 10079,
-   "crc": 3230550909,
-   "crc32": "c08e4b7d"
+   "taille": 10266,
+   "crc": 2690690694,
+   "crc32": "a060ae86"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -14681,10 +14681,16 @@
    "crc32": "513e6cd5"
   },
   {
+   "chemin": "Plugins/Cable Club/[001] Cable Club Client/001_Connection_Communication.rb",
+   "taille": 5748,
+   "crc": 395011295,
+   "crc32": "178b64df"
+  },
+  {
    "chemin": "Plugins/Cable Club/[001] Cable Club Client/006_CableClub_UI.rb",
-   "taille": 61264,
-   "crc": 2197114526,
-   "crc32": "82f54e9e"
+   "taille": 61680,
+   "crc": 1322471307,
+   "crc32": "4ed34f8b"
   },
   {
    "chemin": "Plugins/Challenge Modes/002_Rule Select.rb",
