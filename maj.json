@@ -1,7 +1,7 @@
 {
- "version": "1.1.7",
- "date": "2026-11-19 19:45",
- "nouveautes": "- Nouvelle quête : le réveil des Regis dans une salle cachée du Tunnel Roche !\n- Jessie et James reviennent au port de Carmin (sous-marin) et sur la Route 23 (montgolfière).\n- Devise mieux mise en scène, nouveau VS style animé et musique de fuite.\n- Sons de la tempête de sable et de la grêle moins forts.",
+ "version": "1.1.8",
+ "date": "2026-12-12 04:14",
+ "nouveautes": "- Onze formes Lycaris redessinées et animées : Nostenfer, Arbok « Naga », Simiabraz, Métalosse, Migalarque, Ronflex « Yokozuna », Luxray, Dracaufeu « Aurore blanche », Mushana, Dodrio et Léviator « Noir et or ».\n- Méga-Ronflex revient avec la Ronflexite ! Nouveaux looks pour Méga-Dracaufeu Y et Méga-Léviator.\n- Deux nouveaux Pokémon : Manglame (évolution de Mangriff au N.40) et Vipérion (évolution de Séviper au N.40).\n- Nouveaux cris pour les nouveaux Pokémon et les Méga-Évolutions ajoutées.\n- Les formes Lycaris apprennent des attaques de leurs nouveaux types. Chenipan évolue au N.7 et Chrysacier au N.10.\n- Les dresseurs ont des Pokémon évolués quand ils ont le niveau, et Brock, Erika, Surge, Misty et le rival Azul ont des équipes revues.",
  "encodage": "base64",
  "fichiers": [
   {
@@ -53,22 +53,130 @@
    "crc32": "3706819c"
   },
   {
+   "chemin": "Audio/SE/Anim/GEN5- Fire Blast.ogg",
+   "taille": 81991,
+   "crc": 3618442544,
+   "crc32": "d7ad0d30"
+  },
+  {
+   "chemin": "Audio/SE/Anim/GEN5- Flamethrower.ogg",
+   "taille": 76765,
+   "crc": 3461861004,
+   "crc32": "ce57ce8c"
+  },
+  {
+   "chemin": "Audio/SE/Anim/GEN5- Heat Wave.ogg",
+   "taille": 67496,
+   "crc": 1989391919,
+   "crc32": "7693b62f"
+  },
+  {
+   "chemin": "Audio/SE/Anim/GEN5- Overheat.ogg",
+   "taille": 42328,
+   "crc": 2999907750,
+   "crc32": "b2cef5a6"
+  },
+  {
+   "chemin": "Audio/SE/Cries/CEFIREON.ogg",
+   "taille": 13540,
+   "crc": 777027149,
+   "crc32": "2e507e4d"
+  },
+  {
+   "chemin": "Audio/SE/Cries/EMPOLEON_101.ogg",
+   "taille": 18323,
+   "crc": 2084860308,
+   "crc32": "7c447194"
+  },
+  {
+   "chemin": "Audio/SE/Cries/HONCHKROW_101.ogg",
+   "taille": 15040,
+   "crc": 1771003468,
+   "crc32": "698f5e4c"
+  },
+  {
+   "chemin": "Audio/SE/Cries/INFERNAPE_101.ogg",
+   "taille": 17434,
+   "crc": 3138976869,
+   "crc32": "bb18fc65"
+  },
+  {
+   "chemin": "Audio/SE/Cries/KRICKETUNE_101.ogg",
+   "taille": 19594,
+   "crc": 2381503294,
+   "crc32": "8df2db3e"
+  },
+  {
+   "chemin": "Audio/SE/Cries/MANGLAME.ogg",
+   "taille": 13602,
+   "crc": 3231268574,
+   "crc32": "c0993ede"
+  },
+  {
    "chemin": "Audio/SE/Cries/MIGALARQUE.ogg",
-   "taille": 10014,
-   "crc": 1328036372,
-   "crc32": "4f283a14"
+   "taille": 16616,
+   "crc": 2934151789,
+   "crc32": "aee39a6d"
+  },
+  {
+   "chemin": "Audio/SE/Cries/PURUGLY_101.ogg",
+   "taille": 14946,
+   "crc": 3385760352,
+   "crc32": "c9ce9a60"
+  },
+  {
+   "chemin": "Audio/SE/Cries/ROYALEON.wav",
+   "taille": 93468,
+   "crc": 670897830,
+   "crc32": "27fd16a6"
+  },
+  {
+   "chemin": "Audio/SE/Cries/SKUNTANK_101.ogg",
+   "taille": 16813,
+   "crc": 4285454413,
+   "crc32": "ff6ed84d"
+  },
+  {
+   "chemin": "Audio/SE/Cries/SNORLAX_1.ogg",
+   "taille": 14890,
+   "crc": 2622632115,
+   "crc32": "9c5230b3"
+  },
+  {
+   "chemin": "Audio/SE/Cries/SNORLAX_101.ogg",
+   "taille": 14890,
+   "crc": 2622632115,
+   "crc32": "9c5230b3"
   },
   {
    "chemin": "Audio/SE/Cries/SPECTRALI.ogg",
-   "taille": 10281,
-   "crc": 1215635652,
-   "crc32": "487520c4"
+   "taille": 14212,
+   "crc": 2242080515,
+   "crc32": "85a36f03"
+  },
+  {
+   "chemin": "Audio/SE/Cries/TORTERRA_101.ogg",
+   "taille": 17050,
+   "crc": 3959683720,
+   "crc32": "ec03fa88"
+  },
+  {
+   "chemin": "Audio/SE/Cries/TOXICROAK_101.ogg",
+   "taille": 16474,
+   "crc": 2201834784,
+   "crc32": "833d5520"
+  },
+  {
+   "chemin": "Audio/SE/Cries/VIPERION.ogg",
+   "taille": 14432,
+   "crc": 2660305364,
+   "crc32": "9e9109d4"
   },
   {
    "chemin": "Audio/SE/Cries/VOLCARTOR.ogg",
-   "taille": 8504,
-   "crc": 3539219906,
-   "crc32": "d2f435c2"
+   "taille": 12460,
+   "crc": 579347,
+   "crc32": "0008d713"
   },
   {
    "chemin": "Audio/SE/Nigerundayo.ogg",
@@ -517,14 +625,14 @@
   {
    "chemin": "Data/encounters.dat",
    "taille": 19666,
-   "crc": 4077260581,
-   "crc32": "f3060f25"
+   "crc": 3766160641,
+   "crc32": "e07b0d01"
   },
   {
    "chemin": "Data/items.dat",
-   "taille": 201228,
-   "crc": 695567637,
-   "crc32": "29758515"
+   "taille": 201473,
+   "crc": 4284919275,
+   "crc32": "ff66adeb"
   },
   {
    "chemin": "Data/map_metadata.dat",
@@ -552,21 +660,21 @@
   },
   {
    "chemin": "Data/regional_dexes.dat",
-   "taille": 5930,
-   "crc": 3317915216,
-   "crc32": "c5c35e50"
+   "taille": 5950,
+   "crc": 3942141660,
+   "crc32": "eaf84edc"
   },
   {
    "chemin": "Data/species.dat",
-   "taille": 1315991,
-   "crc": 1554600937,
-   "crc32": "5ca953e9"
+   "taille": 1321823,
+   "crc": 1698841274,
+   "crc32": "654242ba"
   },
   {
    "chemin": "Data/species_metrics.dat",
-   "taille": 149548,
-   "crc": 1435226526,
-   "crc32": "558bd19e"
+   "taille": 149847,
+   "crc": 2696018695,
+   "crc32": "a0b1fb07"
   },
   {
    "chemin": "Data/trainer_types.dat",
@@ -576,9 +684,9 @@
   },
   {
    "chemin": "Data/trainers.dat",
-   "taille": 186384,
-   "crc": 2220090037,
-   "crc32": "8453e2b5"
+   "taille": 186523,
+   "crc": 1980616906,
+   "crc32": "760dd0ca"
   },
   {
    "chemin": "Graphics/Animations/a_la_queue_moderne.png",
@@ -5670,15 +5778,15 @@
   },
   {
    "chemin": "Graphics/Characters/023.png",
-   "taille": 23974,
-   "crc": 3490419262,
-   "crc32": "d00b923e"
+   "taille": 13958,
+   "crc": 2782511770,
+   "crc32": "a5d9c29a"
   },
   {
    "chemin": "Graphics/Characters/024.png",
-   "taille": 36707,
-   "crc": 3644757209,
-   "crc32": "d93e94d9"
+   "taille": 26706,
+   "crc": 3119355177,
+   "crc32": "b9ed9529"
   },
   {
    "chemin": "Graphics/Characters/025.png",
@@ -5706,15 +5814,15 @@
   },
   {
    "chemin": "Graphics/Characters/041.png",
-   "taille": 2639,
-   "crc": 1098960688,
-   "crc32": "4180cf30"
+   "taille": 10042,
+   "crc": 3325938041,
+   "crc32": "c63dc979"
   },
   {
    "chemin": "Graphics/Characters/042.png",
-   "taille": 4492,
-   "crc": 1717553008,
-   "crc32": "665fc770"
+   "taille": 14982,
+   "crc": 1991670530,
+   "crc32": "76b67b02"
   },
   {
    "chemin": "Graphics/Characters/061.png",
@@ -5783,6 +5891,12 @@
    "crc32": "bcdf7604"
   },
   {
+   "chemin": "Graphics/Characters/085.png",
+   "taille": 6616,
+   "crc": 3272214568,
+   "crc32": "c30a0828"
+  },
+  {
    "chemin": "Graphics/Characters/092.png",
    "taille": 22650,
    "crc": 2610395216,
@@ -5808,9 +5922,9 @@
   },
   {
    "chemin": "Graphics/Characters/335.png",
-   "taille": 14159,
-   "crc": 3209644659,
-   "crc32": "bf4f4a73"
+   "taille": 3546,
+   "crc": 888950469,
+   "crc32": "34fc4ec5"
   },
   {
    "chemin": "Graphics/Characters/376.png",
@@ -5850,9 +5964,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/ARBOK.png",
-   "taille": 33877,
-   "crc": 2840871457,
-   "crc32": "a9544221"
+   "taille": 25295,
+   "crc": 4285943995,
+   "crc32": "ff7650bb"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/ARON.png",
@@ -5868,9 +5982,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/BELDUM.png",
-   "taille": 7981,
-   "crc": 2992269141,
-   "crc32": "b25a6755"
+   "taille": 8083,
+   "crc": 891513902,
+   "crc32": "35236c2e"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/BLASTOISE.png",
@@ -5922,27 +6036,27 @@
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/CHARIZARD.png",
-   "taille": 18690,
-   "crc": 3017226331,
-   "crc32": "b3d7385b"
+   "taille": 24508,
+   "crc": 1399590630,
+   "crc32": "536c0ee6"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/CHARMANDER.png",
-   "taille": 4966,
-   "crc": 3160628909,
-   "crc32": "bc635ead"
+   "taille": 4784,
+   "crc": 61534480,
+   "crc32": "03aaf110"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/CHARMELEON.png",
-   "taille": 8756,
-   "crc": 2279808162,
-   "crc32": "87e31ca2"
+   "taille": 6594,
+   "crc": 2044564732,
+   "crc32": "79dd94fc"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/CHIMCHAR.png",
-   "taille": 6621,
-   "crc": 2544493330,
-   "crc32": "97a9e312"
+   "taille": 10658,
+   "crc": 3421999390,
+   "crc32": "cbf7911e"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/COMBEE.png",
@@ -5958,9 +6072,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/CROBAT.png",
-   "taille": 5100,
-   "crc": 93866405,
-   "crc32": "059849a5"
+   "taille": 23346,
+   "crc": 1724561412,
+   "crc32": "66cab804"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/DIALGA.png",
@@ -5969,10 +6083,22 @@
    "crc32": "e594a825"
   },
   {
+   "chemin": "Graphics/Characters/Followers shiny/DODRIO.png",
+   "taille": 6723,
+   "crc": 267839925,
+   "crc32": "0ff6e9b5"
+  },
+  {
+   "chemin": "Graphics/Characters/Followers shiny/DODUO.png",
+   "taille": 3888,
+   "crc": 2178578868,
+   "crc32": "81da79b4"
+  },
+  {
    "chemin": "Graphics/Characters/Followers shiny/EKANS.png",
-   "taille": 22629,
-   "crc": 1796664515,
-   "crc32": "6b16ecc3"
+   "taille": 13543,
+   "crc": 705748335,
+   "crc32": "2a10dd6f"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/EMPOLEON.png",
@@ -6012,9 +6138,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/GOLBAT.png",
-   "taille": 4384,
-   "crc": 1560970369,
-   "crc32": "5d0a8481"
+   "taille": 14813,
+   "crc": 2882855463,
+   "crc32": "abd4e227"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/GROTLE.png",
@@ -6024,15 +6150,15 @@
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/GYARADOS.png",
-   "taille": 25637,
-   "crc": 1008344089,
-   "crc32": "3c1a1c19"
+   "taille": 24447,
+   "crc": 4180777888,
+   "crc32": "f9319ba0"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/GYARADOS_female.png",
-   "taille": 25637,
-   "crc": 1008344089,
-   "crc32": "3c1a1c19"
+   "taille": 24447,
+   "crc": 4180777888,
+   "crc32": "f9319ba0"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/HAUNTER.png",
@@ -6042,9 +6168,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/INFERNAPE.png",
-   "taille": 9295,
-   "crc": 781586574,
-   "crc32": "2e96108e"
+   "taille": 19754,
+   "crc": 3633159398,
+   "crc32": "d88d9ce6"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/IVYSAUR.png",
@@ -6078,15 +6204,15 @@
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/LUXIO.png",
-   "taille": 7764,
-   "crc": 301790388,
-   "crc32": "11fcf4b4"
+   "taille": 20236,
+   "crc": 2978675598,
+   "crc32": "b18afb8e"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/LUXRAY.png",
-   "taille": 9611,
-   "crc": 3333534152,
-   "crc32": "c6b1b1c8"
+   "taille": 26777,
+   "crc": 725031628,
+   "crc32": "2b371acc"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/MACHAMP.png",
@@ -6125,6 +6251,12 @@
    "crc32": "93d31cdd"
   },
   {
+   "chemin": "Graphics/Characters/Followers shiny/MANGLAME.png",
+   "taille": 15541,
+   "crc": 484193560,
+   "crc32": "1cdc3518"
+  },
+  {
    "chemin": "Graphics/Characters/Followers shiny/MEOWSTIC.png",
    "taille": 28802,
    "crc": 3135235914,
@@ -6138,15 +6270,15 @@
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/METAGROSS.png",
-   "taille": 24868,
-   "crc": 514046244,
-   "crc32": "1ea3b924"
+   "taille": 24913,
+   "crc": 759915264,
+   "crc32": "2d4b6300"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/METANG.png",
-   "taille": 5673,
-   "crc": 3498502711,
-   "crc32": "d086ea37"
+   "taille": 5615,
+   "crc": 3264688259,
+   "crc32": "c2973083"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/METAPOD.png",
@@ -6156,9 +6288,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/MIGALARQUE.png",
-   "taille": 16570,
-   "crc": 4090998272,
-   "crc32": "f3d7ae00"
+   "taille": 34026,
+   "crc": 1584522646,
+   "crc32": "5e71e596"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/MIGHTYENA.png",
@@ -6174,15 +6306,27 @@
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/MONFERNO.png",
-   "taille": 24834,
-   "crc": 3863682259,
-   "crc32": "e64b1cd3"
+   "taille": 17840,
+   "crc": 3468435126,
+   "crc32": "cebc1eb6"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/MUNCHLAX.png",
-   "taille": 10194,
-   "crc": 2951091736,
-   "crc32": "afe61618"
+   "taille": 13544,
+   "crc": 1179334276,
+   "crc32": "464b3684"
+  },
+  {
+   "chemin": "Graphics/Characters/Followers shiny/MUNNA.png",
+   "taille": 3227,
+   "crc": 4095545448,
+   "crc32": "f41d1068"
+  },
+  {
+   "chemin": "Graphics/Characters/Followers shiny/MUSHARNA.png",
+   "taille": 4510,
+   "crc": 3315500321,
+   "crc32": "c59e8521"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/NIDOKING.png",
@@ -6324,9 +6468,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/SEVIPER.png",
-   "taille": 20764,
-   "crc": 1612988568,
-   "crc32": "60244098"
+   "taille": 4930,
+   "crc": 1290473747,
+   "crc32": "4ceb1113"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/SHELGON.png",
@@ -6336,9 +6480,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/SHINX.png",
-   "taille": 7908,
-   "crc": 1463047970,
-   "crc32": "57345722"
+   "taille": 6614,
+   "crc": 3182831974,
+   "crc32": "bdb62966"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/SLOWBRO.png",
@@ -6360,9 +6504,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/SNORLAX.png",
-   "taille": 13529,
-   "crc": 3954662557,
-   "crc32": "ebb75c9d"
+   "taille": 30997,
+   "crc": 774296270,
+   "crc32": "2e26d2ce"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/SPECTRALI.png",
@@ -6419,6 +6563,12 @@
    "crc32": "4aff8cec"
   },
   {
+   "chemin": "Graphics/Characters/Followers shiny/VIPERION.png",
+   "taille": 31391,
+   "crc": 2862686343,
+   "crc32": "aaa12087"
+  },
+  {
    "chemin": "Graphics/Characters/Followers shiny/VOLCARTOR.png",
    "taille": 13296,
    "crc": 733404462,
@@ -6444,9 +6594,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/ZANGOOSE.png",
-   "taille": 14043,
-   "crc": 1205776563,
-   "crc32": "47deb0b3"
+   "taille": 4949,
+   "crc": 3535382620,
+   "crc32": "d2b9a85c"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/ZEBSTRIKA.png",
@@ -6456,9 +6606,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/ZUBAT.png",
-   "taille": 3121,
-   "crc": 3140645029,
-   "crc32": "bb3270a5"
+   "taille": 10054,
+   "crc": 184488596,
+   "crc32": "0aff1294"
   },
   {
    "chemin": "Graphics/Characters/Followers/ABRA.png",
@@ -6480,9 +6630,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers/ARBOK.png",
-   "taille": 36707,
-   "crc": 3644757209,
-   "crc32": "d93e94d9"
+   "taille": 26706,
+   "crc": 3119355177,
+   "crc32": "b9ed9529"
   },
   {
    "chemin": "Graphics/Characters/Followers/ARON.png",
@@ -6552,27 +6702,27 @@
   },
   {
    "chemin": "Graphics/Characters/Followers/CHARIZARD.png",
-   "taille": 18358,
-   "crc": 3075029371,
-   "crc32": "b749397b"
+   "taille": 26571,
+   "crc": 2824775328,
+   "crc32": "a85ea6a0"
   },
   {
    "chemin": "Graphics/Characters/Followers/CHARMANDER.png",
-   "taille": 4941,
-   "crc": 407835021,
-   "crc32": "184f118d"
+   "taille": 4754,
+   "crc": 2293252159,
+   "crc32": "88b0403f"
   },
   {
    "chemin": "Graphics/Characters/Followers/CHARMELEON.png",
-   "taille": 8703,
-   "crc": 4277780422,
-   "crc32": "fef9bfc6"
+   "taille": 6299,
+   "crc": 1423867314,
+   "crc32": "54de7db2"
   },
   {
    "chemin": "Graphics/Characters/Followers/CHIMCHAR.png",
-   "taille": 6568,
-   "crc": 160135560,
-   "crc32": "098b7988"
+   "taille": 10634,
+   "crc": 3431653581,
+   "crc32": "cc8ae0cd"
   },
   {
    "chemin": "Graphics/Characters/Followers/COMBEE.png",
@@ -6588,9 +6738,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers/CROBAT.png",
-   "taille": 5146,
-   "crc": 1569479066,
-   "crc32": "5d8c599a"
+   "taille": 24122,
+   "crc": 67351377,
+   "crc32": "0403b351"
   },
   {
    "chemin": "Graphics/Characters/Followers/DIALGA.png",
@@ -6599,10 +6749,22 @@
    "crc32": "f7a86761"
   },
   {
+   "chemin": "Graphics/Characters/Followers/DODRIO.png",
+   "taille": 6616,
+   "crc": 3272214568,
+   "crc32": "c30a0828"
+  },
+  {
+   "chemin": "Graphics/Characters/Followers/DODUO.png",
+   "taille": 3849,
+   "crc": 711370495,
+   "crc32": "2a66a6ff"
+  },
+  {
    "chemin": "Graphics/Characters/Followers/EKANS.png",
-   "taille": 23974,
-   "crc": 3490419262,
-   "crc32": "d00b923e"
+   "taille": 13958,
+   "crc": 2782511770,
+   "crc32": "a5d9c29a"
   },
   {
    "chemin": "Graphics/Characters/Followers/EMPOLEON.png",
@@ -6642,9 +6804,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers/GOLBAT.png",
-   "taille": 4492,
-   "crc": 1717553008,
-   "crc32": "665fc770"
+   "taille": 14982,
+   "crc": 1991670530,
+   "crc32": "76b67b02"
   },
   {
    "chemin": "Graphics/Characters/Followers/GROTLE.png",
@@ -6654,15 +6816,15 @@
   },
   {
    "chemin": "Graphics/Characters/Followers/GYARADOS.png",
-   "taille": 26539,
-   "crc": 2638771298,
-   "crc32": "9d487462"
+   "taille": 24941,
+   "crc": 910496214,
+   "crc32": "364511d6"
   },
   {
    "chemin": "Graphics/Characters/Followers/GYARADOS_female.png",
-   "taille": 26539,
-   "crc": 2638771298,
-   "crc32": "9d487462"
+   "taille": 24941,
+   "crc": 910496214,
+   "crc32": "364511d6"
   },
   {
    "chemin": "Graphics/Characters/Followers/HAUNTER.png",
@@ -6672,9 +6834,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers/INFERNAPE.png",
-   "taille": 9371,
-   "crc": 1877055829,
-   "crc32": "6fe19955"
+   "taille": 19826,
+   "crc": 1945059721,
+   "crc32": "73ef4189"
   },
   {
    "chemin": "Graphics/Characters/Followers/IVYSAUR.png",
@@ -6708,15 +6870,15 @@
   },
   {
    "chemin": "Graphics/Characters/Followers/LUXIO.png",
-   "taille": 7615,
-   "crc": 1242484376,
-   "crc32": "4a0ece98"
+   "taille": 20247,
+   "crc": 3621531802,
+   "crc32": "d7dc309a"
   },
   {
    "chemin": "Graphics/Characters/Followers/LUXRAY.png",
-   "taille": 9678,
-   "crc": 108730853,
-   "crc32": "067b19e5"
+   "taille": 26898,
+   "crc": 1164993446,
+   "crc32": "457063a6"
   },
   {
    "chemin": "Graphics/Characters/Followers/MACHAMP.png",
@@ -6755,6 +6917,12 @@
    "crc32": "791c1113"
   },
   {
+   "chemin": "Graphics/Characters/Followers/MANGLAME.png",
+   "taille": 15417,
+   "crc": 949371598,
+   "crc32": "389642ce"
+  },
+  {
    "chemin": "Graphics/Characters/Followers/MEOWSTIC.png",
    "taille": 28909,
    "crc": 1832327525,
@@ -6786,9 +6954,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers/MIGALARQUE.png",
-   "taille": 16556,
-   "crc": 1499610581,
-   "crc32": "59623dd5"
+   "taille": 34282,
+   "crc": 909919988,
+   "crc32": "363c46f4"
   },
   {
    "chemin": "Graphics/Characters/Followers/MIGHTYENA.png",
@@ -6804,15 +6972,27 @@
   },
   {
    "chemin": "Graphics/Characters/Followers/MONFERNO.png",
-   "taille": 24964,
-   "crc": 1396897217,
-   "crc32": "5342f5c1"
+   "taille": 17851,
+   "crc": 2634134907,
+   "crc32": "9d01b57b"
   },
   {
    "chemin": "Graphics/Characters/Followers/MUNCHLAX.png",
-   "taille": 10237,
-   "crc": 680870294,
-   "crc32": "28954196"
+   "taille": 13787,
+   "crc": 555537624,
+   "crc32": "211cd4d8"
+  },
+  {
+   "chemin": "Graphics/Characters/Followers/MUNNA.png",
+   "taille": 3200,
+   "crc": 695272918,
+   "crc32": "297105d6"
+  },
+  {
+   "chemin": "Graphics/Characters/Followers/MUSHARNA.png",
+   "taille": 4746,
+   "crc": 3148089089,
+   "crc32": "bba40701"
   },
   {
    "chemin": "Graphics/Characters/Followers/NIDOKING.png",
@@ -6954,9 +7134,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers/SEVIPER.png",
-   "taille": 20449,
-   "crc": 1675338693,
-   "crc32": "63dba3c5"
+   "taille": 4921,
+   "crc": 913633165,
+   "crc32": "3674ef8d"
   },
   {
    "chemin": "Graphics/Characters/Followers/SHELGON.png",
@@ -6966,9 +7146,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers/SHINX.png",
-   "taille": 4445,
-   "crc": 3040551088,
-   "crc32": "b53b20b0"
+   "taille": 6608,
+   "crc": 4225016569,
+   "crc32": "fbd4a2f9"
   },
   {
    "chemin": "Graphics/Characters/Followers/SLOWBRO.png",
@@ -6990,9 +7170,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers/SNORLAX.png",
-   "taille": 13432,
-   "crc": 1863402195,
-   "crc32": "6f1142d3"
+   "taille": 32364,
+   "crc": 297434059,
+   "crc32": "11ba7bcb"
   },
   {
    "chemin": "Graphics/Characters/Followers/SPECTRALI.png",
@@ -7049,6 +7229,12 @@
    "crc32": "6b71aaf8"
   },
   {
+   "chemin": "Graphics/Characters/Followers/VIPERION.png",
+   "taille": 32403,
+   "crc": 1356040975,
+   "crc32": "50d38b0f"
+  },
+  {
    "chemin": "Graphics/Characters/Followers/VOLCARTOR.png",
    "taille": 12790,
    "crc": 2261621422,
@@ -7074,9 +7260,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers/ZANGOOSE.png",
-   "taille": 14159,
-   "crc": 3209644659,
-   "crc32": "bf4f4a73"
+   "taille": 5087,
+   "crc": 380445734,
+   "crc32": "16ad2426"
   },
   {
    "chemin": "Graphics/Characters/Followers/ZEBSTRIKA.png",
@@ -7086,9 +7272,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers/ZUBAT.png",
-   "taille": 3122,
-   "crc": 3215814848,
-   "crc32": "bfad70c0"
+   "taille": 10042,
+   "crc": 3325938041,
+   "crc32": "c63dc979"
   },
   {
    "chemin": "Graphics/Characters/Nana.png",
@@ -7463,6 +7649,12 @@
    "crc32": "885ad683"
   },
   {
+   "chemin": "Graphics/Characters/snorlaxDurmiente.png",
+   "taille": 22913,
+   "crc": 4026558153,
+   "crc32": "f00066c9"
+  },
+  {
    "chemin": "Graphics/Characters/yumie_ragdoll.png",
    "taille": 8588,
    "crc": 1320885911,
@@ -7623,6 +7815,12 @@
    "taille": 523,
    "crc": 458594384,
    "crc32": "1b559850"
+  },
+  {
+   "chemin": "Graphics/Items/SNORLAXITE.png",
+   "taille": 572,
+   "crc": 355400076,
+   "crc32": "152ef98c"
   },
   {
    "chemin": "Graphics/Items/STARMINITE.png",
@@ -8538,9 +8736,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/ARBOK.png",
-   "taille": 42939,
-   "crc": 293802084,
-   "crc32": "11831064"
+   "taille": 35532,
+   "crc": 765000080,
+   "crc32": "2d98f990"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/ARON.png",
@@ -8556,9 +8754,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/BELDUM.png",
-   "taille": 64777,
-   "crc": 3665385695,
-   "crc32": "da7958df"
+   "taille": 7567,
+   "crc": 4199109751,
+   "crc32": "fa495477"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/BLASTOISE.png",
@@ -8640,33 +8838,33 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/CHARIZARD.png",
-   "taille": 183731,
-   "crc": 36327945,
-   "crc32": "022a5209"
+   "taille": 70059,
+   "crc": 2525819168,
+   "crc32": "968cf120"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/CHARIZARD_2.png",
-   "taille": 27069,
-   "crc": 1519225471,
-   "crc32": "5a8d8a7f"
+   "taille": 108923,
+   "crc": 1840394326,
+   "crc32": "6db23056"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/CHARMANDER.png",
-   "taille": 17422,
-   "crc": 1711510882,
-   "crc32": "66039562"
+   "taille": 7948,
+   "crc": 1932148823,
+   "crc32": "732a4057"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/CHARMELEON.png",
-   "taille": 26418,
-   "crc": 4003151236,
-   "crc32": "ee9b3d84"
+   "taille": 14470,
+   "crc": 3631480140,
+   "crc32": "d873fd4c"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/CHIMCHAR.png",
-   "taille": 36385,
-   "crc": 3231573948,
-   "crc32": "c09de7bc"
+   "taille": 5283,
+   "crc": 2207919456,
+   "crc32": "839a2d60"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/COMBEE.png",
@@ -8682,9 +8880,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/CROBAT.png",
-   "taille": 17017,
-   "crc": 2974791185,
-   "crc32": "b14fb611"
+   "taille": 40404,
+   "crc": 3046519146,
+   "crc32": "b596316a"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/DIALGA.png",
@@ -8693,10 +8891,34 @@
    "crc32": "fb27cc4d"
   },
   {
+   "chemin": "Graphics/Pokemon/Back shiny/DODRIO.png",
+   "taille": 31472,
+   "crc": 2760611279,
+   "crc32": "a48b95cf"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Back shiny/DODRIO_female.png",
+   "taille": 31472,
+   "crc": 2760611279,
+   "crc32": "a48b95cf"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Back shiny/DODUO.png",
+   "taille": 13924,
+   "crc": 2179674497,
+   "crc32": "81eb3181"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Back shiny/DODUO_female.png",
+   "taille": 13924,
+   "crc": 2179674497,
+   "crc32": "81eb3181"
+  },
+  {
    "chemin": "Graphics/Pokemon/Back shiny/EKANS.png",
-   "taille": 16761,
-   "crc": 3031104949,
-   "crc32": "b4aafdb5"
+   "taille": 12515,
+   "crc": 2576684863,
+   "crc32": "9995173f"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/EMPOLEON.png",
@@ -8754,15 +8976,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/GOLBAT.png",
-   "taille": 5903,
-   "crc": 3660765578,
-   "crc32": "da32d98a"
+   "taille": 42607,
+   "crc": 343882866,
+   "crc32": "147f3c72"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/GOLBAT_female.png",
-   "taille": 5903,
-   "crc": 3660765578,
-   "crc32": "da32d98a"
+   "taille": 48461,
+   "crc": 3724309926,
+   "crc32": "ddfc75a6"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/GROTLE.png",
@@ -8772,21 +8994,21 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/GYARADOS.png",
-   "taille": 27599,
-   "crc": 4204668955,
-   "crc32": "fa9e281b"
+   "taille": 48112,
+   "crc": 2087408518,
+   "crc32": "7c6b5386"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/GYARADOS_1.png",
-   "taille": 95549,
-   "crc": 1281127785,
-   "crc32": "4c5c7569"
+   "taille": 146846,
+   "crc": 3609996253,
+   "crc32": "d72c2bdd"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/GYARADOS_female.png",
-   "taille": 27599,
-   "crc": 4204668955,
-   "crc32": "fa9e281b"
+   "taille": 48112,
+   "crc": 2087408518,
+   "crc32": "7c6b5386"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/HAUNTER.png",
@@ -8802,15 +9024,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/INFERNAPE.png",
-   "taille": 95831,
-   "crc": 3474978913,
-   "crc32": "cf1ff861"
+   "taille": 33595,
+   "crc": 156789939,
+   "crc32": "09586cb3"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/INFERNAPE_101.png",
-   "taille": 301387,
-   "crc": 1168888958,
-   "crc32": "45abd47e"
+   "taille": 43444,
+   "crc": 227300230,
+   "crc32": "0d8c5386"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/IVYSAUR.png",
@@ -8868,27 +9090,27 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/LUXIO.png",
-   "taille": 54110,
-   "crc": 3748811726,
-   "crc32": "df7253ce"
+   "taille": 26818,
+   "crc": 3532392503,
+   "crc32": "d28c0837"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/LUXIO_female.png",
-   "taille": 54110,
-   "crc": 3748811726,
-   "crc32": "df7253ce"
+   "taille": 26818,
+   "crc": 3532392503,
+   "crc32": "d28c0837"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/LUXRAY.png",
-   "taille": 74748,
-   "crc": 2493376945,
-   "crc32": "949de9b1"
+   "taille": 52896,
+   "crc": 2881692740,
+   "crc32": "abc32444"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/LUXRAY_female.png",
-   "taille": 74748,
-   "crc": 2493376945,
-   "crc32": "949de9b1"
+   "taille": 52896,
+   "crc": 2881692740,
+   "crc32": "abc32444"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/MACHAMP.png",
@@ -8933,6 +9155,12 @@
    "crc32": "40004d71"
   },
   {
+   "chemin": "Graphics/Pokemon/Back shiny/MANGLAME.png",
+   "taille": 28951,
+   "crc": 369877178,
+   "crc32": "160be0ba"
+  },
+  {
    "chemin": "Graphics/Pokemon/Back shiny/MEOWSTIC.png",
    "taille": 11161,
    "crc": 3157483315,
@@ -8952,21 +9180,21 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/METAGROSS.png",
-   "taille": 252050,
-   "crc": 2981017143,
-   "crc32": "b1aeb637"
+   "taille": 15829,
+   "crc": 521319927,
+   "crc32": "1f12b5f7"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/METAGROSS_1.png",
-   "taille": 59780,
-   "crc": 601493041,
-   "crc32": "23da0e31"
+   "taille": 21548,
+   "crc": 2187856036,
+   "crc32": "826808a4"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/METANG.png",
-   "taille": 408815,
-   "crc": 4218589296,
-   "crc32": "fb729070"
+   "taille": 16528,
+   "crc": 2371120112,
+   "crc32": "8d546bf0"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/METAPOD.png",
@@ -8976,9 +9204,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/MIGALARQUE.png",
-   "taille": 18630,
-   "crc": 2739542425,
-   "crc32": "a34a1999"
+   "taille": 20418,
+   "crc": 522883868,
+   "crc32": "1f2a931c"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/MIGHTYENA.png",
@@ -9000,15 +9228,27 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/MONFERNO.png",
-   "taille": 79612,
-   "crc": 1417667982,
-   "crc32": "547fe58e"
+   "taille": 15662,
+   "crc": 1812830886,
+   "crc32": "6c0d9aa6"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/MUNCHLAX.png",
-   "taille": 27905,
-   "crc": 3991584682,
-   "crc32": "edeabfaa"
+   "taille": 4454,
+   "crc": 2668388658,
+   "crc32": "9f0c6132"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Back shiny/MUNNA.png",
+   "taille": 41950,
+   "crc": 451226223,
+   "crc32": "1ae52a6f"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Back shiny/MUSHARNA.png",
+   "taille": 18404,
+   "crc": 1371393566,
+   "crc32": "51bdce1e"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/NIDOKING.png",
@@ -9180,9 +9420,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/SEVIPER.png",
-   "taille": 48977,
-   "crc": 3390121716,
-   "crc32": "ca1126f4"
+   "taille": 18847,
+   "crc": 2932117264,
+   "crc32": "aec48f10"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/SHELGON.png",
@@ -9192,15 +9432,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/SHINX.png",
-   "taille": 22436,
-   "crc": 1435277387,
-   "crc32": "558c984b"
+   "taille": 8588,
+   "crc": 915504644,
+   "crc32": "36917e04"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/SHINX_female.png",
-   "taille": 22436,
-   "crc": 1435277387,
-   "crc32": "558c984b"
+   "taille": 8588,
+   "crc": 915504644,
+   "crc32": "36917e04"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/SKUNTANK_101.png",
@@ -9234,9 +9474,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/SNORLAX.png",
-   "taille": 11691,
-   "crc": 3201913374,
-   "crc32": "bed9521e"
+   "taille": 28313,
+   "crc": 2584865024,
+   "crc32": "9a11e900"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Back shiny/SNORLAX_1.png",
+   "taille": 64152,
+   "crc": 1520214775,
+   "crc32": "5a9ca2f7"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/SPECTRALI.png",
@@ -9317,6 +9563,12 @@
    "crc32": "49bdc58d"
   },
   {
+   "chemin": "Graphics/Pokemon/Back shiny/VIPERION.png",
+   "taille": 23072,
+   "crc": 2947909471,
+   "crc32": "afb5875f"
+  },
+  {
    "chemin": "Graphics/Pokemon/Back shiny/VOLCARTOR.png",
    "taille": 62748,
    "crc": 4008322532,
@@ -9342,9 +9594,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/ZANGOOSE.png",
-   "taille": 34592,
-   "crc": 1064177262,
-   "crc32": "3f6e0e6e"
+   "taille": 12364,
+   "crc": 1864485994,
+   "crc32": "6f21cc6a"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/ZEBSTRIKA.png",
@@ -9354,15 +9606,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/ZUBAT.png",
-   "taille": 5430,
-   "crc": 3780990316,
-   "crc32": "e15d556c"
+   "taille": 28310,
+   "crc": 3242992109,
+   "crc32": "c14c21ed"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/ZUBAT_female.png",
-   "taille": 5416,
-   "crc": 2201629792,
-   "crc32": "833a3460"
+   "taille": 27297,
+   "crc": 3535279963,
+   "crc32": "d2b8175b"
   },
   {
    "chemin": "Graphics/Pokemon/Back/ABRA.png",
@@ -9402,9 +9654,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/ARBOK.png",
-   "taille": 42861,
-   "crc": 4194547765,
-   "crc32": "fa03b835"
+   "taille": 37084,
+   "crc": 2541023403,
+   "crc32": "9774f0ab"
   },
   {
    "chemin": "Graphics/Pokemon/Back/ARON.png",
@@ -9420,9 +9672,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/BELDUM.png",
-   "taille": 66032,
-   "crc": 1280090182,
-   "crc32": "4c4ca046"
+   "taille": 8334,
+   "crc": 1941886298,
+   "crc32": "73bed55a"
   },
   {
    "chemin": "Graphics/Pokemon/Back/BLASTOISE.png",
@@ -9504,33 +9756,33 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/CHARIZARD.png",
-   "taille": 182914,
-   "crc": 1381058755,
-   "crc32": "525148c3"
+   "taille": 68447,
+   "crc": 1957220596,
+   "crc32": "74a8d0f4"
   },
   {
    "chemin": "Graphics/Pokemon/Back/CHARIZARD_2.png",
-   "taille": 26012,
-   "crc": 3878717172,
-   "crc32": "e73086f4"
+   "taille": 120691,
+   "crc": 958486819,
+   "crc32": "39215923"
   },
   {
    "chemin": "Graphics/Pokemon/Back/CHARMANDER.png",
-   "taille": 17849,
-   "crc": 3279687529,
-   "crc32": "c37c0f69"
+   "taille": 7706,
+   "crc": 4189161733,
+   "crc32": "f9b18905"
   },
   {
    "chemin": "Graphics/Pokemon/Back/CHARMELEON.png",
-   "taille": 25826,
-   "crc": 551163690,
-   "crc32": "20da172a"
+   "taille": 14435,
+   "crc": 3196446085,
+   "crc32": "be85e585"
   },
   {
    "chemin": "Graphics/Pokemon/Back/CHIMCHAR.png",
-   "taille": 36362,
-   "crc": 40585840,
-   "crc32": "026b4a70"
+   "taille": 5288,
+   "crc": 61176262,
+   "crc32": "03a579c6"
   },
   {
    "chemin": "Graphics/Pokemon/Back/COMBEE.png",
@@ -9546,9 +9798,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/CROBAT.png",
-   "taille": 13533,
-   "crc": 1518602792,
-   "crc32": "5a840a28"
+   "taille": 42163,
+   "crc": 3214367937,
+   "crc32": "bf975cc1"
   },
   {
    "chemin": "Graphics/Pokemon/Back/DIALGA.png",
@@ -9557,10 +9809,34 @@
    "crc32": "93934d84"
   },
   {
+   "chemin": "Graphics/Pokemon/Back/DODRIO.png",
+   "taille": 31843,
+   "crc": 2366329234,
+   "crc32": "8d0b5192"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Back/DODRIO_female.png",
+   "taille": 31843,
+   "crc": 2366329234,
+   "crc32": "8d0b5192"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Back/DODUO.png",
+   "taille": 13698,
+   "crc": 1831095133,
+   "crc32": "6d244b5d"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Back/DODUO_female.png",
+   "taille": 13698,
+   "crc": 1831095133,
+   "crc32": "6d244b5d"
+  },
+  {
    "chemin": "Graphics/Pokemon/Back/EKANS.png",
-   "taille": 16765,
-   "crc": 1451632968,
-   "crc32": "56862948"
+   "taille": 12719,
+   "crc": 3286788152,
+   "crc32": "c3e86838"
   },
   {
    "chemin": "Graphics/Pokemon/Back/EMPOLEON.png",
@@ -9618,15 +9894,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/GOLBAT.png",
-   "taille": 6659,
-   "crc": 1330667578,
-   "crc32": "4f50603a"
+   "taille": 43739,
+   "crc": 2275447918,
+   "crc32": "87a0946e"
   },
   {
    "chemin": "Graphics/Pokemon/Back/GOLBAT_female.png",
-   "taille": 35616,
-   "crc": 1057054964,
-   "crc32": "3f0160f4"
+   "taille": 49404,
+   "crc": 3945092916,
+   "crc32": "eb255734"
   },
   {
    "chemin": "Graphics/Pokemon/Back/GROTLE.png",
@@ -9636,21 +9912,21 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/GYARADOS.png",
-   "taille": 27822,
-   "crc": 3915737352,
-   "crc32": "e9656908"
+   "taille": 47484,
+   "crc": 3994691695,
+   "crc32": "ee1a286f"
   },
   {
    "chemin": "Graphics/Pokemon/Back/GYARADOS_1.png",
-   "taille": 92872,
-   "crc": 3000332498,
-   "crc32": "b2d570d2"
+   "taille": 144546,
+   "crc": 997132180,
+   "crc32": "3b6f0794"
   },
   {
    "chemin": "Graphics/Pokemon/Back/GYARADOS_female.png",
-   "taille": 27822,
-   "crc": 3915737352,
-   "crc32": "e9656908"
+   "taille": 47484,
+   "crc": 3994691695,
+   "crc32": "ee1a286f"
   },
   {
    "chemin": "Graphics/Pokemon/Back/HAUNTER.png",
@@ -9666,15 +9942,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/INFERNAPE.png",
-   "taille": 99775,
-   "crc": 341890290,
-   "crc32": "1460d4f2"
+   "taille": 33309,
+   "crc": 3196788799,
+   "crc32": "be8b203f"
   },
   {
    "chemin": "Graphics/Pokemon/Back/INFERNAPE_101.png",
-   "taille": 302506,
-   "crc": 2677082319,
-   "crc32": "9f9108cf"
+   "taille": 43357,
+   "crc": 2580030177,
+   "crc32": "99c822e1"
   },
   {
    "chemin": "Graphics/Pokemon/Back/IVYSAUR.png",
@@ -9732,27 +10008,27 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/LUXIO.png",
-   "taille": 53990,
-   "crc": 2194716019,
-   "crc32": "82d0b573"
+   "taille": 26610,
+   "crc": 1354697622,
+   "crc32": "50bf0b96"
   },
   {
    "chemin": "Graphics/Pokemon/Back/LUXIO_female.png",
-   "taille": 53990,
-   "crc": 2194716019,
-   "crc32": "82d0b573"
+   "taille": 26610,
+   "crc": 1354697622,
+   "crc32": "50bf0b96"
   },
   {
    "chemin": "Graphics/Pokemon/Back/LUXRAY.png",
-   "taille": 73938,
-   "crc": 2645472067,
-   "crc32": "9daeb343"
+   "taille": 53205,
+   "crc": 3488234866,
+   "crc32": "cfea3d72"
   },
   {
    "chemin": "Graphics/Pokemon/Back/LUXRAY_female.png",
-   "taille": 73938,
-   "crc": 2645472067,
-   "crc32": "9daeb343"
+   "taille": 53205,
+   "crc": 3488234866,
+   "crc32": "cfea3d72"
   },
   {
    "chemin": "Graphics/Pokemon/Back/MACHAMP.png",
@@ -9797,6 +10073,12 @@
    "crc32": "6842b0c6"
   },
   {
+   "chemin": "Graphics/Pokemon/Back/MANGLAME.png",
+   "taille": 28970,
+   "crc": 2253058238,
+   "crc32": "864af0be"
+  },
+  {
    "chemin": "Graphics/Pokemon/Back/MEOWSTIC.png",
    "taille": 10801,
    "crc": 258155235,
@@ -9816,21 +10098,21 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/METAGROSS.png",
-   "taille": 254612,
-   "crc": 3988628997,
-   "crc32": "edbda605"
+   "taille": 16184,
+   "crc": 3324543201,
+   "crc32": "c62880e1"
   },
   {
    "chemin": "Graphics/Pokemon/Back/METAGROSS_1.png",
-   "taille": 59650,
-   "crc": 3614991559,
-   "crc32": "d77864c7"
+   "taille": 20895,
+   "crc": 2019791357,
+   "crc32": "786391fd"
   },
   {
    "chemin": "Graphics/Pokemon/Back/METANG.png",
-   "taille": 416986,
-   "crc": 2285108761,
-   "crc32": "8833fe19"
+   "taille": 16275,
+   "crc": 2602416040,
+   "crc32": "9b1db7a8"
   },
   {
    "chemin": "Graphics/Pokemon/Back/METAPOD.png",
@@ -9840,9 +10122,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/MIGALARQUE.png",
-   "taille": 19003,
-   "crc": 1575679963,
-   "crc32": "5deaf7db"
+   "taille": 20780,
+   "crc": 3216092187,
+   "crc32": "bfb1ac1b"
   },
   {
    "chemin": "Graphics/Pokemon/Back/MIGHTYENA.png",
@@ -9864,15 +10146,27 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/MONFERNO.png",
-   "taille": 79610,
-   "crc": 3662579333,
-   "crc32": "da4e8685"
+   "taille": 14997,
+   "crc": 3257065431,
+   "crc32": "c222dfd7"
   },
   {
    "chemin": "Graphics/Pokemon/Back/MUNCHLAX.png",
-   "taille": 27919,
-   "crc": 1616222423,
-   "crc32": "605598d7"
+   "taille": 4486,
+   "crc": 1440473826,
+   "crc32": "55dbe2e2"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Back/MUNNA.png",
+   "taille": 41924,
+   "crc": 1770755046,
+   "crc32": "698b93e6"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Back/MUSHARNA.png",
+   "taille": 18474,
+   "crc": 1276053240,
+   "crc32": "4c0f06f8"
   },
   {
    "chemin": "Graphics/Pokemon/Back/NIDOKING.png",
@@ -10044,9 +10338,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/SEVIPER.png",
-   "taille": 48888,
-   "crc": 3774673003,
-   "crc32": "e0fcf06b"
+   "taille": 12304,
+   "crc": 1927699897,
+   "crc32": "72e65db9"
   },
   {
    "chemin": "Graphics/Pokemon/Back/SHELGON.png",
@@ -10056,15 +10350,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/SHINX.png",
-   "taille": 22362,
-   "crc": 2894796944,
-   "crc32": "ac8b1890"
+   "taille": 8486,
+   "crc": 2356251236,
+   "crc32": "8c718a64"
   },
   {
    "chemin": "Graphics/Pokemon/Back/SHINX_female.png",
-   "taille": 22362,
-   "crc": 2894796944,
-   "crc32": "ac8b1890"
+   "taille": 8486,
+   "crc": 2356251236,
+   "crc32": "8c718a64"
   },
   {
    "chemin": "Graphics/Pokemon/Back/SKUNTANK_101.png",
@@ -10098,9 +10392,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/SNORLAX.png",
-   "taille": 11719,
-   "crc": 3187195504,
-   "crc32": "bdf8be70"
+   "taille": 28309,
+   "crc": 3581353352,
+   "crc32": "d5771d88"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Back/SNORLAX_1.png",
+   "taille": 64709,
+   "crc": 1307472698,
+   "crc32": "4dee733a"
   },
   {
    "chemin": "Graphics/Pokemon/Back/SPECTRALI.png",
@@ -10181,6 +10481,12 @@
    "crc32": "39be3f65"
   },
   {
+   "chemin": "Graphics/Pokemon/Back/VIPERION.png",
+   "taille": 23040,
+   "crc": 409090254,
+   "crc32": "186238ce"
+  },
+  {
    "chemin": "Graphics/Pokemon/Back/VOLCARTOR.png",
    "taille": 62173,
    "crc": 1677696614,
@@ -10206,9 +10512,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/ZANGOOSE.png",
-   "taille": 35205,
-   "crc": 1148850432,
-   "crc32": "447a1100"
+   "taille": 9544,
+   "crc": 1119114581,
+   "crc32": "42b45555"
   },
   {
    "chemin": "Graphics/Pokemon/Back/ZEBSTRIKA.png",
@@ -10218,15 +10524,21 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/ZUBAT.png",
-   "taille": 4599,
-   "crc": 1790422570,
-   "crc32": "6ab7ae2a"
+   "taille": 28983,
+   "crc": 1428574539,
+   "crc32": "5526514b"
   },
   {
    "chemin": "Graphics/Pokemon/Back/ZUBAT_female.png",
-   "taille": 17278,
-   "crc": 2745286915,
-   "crc32": "a3a1c103"
+   "taille": 27740,
+   "crc": 3265438061,
+   "crc32": "c2a2a16d"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Footprints/MANGLAME.png",
+   "taille": 358,
+   "crc": 3903672303,
+   "crc32": "e8ad4fef"
   },
   {
    "chemin": "Graphics/Pokemon/Footprints/MIGALARQUE.png",
@@ -10239,6 +10551,12 @@
    "taille": 298,
    "crc": 446358677,
    "crc32": "1a9ae495"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Footprints/VIPERION.png",
+   "taille": 83,
+   "crc": 1343675830,
+   "crc32": "5016ddb6"
   },
   {
    "chemin": "Graphics/Pokemon/Footprints/VOLCARTOR.png",
@@ -10284,9 +10602,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/ARBOK.png",
-   "taille": 46198,
-   "crc": 1009466654,
-   "crc32": "3c2b3d1e"
+   "taille": 35805,
+   "crc": 934964539,
+   "crc32": "37ba6d3b"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/ARON.png",
@@ -10302,9 +10620,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/BELDUM.png",
-   "taille": 57170,
-   "crc": 4142504306,
-   "crc32": "f6e99972"
+   "taille": 11180,
+   "crc": 3748723668,
+   "crc32": "df70fbd4"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/BLASTOISE.png",
@@ -10386,33 +10704,33 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/CHARIZARD.png",
-   "taille": 165168,
-   "crc": 3012407015,
-   "crc32": "b38daee7"
+   "taille": 133621,
+   "crc": 210944921,
+   "crc32": "0c92c399"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/CHARIZARD_2.png",
-   "taille": 74105,
-   "crc": 602848739,
-   "crc32": "23eebde3"
+   "taille": 122997,
+   "crc": 2703804980,
+   "crc32": "a128ca34"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/CHARMANDER.png",
-   "taille": 18013,
-   "crc": 4001215987,
-   "crc32": "ee7db5f3"
+   "taille": 9824,
+   "crc": 3263704967,
+   "crc32": "c2882f87"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/CHARMELEON.png",
-   "taille": 29473,
-   "crc": 4174188790,
-   "crc32": "f8cd10f6"
+   "taille": 19575,
+   "crc": 3140325819,
+   "crc32": "bb2d91bb"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/CHIMCHAR.png",
-   "taille": 38910,
-   "crc": 1901765113,
-   "crc32": "715aa1f9"
+   "taille": 7029,
+   "crc": 410011830,
+   "crc32": "187048b6"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/COMBEE.png",
@@ -10428,9 +10746,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/CROBAT.png",
-   "taille": 19672,
-   "crc": 3083753308,
-   "crc32": "b7ce575c"
+   "taille": 53427,
+   "crc": 1119494932,
+   "crc32": "42ba2314"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/DIALGA.png",
@@ -10439,10 +10757,34 @@
    "crc32": "ae678407"
   },
   {
+   "chemin": "Graphics/Pokemon/Front shiny/DODRIO.png",
+   "taille": 25037,
+   "crc": 4275972769,
+   "crc32": "fede2aa1"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Front shiny/DODRIO_female.png",
+   "taille": 25037,
+   "crc": 4275972769,
+   "crc32": "fede2aa1"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Front shiny/DODUO.png",
+   "taille": 15123,
+   "crc": 2675271736,
+   "crc32": "9f756838"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Front shiny/DODUO_female.png",
+   "taille": 15123,
+   "crc": 2675271736,
+   "crc32": "9f756838"
+  },
+  {
    "chemin": "Graphics/Pokemon/Front shiny/EKANS.png",
-   "taille": 21105,
-   "crc": 290215633,
-   "crc32": "114c56d1"
+   "taille": 11416,
+   "crc": 1782349626,
+   "crc32": "6a3c7f3a"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/EMPOLEON.png",
@@ -10500,15 +10842,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/GOLBAT.png",
-   "taille": 6745,
-   "crc": 3765816436,
-   "crc32": "e075cc74"
+   "taille": 44910,
+   "crc": 1758938009,
+   "crc32": "68d74399"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/GOLBAT_female.png",
-   "taille": 6717,
-   "crc": 1924350005,
-   "crc32": "72b34035"
+   "taille": 44171,
+   "crc": 868090409,
+   "crc32": "33be0229"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/GROTLE.png",
@@ -10518,21 +10860,21 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/GYARADOS.png",
-   "taille": 31877,
-   "crc": 2731452159,
-   "crc32": "a2cea6ff"
+   "taille": 56313,
+   "crc": 1164491503,
+   "crc32": "4568baef"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/GYARADOS_1.png",
-   "taille": 96795,
-   "crc": 1244909293,
-   "crc32": "4a33ceed"
+   "taille": 81511,
+   "crc": 3131082563,
+   "crc32": "baa08743"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/GYARADOS_female.png",
-   "taille": 31877,
-   "crc": 2731452159,
-   "crc32": "a2cea6ff"
+   "taille": 56313,
+   "crc": 1164491503,
+   "crc32": "4568baef"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/HAUNTER.png",
@@ -10548,15 +10890,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/INFERNAPE.png",
-   "taille": 94737,
-   "crc": 279932976,
-   "crc32": "10af7030"
+   "taille": 44081,
+   "crc": 611665002,
+   "crc32": "2475446a"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/INFERNAPE_101.png",
-   "taille": 458674,
-   "crc": 1690914504,
-   "crc32": "64c94ec8"
+   "taille": 48583,
+   "crc": 2869185753,
+   "crc32": "ab044cd9"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/IVYSAUR.png",
@@ -10614,27 +10956,27 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/LUXIO.png",
-   "taille": 56023,
-   "crc": 971722671,
-   "crc32": "39eb4faf"
+   "taille": 35909,
+   "crc": 3053025821,
+   "crc32": "b5f97a1d"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/LUXIO_female.png",
-   "taille": 56023,
-   "crc": 971722671,
-   "crc32": "39eb4faf"
+   "taille": 35909,
+   "crc": 3053025821,
+   "crc32": "b5f97a1d"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/LUXRAY.png",
-   "taille": 77583,
-   "crc": 3518061446,
-   "crc32": "d1b15b86"
+   "taille": 50439,
+   "crc": 468210299,
+   "crc32": "1be8527b"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/LUXRAY_female.png",
-   "taille": 77583,
-   "crc": 3518061446,
-   "crc32": "d1b15b86"
+   "taille": 50439,
+   "crc": 468210299,
+   "crc32": "1be8527b"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/MACHAMP.png",
@@ -10679,6 +11021,12 @@
    "crc32": "b84d3e6c"
   },
   {
+   "chemin": "Graphics/Pokemon/Front shiny/MANGLAME.png",
+   "taille": 43078,
+   "crc": 1113085294,
+   "crc32": "4258556e"
+  },
+  {
    "chemin": "Graphics/Pokemon/Front shiny/MEOWSTIC.png",
    "taille": 12165,
    "crc": 393096675,
@@ -10704,21 +11052,21 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/METAGROSS.png",
-   "taille": 298616,
-   "crc": 2309662815,
-   "crc32": "89aaa85f"
+   "taille": 19927,
+   "crc": 1979619698,
+   "crc32": "75fe9972"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/METAGROSS_1.png",
-   "taille": 122557,
-   "crc": 1094964200,
-   "crc32": "4143d3e8"
+   "taille": 74539,
+   "crc": 1778089806,
+   "crc32": "69fb7f4e"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/METANG.png",
-   "taille": 592738,
-   "crc": 325779415,
-   "crc32": "136affd7"
+   "taille": 21932,
+   "crc": 1187497657,
+   "crc32": "46c7c6b9"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/METAPOD.png",
@@ -10728,9 +11076,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/MIGALARQUE.png",
-   "taille": 20803,
-   "crc": 3310300283,
-   "crc32": "c54f2c7b"
+   "taille": 25012,
+   "crc": 1057731803,
+   "crc32": "3f0bb4db"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/MIGHTYENA.png",
@@ -10752,15 +11100,27 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/MONFERNO.png",
-   "taille": 82800,
-   "crc": 4048784906,
-   "crc32": "f1538e0a"
+   "taille": 24542,
+   "crc": 2673497798,
+   "crc32": "9f5a56c6"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/MUNCHLAX.png",
-   "taille": 30542,
-   "crc": 4150589010,
-   "crc32": "f764f652"
+   "taille": 9751,
+   "crc": 2514167789,
+   "crc32": "95db27ed"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Front shiny/MUNNA.png",
+   "taille": 43197,
+   "crc": 1895551159,
+   "crc32": "70fbd0b7"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Front shiny/MUSHARNA.png",
+   "taille": 21810,
+   "crc": 1104360900,
+   "crc32": "41d335c4"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/NIDOKING.png",
@@ -10932,9 +11292,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/SEVIPER.png",
-   "taille": 69435,
-   "crc": 3425618332,
-   "crc32": "cc2ec99c"
+   "taille": 19449,
+   "crc": 3093981386,
+   "crc32": "b86a68ca"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/SHELGON.png",
@@ -10944,15 +11304,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/SHINX.png",
-   "taille": 20425,
-   "crc": 3662119922,
-   "crc32": "da4783f2"
+   "taille": 9704,
+   "crc": 2973133114,
+   "crc32": "b136693a"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/SHINX_female.png",
-   "taille": 20425,
-   "crc": 3662119922,
-   "crc32": "da4783f2"
+   "taille": 9704,
+   "crc": 2973133114,
+   "crc32": "b136693a"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/SKUNTANK_101.png",
@@ -10986,9 +11346,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/SNORLAX.png",
-   "taille": 12690,
-   "crc": 86077410,
-   "crc32": "05216fe2"
+   "taille": 26567,
+   "crc": 3816298014,
+   "crc32": "e378161e"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Front shiny/SNORLAX_1.png",
+   "taille": 62850,
+   "crc": 4109152479,
+   "crc32": "f4ecb0df"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/SPECTRALI.png",
@@ -11069,6 +11435,12 @@
    "crc32": "45d7d674"
   },
   {
+   "chemin": "Graphics/Pokemon/Front shiny/VIPERION.png",
+   "taille": 28733,
+   "crc": 1605690925,
+   "crc32": "5fb4e62d"
+  },
+  {
    "chemin": "Graphics/Pokemon/Front shiny/VOLCARTOR.png",
    "taille": 68014,
    "crc": 2803676009,
@@ -11094,9 +11466,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/ZANGOOSE.png",
-   "taille": 43958,
-   "crc": 3015624028,
-   "crc32": "b3bec55c"
+   "taille": 22045,
+   "crc": 514351023,
+   "crc32": "1ea85faf"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/ZEBSTRIKA.png",
@@ -11106,15 +11478,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/ZUBAT.png",
-   "taille": 5917,
-   "crc": 652123642,
-   "crc32": "26de9dfa"
+   "taille": 36879,
+   "crc": 874159737,
+   "crc32": "341a9e79"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/ZUBAT_female.png",
-   "taille": 5833,
-   "crc": 3634181783,
-   "crc32": "d89d3697"
+   "taille": 36879,
+   "crc": 874159737,
+   "crc32": "341a9e79"
   },
   {
    "chemin": "Graphics/Pokemon/Front/ABRA.png",
@@ -11154,9 +11526,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/ARBOK.png",
-   "taille": 46242,
-   "crc": 2625769768,
-   "crc32": "9c821128"
+   "taille": 37737,
+   "crc": 1974559708,
+   "crc32": "75b163dc"
   },
   {
    "chemin": "Graphics/Pokemon/Front/ARON.png",
@@ -11172,9 +11544,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/BELDUM.png",
-   "taille": 58326,
-   "crc": 1965620802,
-   "crc32": "7528fe42"
+   "taille": 11090,
+   "crc": 3781196305,
+   "crc32": "e1607a11"
   },
   {
    "chemin": "Graphics/Pokemon/Front/BLASTOISE.png",
@@ -11256,33 +11628,33 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/CHARIZARD.png",
-   "taille": 166358,
-   "crc": 2154974917,
-   "crc32": "80724ec5"
+   "taille": 140031,
+   "crc": 2530788998,
+   "crc32": "96d8c686"
   },
   {
    "chemin": "Graphics/Pokemon/Front/CHARIZARD_2.png",
-   "taille": 74981,
-   "crc": 4115388052,
-   "crc32": "f54bd694"
+   "taille": 133217,
+   "crc": 2672895565,
+   "crc32": "9f51264d"
   },
   {
    "chemin": "Graphics/Pokemon/Front/CHARMANDER.png",
-   "taille": 18010,
-   "crc": 2479446895,
-   "crc32": "93c95b6f"
+   "taille": 9802,
+   "crc": 557113672,
+   "crc32": "2134e148"
   },
   {
    "chemin": "Graphics/Pokemon/Front/CHARMELEON.png",
-   "taille": 29176,
-   "crc": 2800579891,
-   "crc32": "a6ed7533"
+   "taille": 21044,
+   "crc": 1396258670,
+   "crc32": "5339376e"
   },
   {
    "chemin": "Graphics/Pokemon/Front/CHIMCHAR.png",
-   "taille": 39554,
-   "crc": 972031192,
-   "crc32": "39f004d8"
+   "taille": 6415,
+   "crc": 3547051649,
+   "crc32": "d36bb681"
   },
   {
    "chemin": "Graphics/Pokemon/Front/COMBEE.png",
@@ -11298,9 +11670,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/CROBAT.png",
-   "taille": 11578,
-   "crc": 1932434437,
-   "crc32": "732e9c05"
+   "taille": 55004,
+   "crc": 583079433,
+   "crc32": "22c11609"
   },
   {
    "chemin": "Graphics/Pokemon/Front/DIALGA.png",
@@ -11309,10 +11681,34 @@
    "crc32": "4d8ac0d0"
   },
   {
+   "chemin": "Graphics/Pokemon/Front/DODRIO.png",
+   "taille": 24866,
+   "crc": 2991415259,
+   "crc32": "b24d5fdb"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Front/DODRIO_female.png",
+   "taille": 24866,
+   "crc": 2991415259,
+   "crc32": "b24d5fdb"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Front/DODUO.png",
+   "taille": 15016,
+   "crc": 770846521,
+   "crc32": "2df22f39"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Front/DODUO_female.png",
+   "taille": 15016,
+   "crc": 770846521,
+   "crc32": "2df22f39"
+  },
+  {
    "chemin": "Graphics/Pokemon/Front/EKANS.png",
-   "taille": 21362,
-   "crc": 3995668277,
-   "crc32": "ee290f35"
+   "taille": 11892,
+   "crc": 2144113615,
+   "crc32": "7fcc93cf"
   },
   {
    "chemin": "Graphics/Pokemon/Front/EMPOLEON.png",
@@ -11370,15 +11766,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/GOLBAT.png",
-   "taille": 7345,
-   "crc": 429935477,
-   "crc32": "19a04b75"
+   "taille": 46832,
+   "crc": 3157789589,
+   "crc32": "bc380b95"
   },
   {
    "chemin": "Graphics/Pokemon/Front/GOLBAT_female.png",
-   "taille": 36801,
-   "crc": 194061040,
-   "crc32": "0b9122f0"
+   "taille": 44990,
+   "crc": 1948634437,
+   "crc32": "7425cd45"
   },
   {
    "chemin": "Graphics/Pokemon/Front/GROTLE.png",
@@ -11388,21 +11784,21 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/GYARADOS.png",
-   "taille": 31298,
-   "crc": 1607572472,
-   "crc32": "5fd19bf8"
+   "taille": 55352,
+   "crc": 39694004,
+   "crc32": "025daeb4"
   },
   {
    "chemin": "Graphics/Pokemon/Front/GYARADOS_1.png",
-   "taille": 95772,
-   "crc": 1704770501,
-   "crc32": "659cbbc5"
+   "taille": 81330,
+   "crc": 1056942558,
+   "crc32": "3effa9de"
   },
   {
    "chemin": "Graphics/Pokemon/Front/GYARADOS_female.png",
-   "taille": 31298,
-   "crc": 1607572472,
-   "crc32": "5fd19bf8"
+   "taille": 55352,
+   "crc": 39694004,
+   "crc32": "025daeb4"
   },
   {
    "chemin": "Graphics/Pokemon/Front/HAUNTER.png",
@@ -11418,15 +11814,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/INFERNAPE.png",
-   "taille": 92516,
-   "crc": 3427113914,
-   "crc32": "cc459bba"
+   "taille": 44413,
+   "crc": 1424504142,
+   "crc32": "54e8354e"
   },
   {
    "chemin": "Graphics/Pokemon/Front/INFERNAPE_101.png",
-   "taille": 466765,
-   "crc": 1363721229,
-   "crc32": "5148bc0d"
+   "taille": 48567,
+   "crc": 3699493701,
+   "crc32": "dc81cb45"
   },
   {
    "chemin": "Graphics/Pokemon/Front/IVYSAUR.png",
@@ -11484,27 +11880,27 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/LUXIO.png",
-   "taille": 55211,
-   "crc": 3507604473,
-   "crc32": "d111cbf9"
+   "taille": 35936,
+   "crc": 1114359410,
+   "crc32": "426bc672"
   },
   {
    "chemin": "Graphics/Pokemon/Front/LUXIO_female.png",
-   "taille": 55211,
-   "crc": 3507604473,
-   "crc32": "d111cbf9"
+   "taille": 35936,
+   "crc": 1114359410,
+   "crc32": "426bc672"
   },
   {
    "chemin": "Graphics/Pokemon/Front/LUXRAY.png",
-   "taille": 77541,
-   "crc": 1899462822,
-   "crc32": "713780a6"
+   "taille": 50358,
+   "crc": 3578703635,
+   "crc32": "d54eaf13"
   },
   {
    "chemin": "Graphics/Pokemon/Front/LUXRAY_female.png",
-   "taille": 77541,
-   "crc": 1899462822,
-   "crc32": "713780a6"
+   "taille": 50358,
+   "crc": 3578703635,
+   "crc32": "d54eaf13"
   },
   {
    "chemin": "Graphics/Pokemon/Front/MACHAMP.png",
@@ -11549,6 +11945,12 @@
    "crc32": "dea96456"
   },
   {
+   "chemin": "Graphics/Pokemon/Front/MANGLAME.png",
+   "taille": 43660,
+   "crc": 3874697233,
+   "crc32": "e6f33011"
+  },
+  {
    "chemin": "Graphics/Pokemon/Front/MEOWSTIC.png",
    "taille": 12072,
    "crc": 1333599123,
@@ -11568,21 +11970,21 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/METAGROSS.png",
-   "taille": 301190,
-   "crc": 1647340418,
-   "crc32": "62306b82"
+   "taille": 19339,
+   "crc": 582872936,
+   "crc32": "22bdef68"
   },
   {
    "chemin": "Graphics/Pokemon/Front/METAGROSS_1.png",
-   "taille": 120481,
-   "crc": 1845303544,
-   "crc32": "6dfd18f8"
+   "taille": 76004,
+   "crc": 397142067,
+   "crc32": "17abe833"
   },
   {
    "chemin": "Graphics/Pokemon/Front/METANG.png",
-   "taille": 609577,
-   "crc": 1338104182,
-   "crc32": "4fc1d976"
+   "taille": 22599,
+   "crc": 1929872168,
+   "crc32": "73078328"
   },
   {
    "chemin": "Graphics/Pokemon/Front/METAPOD.png",
@@ -11592,9 +11994,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/MIGALARQUE.png",
-   "taille": 20157,
-   "crc": 1166909287,
-   "crc32": "458d9f67"
+   "taille": 25091,
+   "crc": 1779887281,
+   "crc32": "6a16ecb1"
   },
   {
    "chemin": "Graphics/Pokemon/Front/MIGHTYENA.png",
@@ -11616,15 +12018,27 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/MONFERNO.png",
-   "taille": 86209,
-   "crc": 2976005514,
-   "crc32": "b1623d8a"
+   "taille": 24681,
+   "crc": 2562344098,
+   "crc32": "98ba44a2"
   },
   {
    "chemin": "Graphics/Pokemon/Front/MUNCHLAX.png",
-   "taille": 30494,
-   "crc": 812125802,
-   "crc32": "30680e6a"
+   "taille": 9812,
+   "crc": 2278175806,
+   "crc32": "87ca343e"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Front/MUNNA.png",
+   "taille": 44049,
+   "crc": 3172959328,
+   "crc32": "bd1f8460"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Front/MUSHARNA.png",
+   "taille": 22367,
+   "crc": 351219957,
+   "crc32": "14ef30f5"
   },
   {
    "chemin": "Graphics/Pokemon/Front/NIDOKING.png",
@@ -11796,9 +12210,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/SEVIPER.png",
-   "taille": 69356,
-   "crc": 411478739,
-   "crc32": "1886aad3"
+   "taille": 16009,
+   "crc": 2867722321,
+   "crc32": "aaedf851"
   },
   {
    "chemin": "Graphics/Pokemon/Front/SHELGON.png",
@@ -11808,15 +12222,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/SHINX.png",
-   "taille": 20551,
-   "crc": 1711596047,
-   "crc32": "6604e20f"
+   "taille": 9738,
+   "crc": 1606181678,
+   "crc32": "5fbc632e"
   },
   {
    "chemin": "Graphics/Pokemon/Front/SHINX_female.png",
-   "taille": 20551,
-   "crc": 1711596047,
-   "crc32": "6604e20f"
+   "taille": 9738,
+   "crc": 1606181678,
+   "crc32": "5fbc632e"
   },
   {
    "chemin": "Graphics/Pokemon/Front/SKUNTANK_101.png",
@@ -11850,9 +12264,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/SNORLAX.png",
-   "taille": 12483,
-   "crc": 2606233093,
-   "crc32": "9b57f605"
+   "taille": 26445,
+   "crc": 2364689066,
+   "crc32": "8cf24aaa"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Front/SNORLAX_1.png",
+   "taille": 62443,
+   "crc": 1873471510,
+   "crc32": "6faae816"
   },
   {
    "chemin": "Graphics/Pokemon/Front/SPECTRALI.png",
@@ -11933,6 +12353,12 @@
    "crc32": "7c4bb666"
   },
   {
+   "chemin": "Graphics/Pokemon/Front/VIPERION.png",
+   "taille": 28806,
+   "crc": 2769020791,
+   "crc32": "a50be777"
+  },
+  {
    "chemin": "Graphics/Pokemon/Front/VOLCARTOR.png",
    "taille": 68386,
    "crc": 2052653433,
@@ -11958,9 +12384,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/ZANGOOSE.png",
-   "taille": 43888,
-   "crc": 2138221528,
-   "crc32": "7f72abd8"
+   "taille": 33032,
+   "crc": 689864907,
+   "crc32": "291e80cb"
   },
   {
    "chemin": "Graphics/Pokemon/Front/ZEBSTRIKA.png",
@@ -11970,15 +12396,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/ZUBAT.png",
-   "taille": 26079,
-   "crc": 1846347983,
-   "crc32": "6e0d08cf"
+   "taille": 37705,
+   "crc": 4102349285,
+   "crc32": "f484e1e5"
   },
   {
    "chemin": "Graphics/Pokemon/Front/ZUBAT_female.png",
-   "taille": 26079,
-   "crc": 1846347983,
-   "crc32": "6e0d08cf"
+   "taille": 37705,
+   "crc": 4102349285,
+   "crc32": "f484e1e5"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/ABRA.png",
@@ -12012,9 +12438,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/ARBOK.png",
-   "taille": 4484,
-   "crc": 1332244637,
-   "crc32": "4f68709d"
+   "taille": 2908,
+   "crc": 2264626581,
+   "crc32": "86fb7595"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/ARON.png",
@@ -12030,9 +12456,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/BELDUM.png",
-   "taille": 1050,
-   "crc": 2068055289,
-   "crc32": "7b4404f9"
+   "taille": 1113,
+   "crc": 3791758606,
+   "crc32": "e201a50e"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/BLASTOISE.png",
@@ -12102,33 +12528,33 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/CHARIZARD.png",
-   "taille": 1833,
-   "crc": 3505911737,
-   "crc32": "d0f7f7b9"
+   "taille": 1878,
+   "crc": 2873718517,
+   "crc32": "ab4976f5"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/CHARIZARD_2.png",
-   "taille": 2035,
-   "crc": 2389626146,
-   "crc32": "8e6ecd22"
+   "taille": 2998,
+   "crc": 2144608288,
+   "crc32": "7fd42020"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/CHARMANDER.png",
-   "taille": 1221,
-   "crc": 3110895947,
-   "crc32": "b96c814b"
+   "taille": 1201,
+   "crc": 1312627294,
+   "crc32": "4e3d1a5e"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/CHARMELEON.png",
-   "taille": 1617,
-   "crc": 907962878,
-   "crc32": "361e69fe"
+   "taille": 2163,
+   "crc": 3149034046,
+   "crc32": "bbb2723e"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/CHIMCHAR.png",
-   "taille": 1689,
-   "crc": 4204297044,
-   "crc32": "fa987b54"
+   "taille": 2675,
+   "crc": 1239987615,
+   "crc32": "49e8b59f"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/COMBEE.png",
@@ -12144,9 +12570,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/CROBAT.png",
-   "taille": 1233,
-   "crc": 2723633269,
-   "crc32": "a2575875"
+   "taille": 2757,
+   "crc": 1398075941,
+   "crc32": "5354f225"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/DIALGA.png",
@@ -12155,10 +12581,22 @@
    "crc32": "6a7d291b"
   },
   {
+   "chemin": "Graphics/Pokemon/Icons shiny/DODRIO.png",
+   "taille": 1451,
+   "crc": 129579899,
+   "crc32": "07b93b7b"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Icons shiny/DODUO.png",
+   "taille": 1578,
+   "crc": 1965083707,
+   "crc32": "7520cc3b"
+  },
+  {
    "chemin": "Graphics/Pokemon/Icons shiny/EKANS.png",
-   "taille": 3656,
-   "crc": 3570296541,
-   "crc32": "d4ce66dd"
+   "taille": 2489,
+   "crc": 3265163816,
+   "crc32": "c29e7228"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/EMPOLEON.png",
@@ -12210,9 +12648,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/GOLBAT.png",
-   "taille": 953,
-   "crc": 3217228183,
-   "crc32": "bfc30197"
+   "taille": 2915,
+   "crc": 1581686804,
+   "crc32": "5e46a014"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/GROTLE.png",
@@ -12222,21 +12660,21 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/GYARADOS.png",
-   "taille": 4441,
-   "crc": 1266451917,
-   "crc32": "4b7c85cd"
+   "taille": 5230,
+   "crc": 1547242391,
+   "crc32": "5c390b97"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/GYARADOS_1.png",
-   "taille": 10492,
-   "crc": 1709274909,
-   "crc32": "65e1771d"
+   "taille": 6706,
+   "crc": 1465612780,
+   "crc32": "575b79ec"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/GYARADOS_female.png",
-   "taille": 4441,
-   "crc": 1266451917,
-   "crc32": "4b7c85cd"
+   "taille": 5230,
+   "crc": 1547242391,
+   "crc32": "5c390b97"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/HAUNTER.png",
@@ -12252,15 +12690,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/INFERNAPE.png",
-   "taille": 2585,
-   "crc": 634598354,
-   "crc32": "25d333d2"
+   "taille": 4518,
+   "crc": 4012375693,
+   "crc32": "ef27fe8d"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/INFERNAPE_101.png",
-   "taille": 3672,
-   "crc": 4293056548,
-   "crc32": "ffe2d824"
+   "taille": 5471,
+   "crc": 396038928,
+   "crc32": "179b1310"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/IVYSAUR.png",
@@ -12312,15 +12750,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/LUXIO.png",
-   "taille": 3957,
-   "crc": 2388169755,
-   "crc32": "8e58941b"
+   "taille": 3100,
+   "crc": 1153634771,
+   "crc32": "44c311d3"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/LUXRAY.png",
-   "taille": 4124,
-   "crc": 1120556296,
-   "crc32": "42ca5508"
+   "taille": 4414,
+   "crc": 1824621472,
+   "crc32": "6cc183a0"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/MACHAMP.png",
@@ -12365,6 +12803,12 @@
    "crc32": "e5e0d835"
   },
   {
+   "chemin": "Graphics/Pokemon/Icons shiny/MANGLAME.png",
+   "taille": 1975,
+   "crc": 2095401802,
+   "crc32": "7ce54b4a"
+  },
+  {
    "chemin": "Graphics/Pokemon/Icons shiny/MEOWSTIC.png",
    "taille": 1595,
    "crc": 3275495515,
@@ -12384,21 +12828,21 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/METAGROSS.png",
-   "taille": 1878,
-   "crc": 967494737,
-   "crc32": "39aacc51"
+   "taille": 1861,
+   "crc": 2353697120,
+   "crc32": "8c4a9160"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/METAGROSS_1.png",
-   "taille": 1936,
-   "crc": 363629899,
-   "crc32": "15ac8d4b"
+   "taille": 1998,
+   "crc": 2535582314,
+   "crc32": "9721ea6a"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/METANG.png",
-   "taille": 1643,
-   "crc": 2625332403,
-   "crc32": "9c7b64b3"
+   "taille": 1673,
+   "crc": 2655694370,
+   "crc32": "9e4aae22"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/METAPOD.png",
@@ -12408,9 +12852,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/MIGALARQUE.png",
-   "taille": 1603,
-   "crc": 594697689,
-   "crc32": "23725dd9"
+   "taille": 1859,
+   "crc": 2205916925,
+   "crc32": "837b9efd"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/MIGHTYENA.png",
@@ -12426,15 +12870,27 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/MONFERNO.png",
-   "taille": 1957,
-   "crc": 4264674422,
-   "crc32": "fe31c476"
+   "taille": 3360,
+   "crc": 2410086756,
+   "crc32": "8fa70164"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/MUNCHLAX.png",
-   "taille": 1767,
-   "crc": 3980738584,
-   "crc32": "ed454018"
+   "taille": 2072,
+   "crc": 1574761274,
+   "crc32": "5ddcf33a"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Icons shiny/MUNNA.png",
+   "taille": 667,
+   "crc": 3295669020,
+   "crc32": "c46feb1c"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Icons shiny/MUSHARNA.png",
+   "taille": 916,
+   "crc": 3691587315,
+   "crc32": "dc0926f3"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/NIDOKING.png",
@@ -12606,9 +13062,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/SEVIPER.png",
-   "taille": 1753,
-   "crc": 1990323456,
-   "crc32": "76a1ed00"
+   "taille": 1099,
+   "crc": 3645230226,
+   "crc32": "d945cc92"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/SHELGON.png",
@@ -12618,9 +13074,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/SHINX.png",
-   "taille": 2995,
-   "crc": 3503572242,
-   "crc32": "d0d44512"
+   "taille": 2468,
+   "crc": 3906462272,
+   "crc32": "e8d7e240"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/SKUNTANK_101.png",
@@ -12654,9 +13110,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/SNORLAX.png",
-   "taille": 3068,
-   "crc": 607144180,
-   "crc32": "243048f4"
+   "taille": 4014,
+   "crc": 4264220690,
+   "crc32": "fe2ad812"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Icons shiny/SNORLAX_1.png",
+   "taille": 3669,
+   "crc": 1358026986,
+   "crc32": "50f1d8ea"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/SPECTRALI.png",
@@ -12731,6 +13193,12 @@
    "crc32": "53f464f6"
   },
   {
+   "chemin": "Graphics/Pokemon/Icons shiny/VIPERION.png",
+   "taille": 1837,
+   "crc": 3085933396,
+   "crc32": "b7ef9b54"
+  },
+  {
    "chemin": "Graphics/Pokemon/Icons shiny/VOLCARTOR.png",
    "taille": 1526,
    "crc": 3585330470,
@@ -12756,9 +13224,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/ZANGOOSE.png",
-   "taille": 1500,
-   "crc": 3441548688,
-   "crc32": "cd21dd90"
+   "taille": 1291,
+   "crc": 364087187,
+   "crc32": "15b38793"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/ZEBSTRIKA.png",
@@ -12768,9 +13236,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/ZUBAT.png",
-   "taille": 962,
-   "crc": 3158987093,
-   "crc32": "bc4a5155"
+   "taille": 2503,
+   "crc": 306636883,
+   "crc32": "1246e853"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/ABRA.png",
@@ -12804,9 +13272,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons/ARBOK.png",
-   "taille": 4784,
-   "crc": 1055236816,
-   "crc32": "3ee5a2d0"
+   "taille": 3015,
+   "crc": 2604310779,
+   "crc32": "9b3aa0fb"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/ARON.png",
@@ -12894,33 +13362,33 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons/CHARIZARD.png",
-   "taille": 1749,
-   "crc": 1458118733,
-   "crc32": "56e9204d"
+   "taille": 1738,
+   "crc": 184465344,
+   "crc32": "0afeb7c0"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/CHARIZARD_2.png",
-   "taille": 2177,
-   "crc": 4286798152,
-   "crc32": "ff835948"
+   "taille": 3576,
+   "crc": 4152542148,
+   "crc32": "f782c3c4"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/CHARMANDER.png",
-   "taille": 1226,
-   "crc": 187367759,
-   "crc32": "0b2b014f"
+   "taille": 1576,
+   "crc": 3565652042,
+   "crc32": "d487884a"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/CHARMELEON.png",
-   "taille": 1580,
-   "crc": 934929885,
-   "crc32": "37b9e5dd"
+   "taille": 2257,
+   "crc": 2576034580,
+   "crc32": "998b2b14"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/CHIMCHAR.png",
-   "taille": 1677,
-   "crc": 1185661334,
-   "crc32": "46abc196"
+   "taille": 2692,
+   "crc": 4033064641,
+   "crc32": "f063aec1"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/COMBEE.png",
@@ -12936,9 +13404,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons/CROBAT.png",
-   "taille": 2636,
-   "crc": 1007699818,
-   "crc32": "3c10476a"
+   "taille": 2695,
+   "crc": 2118078607,
+   "crc32": "7e3f508f"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/DIALGA.png",
@@ -12947,10 +13415,22 @@
    "crc32": "9a405395"
   },
   {
+   "chemin": "Graphics/Pokemon/Icons/DODRIO.png",
+   "taille": 1539,
+   "crc": 2970849890,
+   "crc32": "b1139262"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Icons/DODUO.png",
+   "taille": 1577,
+   "crc": 3909886820,
+   "crc32": "e90c2364"
+  },
+  {
    "chemin": "Graphics/Pokemon/Icons/EKANS.png",
-   "taille": 3785,
-   "crc": 2731328031,
-   "crc32": "a2ccc21f"
+   "taille": 2657,
+   "crc": 2673304162,
+   "crc32": "9f576262"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/EMPOLEON.png",
@@ -13002,9 +13482,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons/GOLBAT.png",
-   "taille": 1662,
-   "crc": 2617151243,
-   "crc32": "9bfe8f0b"
+   "taille": 2870,
+   "crc": 4290755255,
+   "crc32": "ffbfbab7"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/GROTLE.png",
@@ -13014,21 +13494,21 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons/GYARADOS.png",
-   "taille": 4449,
-   "crc": 1347516812,
-   "crc32": "5051798c"
+   "taille": 5069,
+   "crc": 3796355695,
+   "crc32": "e247ca6f"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/GYARADOS_1.png",
-   "taille": 10700,
-   "crc": 771096572,
-   "crc32": "2df5fffc"
+   "taille": 6670,
+   "crc": 4231893078,
+   "crc32": "fc3d9056"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/GYARADOS_female.png",
-   "taille": 4449,
-   "crc": 1347516812,
-   "crc32": "5051798c"
+   "taille": 5069,
+   "crc": 3796355695,
+   "crc32": "e247ca6f"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/HAUNTER.png",
@@ -13044,15 +13524,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons/INFERNAPE.png",
-   "taille": 2629,
-   "crc": 3971282735,
-   "crc32": "ecb4f72f"
+   "taille": 4537,
+   "crc": 1534160326,
+   "crc32": "5b716dc6"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/INFERNAPE_101.png",
-   "taille": 3692,
-   "crc": 735888514,
-   "crc32": "2bdcc482"
+   "taille": 5444,
+   "crc": 1669771952,
+   "crc32": "6386b2b0"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/IVYSAUR.png",
@@ -13104,15 +13584,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons/LUXIO.png",
-   "taille": 3965,
-   "crc": 3057062967,
-   "crc32": "b6371437"
+   "taille": 2975,
+   "crc": 3889615520,
+   "crc32": "e7d6d2a0"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/LUXRAY.png",
-   "taille": 4174,
-   "crc": 2641584726,
-   "crc32": "9d736256"
+   "taille": 4423,
+   "crc": 206803917,
+   "crc32": "0c5393cd"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/MACHAMP.png",
@@ -13155,6 +13635,12 @@
    "taille": 1422,
    "crc": 4149005600,
    "crc32": "f74ccd20"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Icons/MANGLAME.png",
+   "taille": 1976,
+   "crc": 1683677115,
+   "crc32": "645adfbb"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/MEOWSTIC.png",
@@ -13200,9 +13686,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons/MIGALARQUE.png",
-   "taille": 1613,
-   "crc": 3067577800,
-   "crc32": "b6d785c8"
+   "taille": 1769,
+   "crc": 4105917527,
+   "crc32": "f4bb5457"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/MIGHTYENA.png",
@@ -13218,15 +13704,27 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons/MONFERNO.png",
-   "taille": 1954,
-   "crc": 2634826051,
-   "crc32": "9d0c4143"
+   "taille": 3366,
+   "crc": 2318433041,
+   "crc32": "8a307b11"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/MUNCHLAX.png",
-   "taille": 1746,
-   "crc": 1933862919,
-   "crc32": "73446807"
+   "taille": 2139,
+   "crc": 4172351714,
+   "crc32": "f8b108e2"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Icons/MUNNA.png",
+   "taille": 671,
+   "crc": 3651658242,
+   "crc32": "d9a7e202"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Icons/MUSHARNA.png",
+   "taille": 916,
+   "crc": 1177893733,
+   "crc32": "46353b65"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/NIDOKING.png",
@@ -13398,9 +13896,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons/SEVIPER.png",
-   "taille": 1611,
-   "crc": 3850046087,
-   "crc32": "e57b0a87"
+   "taille": 2079,
+   "crc": 957417350,
+   "crc32": "39110786"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/SHELGON.png",
@@ -13410,9 +13908,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons/SHINX.png",
-   "taille": 3344,
-   "crc": 1690685168,
-   "crc32": "64c5cef0"
+   "taille": 2549,
+   "crc": 3625705382,
+   "crc32": "d81bdfa6"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/SKUNTANK_101.png",
@@ -13446,9 +13944,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons/SNORLAX.png",
-   "taille": 3066,
-   "crc": 1175093382,
-   "crc32": "460a8086"
+   "taille": 4079,
+   "crc": 2721810961,
+   "crc32": "a23b8a11"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Icons/SNORLAX_1.png",
+   "taille": 3617,
+   "crc": 1502620445,
+   "crc32": "59902b1d"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/SPECTRALI.png",
@@ -13523,6 +14027,12 @@
    "crc32": "92a06300"
   },
   {
+   "chemin": "Graphics/Pokemon/Icons/VIPERION.png",
+   "taille": 1922,
+   "crc": 2553550705,
+   "crc32": "98341771"
+  },
+  {
    "chemin": "Graphics/Pokemon/Icons/VOLCARTOR.png",
    "taille": 1493,
    "crc": 3684095252,
@@ -13548,9 +14058,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons/ZANGOOSE.png",
-   "taille": 1486,
-   "crc": 1429047008,
-   "crc32": "552d86e0"
+   "taille": 2420,
+   "crc": 3643590709,
+   "crc32": "d92cc835"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/ZEBSTRIKA.png",
@@ -13560,9 +14070,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons/ZUBAT.png",
-   "taille": 1853,
-   "crc": 3965310245,
-   "crc32": "ec59d525"
+   "taille": 2426,
+   "crc": 1170508344,
+   "crc32": "45c48a38"
   },
   {
    "chemin": "Graphics/Tilesets/Creditos.png",
@@ -14046,9 +14556,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 8267,
-   "crc": 2965653246,
-   "crc32": "b0c446fe"
+   "taille": 9343,
+   "crc": 1260861032,
+   "crc32": "4b273668"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -14059,14 +14569,14 @@
   {
    "chemin": "PBS/encounters.txt",
    "taille": 31976,
-   "crc": 760763242,
-   "crc32": "2d58536a"
+   "crc": 752413985,
+   "crc32": "2cd8ed21"
   },
   {
    "chemin": "PBS/items.txt",
-   "taille": 235119,
-   "crc": 258668265,
-   "crc32": "0f6af6e9"
+   "taille": 235403,
+   "crc": 3755701036,
+   "crc32": "dfdb732c"
   },
   {
    "chemin": "PBS/map_metadata.txt",
@@ -14088,39 +14598,45 @@
   },
   {
    "chemin": "PBS/pokemon.txt",
-   "taille": 1583977,
-   "crc": 3279845114,
-   "crc32": "c37e76fa"
+   "taille": 1591178,
+   "crc": 707756867,
+   "crc32": "2a2f8343"
   },
   {
    "chemin": "PBS/pokemon_forms.txt",
-   "taille": 176962,
-   "crc": 2736575640,
-   "crc32": "a31cd498"
+   "taille": 176938,
+   "crc": 560629508,
+   "crc32": "216a8704"
   },
   {
    "chemin": "PBS/pokemon_forms_fakemon.txt",
-   "taille": 202435,
-   "crc": 2950264833,
-   "crc32": "afd97801"
+   "taille": 202766,
+   "crc": 2956336431,
+   "crc32": "b0361d2f"
   },
   {
    "chemin": "PBS/pokemon_metrics.txt",
-   "taille": 124579,
-   "crc": 3537747906,
-   "crc32": "d2ddbfc2"
+   "taille": 124815,
+   "crc": 1151432789,
+   "crc32": "44a17855"
   },
   {
    "chemin": "PBS/pokemon_metrics_fakemon.txt",
-   "taille": 19226,
-   "crc": 2742154073,
-   "crc32": "a371f359"
+   "taille": 19355,
+   "crc": 429438398,
+   "crc32": "1998b5be"
+  },
+  {
+   "chemin": "PBS/pokemon_metrics_female.txt",
+   "taille": 1845,
+   "crc": 2151307180,
+   "crc32": "803a57ac"
   },
   {
    "chemin": "PBS/pokemon_metrics_forms.txt",
-   "taille": 21981,
-   "crc": 885266178,
-   "crc32": "34c41702"
+   "taille": 22005,
+   "crc": 3387770780,
+   "crc32": "c9ed479c"
   },
   {
    "chemin": "PBS/pokemon_metrics_gmax.txt",
@@ -14130,9 +14646,9 @@
   },
   {
    "chemin": "PBS/regional_dexes.txt",
-   "taille": 5409,
-   "crc": 3445006608,
-   "crc32": "cd56a110"
+   "taille": 5427,
+   "crc": 2047965418,
+   "crc32": "7a1178ea"
   },
   {
    "chemin": "PBS/trainer_types.txt",
@@ -14142,9 +14658,9 @@
   },
   {
    "chemin": "PBS/trainers.txt",
-   "taille": 243306,
-   "crc": 3388003201,
-   "crc32": "c9f0d381"
+   "taille": 243792,
+   "crc": 2285743333,
+   "crc32": "883dace5"
   },
   {
    "chemin": "Plugins/999_AWN_Correctifs FR 01/001_Correctifs_FR_01.rb",
@@ -14437,38 +14953,31 @@
  ],
  "supprimer": [
   "Audio/SE/Cries/CHARIZARD_1.ogg",
-  "Graphics/Items/SNORLAXITE.png",
   "Graphics/Pokemon/Back shiny/BLASTOISE_2.png",
   "Graphics/Pokemon/Back shiny/CHARIZARD_1.png",
   "Graphics/Pokemon/Back shiny/GENGAR_2.png",
-  "Graphics/Pokemon/Back shiny/SNORLAX_1.png",
   "Graphics/Pokemon/Back shiny/VENUSAUR_2.png",
   "Graphics/Pokemon/Back/BLASTOISE_2.png",
   "Graphics/Pokemon/Back/CHARIZARD_1.png",
   "Graphics/Pokemon/Back/GENGAR_2.png",
-  "Graphics/Pokemon/Back/SNORLAX_1.png",
   "Graphics/Pokemon/Back/VENUSAUR_2.png",
   "Graphics/Pokemon/Front shiny/BLASTOISE_2.png",
   "Graphics/Pokemon/Front shiny/CHARIZARD_1.png",
   "Graphics/Pokemon/Front shiny/GENGAR_2.png",
-  "Graphics/Pokemon/Front shiny/SNORLAX_1.png",
   "Graphics/Pokemon/Front shiny/VENUSAUR_2.png",
   "Graphics/Pokemon/Front/BLASTOISE_2.png",
   "Graphics/Pokemon/Front/CHARIZARD_1.png",
   "Graphics/Pokemon/Front/GENGAR_2.png",
-  "Graphics/Pokemon/Front/SNORLAX_1.png",
   "Graphics/Pokemon/Front/VENUSAUR_2.png",
   "Graphics/Pokemon/Icons shiny/BLASTOISE_2.png",
   "Graphics/Pokemon/Icons shiny/CHARIZARD_1.png",
   "Graphics/Pokemon/Icons shiny/CHARIZARD_3.png",
   "Graphics/Pokemon/Icons shiny/GENGAR_2.png",
-  "Graphics/Pokemon/Icons shiny/SNORLAX_1.png",
   "Graphics/Pokemon/Icons shiny/VENUSAUR_2.png",
   "Graphics/Pokemon/Icons/BLASTOISE_2.png",
   "Graphics/Pokemon/Icons/CHARIZARD_1.png",
   "Graphics/Pokemon/Icons/CHARIZARD_3.png",
   "Graphics/Pokemon/Icons/GENGAR_2.png",
-  "Graphics/Pokemon/Icons/SNORLAX_1.png",
   "Graphics/Pokemon/Icons/VENUSAUR_2.png"
  ]
 }
