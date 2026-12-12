@@ -1,7 +1,7 @@
 {
- "version": "1.1.13",
- "date": "2026-12-12 18:57",
- "nouveautes": "",
+ "version": "1.1.14",
+ "date": "2026-12-12 19:08",
+ "nouveautes": "- Combat en ligne : corrigé pour les nouvelles versions de JoiPlay (RPG Maker Plugin 1.23 et plus)",
  "encodage": "base64",
  "fichiers": [
   {
@@ -600,9 +600,9 @@
   },
   {
    "chemin": "Data/PluginScripts.rxdata",
-   "taille": 1253115,
-   "crc": 2228524022,
-   "crc32": "84d493f6"
+   "taille": 1253198,
+   "crc": 4188853260,
+   "crc32": "f9acd40c"
   },
   {
    "chemin": "Data/Scripts.rxdata",
@@ -14556,9 +14556,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 10572,
-   "crc": 952798959,
-   "crc32": "38ca8eef"
+   "taille": 10695,
+   "crc": 3600769701,
+   "crc32": "d69f62a5"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -14682,9 +14682,9 @@
   },
   {
    "chemin": "Plugins/Cable Club/[001] Cable Club Client/001_Connection_Communication.rb",
-   "taille": 5748,
-   "crc": 395011295,
-   "crc32": "178b64df"
+   "taille": 5938,
+   "crc": 3949037546,
+   "crc32": "eb6187ea"
   },
   {
    "chemin": "Plugins/Cable Club/[001] Cable Club Client/006_CableClub_UI.rb",
