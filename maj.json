@@ -1,7 +1,7 @@
 {
- "version": "1.1.9",
- "date": "2026-12-12 13:46",
- "nouveautes": "",
+ "version": "1.1.10",
+ "date": "2026-12-12 17:38",
+ "nouveautes": "- Combat en ligne : le code de la salle se tape sur un pavé de chiffres dans le jeu, plus besoin du clavier du téléphone",
  "encodage": "base64",
  "fichiers": [
   {
@@ -600,9 +600,9 @@
   },
   {
    "chemin": "Data/PluginScripts.rxdata",
-   "taille": 1249023,
-   "crc": 3194310495,
-   "crc32": "be654f5f"
+   "taille": 1252122,
+   "crc": 3703873589,
+   "crc32": "dcc4a035"
   },
   {
    "chemin": "Data/Scripts.rxdata",
@@ -14556,9 +14556,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 9646,
-   "crc": 3877647250,
-   "crc32": "e7203392"
+   "taille": 10079,
+   "crc": 3230550909,
+   "crc32": "c08e4b7d"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -14682,9 +14682,9 @@
   },
   {
    "chemin": "Plugins/Cable Club/[001] Cable Club Client/006_CableClub_UI.rb",
-   "taille": 49173,
-   "crc": 2958045302,
-   "crc32": "b0503076"
+   "taille": 61264,
+   "crc": 2197114526,
+   "crc32": "82f54e9e"
   },
   {
    "chemin": "Plugins/Challenge Modes/002_Rule Select.rb",
