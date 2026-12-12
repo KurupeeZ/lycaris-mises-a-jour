@@ -1,7 +1,7 @@
 {
- "version": "1.1.11",
- "date": "2026-12-12 17:48",
- "nouveautes": "- Combat en ligne : si la connexion échoue, le jeu dit maintenant pourquoi au lieu d'afficher le message de fin",
+ "version": "1.1.12",
+ "date": "2026-12-12 17:55",
+ "nouveautes": "- Combat en ligne : le jeu ne se ferme plus si la connexion échoue, il affiche l'erreur",
  "encodage": "base64",
  "fichiers": [
   {
@@ -600,9 +600,9 @@
   },
   {
    "chemin": "Data/PluginScripts.rxdata",
-   "taille": 1252434,
-   "crc": 3665339094,
-   "crc32": "da78a2d6"
+   "taille": 1252686,
+   "crc": 485947553,
+   "crc32": "1cf6f8a1"
   },
   {
    "chemin": "Data/Scripts.rxdata",
@@ -14556,9 +14556,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 10266,
-   "crc": 2690690694,
-   "crc32": "a060ae86"
+   "taille": 10444,
+   "crc": 4103130641,
+   "crc32": "f490ce11"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -14688,9 +14688,9 @@
   },
   {
    "chemin": "Plugins/Cable Club/[001] Cable Club Client/006_CableClub_UI.rb",
-   "taille": 61680,
-   "crc": 1322471307,
-   "crc32": "4ed34f8b"
+   "taille": 62214,
+   "crc": 2139570947,
+   "crc32": "7f874303"
   },
   {
    "chemin": "Plugins/Challenge Modes/002_Rule Select.rb",
