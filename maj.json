@@ -1,7 +1,7 @@
 {
- "version": "1.2.1",
- "date": "2026-12-16 13:20",
- "nouveautes": "- Si le jeu se fige, l'endroit du blocage est noté dans errorlog.txt (à envoyer à KurupeeZ).\n- Nouvelles animations pour des formes Lycaris (Florizarre, Tortank, Papilusion, Nidoqueen, Nidoking, Tarpaud, Alakazam, Flagadoss, Camérupt, Torterra, Pingoléon, Apireine, Spectrali, Wailord, Milobellus et d'autres).",
+ "version": "1.2.2",
+ "date": "2026-12-16 13:41",
+ "nouveautes": "- Combat en ligne : le jeu ne se fige plus quand un Pokémon au nom accentué (Léchouille, Medhyèna...) attaque, et les PV restent identiques des deux côtés.",
  "encodage": "base64",
  "fichiers": [
   {
@@ -600,9 +600,9 @@
   },
   {
    "chemin": "Data/PluginScripts.rxdata",
-   "taille": 1255554,
-   "crc": 4031096724,
-   "crc32": "f045a794"
+   "taille": 1255747,
+   "crc": 2365057549,
+   "crc32": "8cf7ea0d"
   },
   {
    "chemin": "Data/Scripts.rxdata",
@@ -14580,9 +14580,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 11260,
-   "crc": 1913565869,
-   "crc32": "720eb2ad"
+   "taille": 11446,
+   "crc": 2572069653,
+   "crc32": "994eab15"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -14693,6 +14693,12 @@
    "crc32": "68fbb5e2"
   },
   {
+   "chemin": "Plugins/Advanced AI System/2_Move_Intelligence/Move_Memory.rb",
+   "taille": 11221,
+   "crc": 926465993,
+   "crc32": "3738bfc9"
+  },
+  {
    "chemin": "Plugins/BW Key Items/BW Key Item.rb",
    "taille": 6329,
    "crc": 2597485910,
@@ -14706,9 +14712,9 @@
   },
   {
    "chemin": "Plugins/Cable Club/[001] Cable Club Client/001_Connection_Communication.rb",
-   "taille": 5938,
-   "crc": 3949037546,
-   "crc32": "eb6187ea"
+   "taille": 6107,
+   "crc": 816616310,
+   "crc32": "30ac9376"
   },
   {
    "chemin": "Plugins/Cable Club/[001] Cable Club Client/003_Battle_CableClub.rb",
