@@ -1,7 +1,7 @@
 {
- "version": "1.2.3",
- "date": "2026-12-20 02:04",
- "nouveautes": "- Combat en ligne : les PV restent identiques sur les deux appareils (PC et JoiPlay)\n- Les attaques lancées par l'adversaire ne s'affichent plus à l'envers\n- Méga-Staross a un nouveau design animé (Œil psychique), avec son shiny Éclipse\n- Animations corrigées : Boskara (tête de dos) et Kadabra (sceptre qui disparaissait)\n- Équipes des Champions retouchées (Major Bob, Erika, Koga, Sabrina, Auguste et plusieurs revanches)",
+ "version": "1.2.4",
+ "date": "2026-12-20 02:58",
+ "nouveautes": "- Expérience : les Pokémon qui combattent gagnent 50 % d'EXP en plus, ceux qui restent dans l'équipe en gagnent moins. Pensez à changer de Pokémon pendant les combats !",
  "encodage": "base64",
  "fichiers": [
   {
@@ -606,9 +606,9 @@
   },
   {
    "chemin": "Data/PluginScripts.rxdata",
-   "taille": 1257040,
-   "crc": 3777165016,
-   "crc32": "e122f6d8"
+   "taille": 1257319,
+   "crc": 4146202856,
+   "crc32": "f72208e8"
   },
   {
    "chemin": "Data/Scripts.rxdata",
@@ -14586,9 +14586,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 12252,
-   "crc": 206115080,
-   "crc32": "0c491108"
+   "taille": 12450,
+   "crc": 4122360561,
+   "crc32": "f5b63af1"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -14820,9 +14820,9 @@
   },
   {
    "chemin": "Plugins/Level Caps EX/001_Main.rb",
-   "taille": 16988,
-   "crc": 1330531198,
-   "crc32": "4f4e4b7e"
+   "taille": 17424,
+   "crc": 2382102435,
+   "crc32": "8dfbffa3"
   },
   {
    "chemin": "Plugins/Lycaris Erreurs/erreurs_lycaris.rb",
