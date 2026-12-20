@@ -1,7 +1,7 @@
 {
- "version": "1.2.4",
- "date": "2026-12-20 02:58",
- "nouveautes": "- Expérience : les Pokémon qui combattent gagnent 50 % d'EXP en plus, ceux qui restent dans l'équipe en gagnent moins. Pensez à changer de Pokémon pendant les combats !",
+ "version": "1.2.5",
+ "date": "2026-12-20 12:21",
+ "nouveautes": "- Lyca a maintenant sa longue tresse quand elle se déplace : marche, course, vélo, surf, pêche, objet ramassé et carte du monde.",
  "encodage": "base64",
  "fichiers": [
   {
@@ -7398,39 +7398,39 @@
   },
   {
    "chemin": "Graphics/Characters/POKEMONTRAINER_Lyca.png",
-   "taille": 18133,
-   "crc": 1351601387,
-   "crc32": "508fcceb"
+   "taille": 21424,
+   "crc": 516491704,
+   "crc32": "1ec909b8"
   },
   {
    "chemin": "Graphics/Characters/POKEMONTRAINER_Lyca_2.png",
-   "taille": 21020,
-   "crc": 1708458114,
-   "crc32": "65d50082"
+   "taille": 23284,
+   "crc": 3885829985,
+   "crc32": "e79d0f61"
   },
   {
    "chemin": "Graphics/Characters/POKEMONTRAINER_Lyca_bike.png",
-   "taille": 18263,
-   "crc": 2560736740,
-   "crc32": "98a1bde4"
+   "taille": 20764,
+   "crc": 1696449924,
+   "crc32": "651dc584"
   },
   {
    "chemin": "Graphics/Characters/POKEMONTRAINER_Lyca_fish_offset.png",
-   "taille": 28812,
-   "crc": 3392869001,
-   "crc32": "ca3b1289"
+   "taille": 33568,
+   "crc": 3444262410,
+   "crc32": "cd4b460a"
   },
   {
    "chemin": "Graphics/Characters/POKEMONTRAINER_Lyca_run.png",
-   "taille": 16748,
-   "crc": 3549086544,
-   "crc32": "d38ac350"
+   "taille": 18236,
+   "crc": 3929990750,
+   "crc32": "ea3ee65e"
   },
   {
    "chemin": "Graphics/Characters/POKEMONTRAINER_Lyca_surf.png",
-   "taille": 18317,
-   "crc": 2575507990,
-   "crc32": "99832216"
+   "taille": 17650,
+   "crc": 1167150878,
+   "crc32": "45914f1e"
   },
   {
    "chemin": "Graphics/Characters/POKEMONTRAINER_Nagisa.png",
@@ -14508,9 +14508,9 @@
   },
   {
    "chemin": "Graphics/UI French/Town Map/player_POKEMONTRAINER_Lyca.png",
-   "taille": 1372,
-   "crc": 89780223,
-   "crc32": "0559efff"
+   "taille": 1493,
+   "crc": 2812262104,
+   "crc32": "a79fb6d8"
   },
   {
    "chemin": "Graphics/UI French/Town Map/player_POKEMONTRAINER_Nagisa.png",
@@ -14556,9 +14556,9 @@
   },
   {
    "chemin": "Graphics/UI/Town Map/player_POKEMONTRAINER_Lyca.png",
-   "taille": 1372,
-   "crc": 89780223,
-   "crc32": "0559efff"
+   "taille": 1493,
+   "crc": 2812262104,
+   "crc32": "a79fb6d8"
   },
   {
    "chemin": "Graphics/UI/Town Map/player_POKEMONTRAINER_Nagisa.png",
@@ -14586,9 +14586,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 12450,
-   "crc": 4122360561,
-   "crc32": "f5b63af1"
+   "taille": 12604,
+   "crc": 1457757381,
+   "crc32": "56e39cc5"
   },
   {
    "chemin": "PBS/abilities.txt",
