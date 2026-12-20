@@ -1,7 +1,7 @@
 {
- "version": "1.2.2",
- "date": "2026-12-16 13:41",
- "nouveautes": "- Combat en ligne : le jeu ne se fige plus quand un Pokémon au nom accentué (Léchouille, Medhyèna...) attaque, et les PV restent identiques des deux côtés.",
+ "version": "1.2.3",
+ "date": "2026-12-20 02:04",
+ "nouveautes": "- Combat en ligne : les PV restent identiques sur les deux appareils (PC et JoiPlay)\n- Les attaques lancées par l'adversaire ne s'affichent plus à l'envers\n- Méga-Staross a un nouveau design animé (Œil psychique), avec son shiny Éclipse\n- Animations corrigées : Boskara (tête de dos) et Kadabra (sceptre qui disparaissait)\n- Équipes des Champions retouchées (Major Bob, Erika, Koga, Sabrina, Auguste et plusieurs revanches)",
  "encodage": "base64",
  "fichiers": [
   {
@@ -353,6 +353,12 @@
    "crc32": "7e1ff5de"
   },
   {
+   "chemin": "Data/Map078.rxdata",
+   "taille": 46633,
+   "crc": 1350259137,
+   "crc32": "507b51c1"
+  },
+  {
    "chemin": "Data/Map080.rxdata",
    "taille": 45428,
    "crc": 488123774,
@@ -600,9 +606,9 @@
   },
   {
    "chemin": "Data/PluginScripts.rxdata",
-   "taille": 1255747,
-   "crc": 2365057549,
-   "crc32": "8cf7ea0d"
+   "taille": 1257040,
+   "crc": 3777165016,
+   "crc32": "e122f6d8"
   },
   {
    "chemin": "Data/Scripts.rxdata",
@@ -672,9 +678,9 @@
   },
   {
    "chemin": "Data/species_metrics.dat",
-   "taille": 149847,
-   "crc": 2696018695,
-   "crc32": "a0b1fb07"
+   "taille": 149848,
+   "crc": 2848503802,
+   "crc32": "a9c8b7fa"
   },
   {
    "chemin": "Data/trainer_types.dat",
@@ -684,9 +690,9 @@
   },
   {
    "chemin": "Data/trainers.dat",
-   "taille": 186334,
-   "crc": 1970335970,
-   "crc32": "7570f0e2"
+   "taille": 186619,
+   "crc": 520746147,
+   "crc32": "1f09f4a3"
   },
   {
    "chemin": "Graphics/Animations/a_la_queue_moderne.png",
@@ -7824,9 +7830,9 @@
   },
   {
    "chemin": "Graphics/Items/STARMINITE.png",
-   "taille": 447,
-   "crc": 4251622412,
-   "crc32": "fd6a9c0c"
+   "taille": 491,
+   "crc": 3580765061,
+   "crc32": "d56e2385"
   },
   {
    "chemin": "Graphics/Items/TORTERRANITE.png",
@@ -8772,9 +8778,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/BLITZLE.png",
-   "taille": 38987,
-   "crc": 2880475111,
-   "crc32": "abb08fe7"
+   "taille": 5659,
+   "crc": 1757936802,
+   "crc32": "68c7fca2"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/BUIZEL.png",
@@ -8934,9 +8940,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/ESPURR.png",
-   "taille": 6438,
-   "crc": 1017762361,
-   "crc32": "3ca9d239"
+   "taille": 13990,
+   "crc": 2753296674,
+   "crc32": "a41bf922"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/FLOATZEL.png",
@@ -8988,9 +8994,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/GROTLE.png",
-   "taille": 9445,
-   "crc": 341310354,
-   "crc32": "1457fb92"
+   "taille": 9260,
+   "crc": 1650823186,
+   "crc32": "62659012"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/GYARADOS.png",
@@ -9018,9 +9024,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/HONCHKROW_101.png",
-   "taille": 36844,
-   "crc": 2773034149,
-   "crc32": "a54924a5"
+   "taille": 21543,
+   "crc": 1741555095,
+   "crc32": "67ce0597"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/INFERNAPE.png",
@@ -9042,15 +9048,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/KADABRA.png",
-   "taille": 26702,
-   "crc": 761583334,
-   "crc32": "2d64d6e6"
+   "taille": 28651,
+   "crc": 2634415503,
+   "crc32": "9d05fd8f"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/KADABRA_female.png",
-   "taille": 26702,
-   "crc": 761583334,
-   "crc32": "2d64d6e6"
+   "taille": 28651,
+   "crc": 2634415503,
+   "crc32": "9d05fd8f"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/KRICKETUNE_101.png",
@@ -9162,21 +9168,21 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/MEOWSTIC.png",
-   "taille": 11161,
-   "crc": 3157483315,
-   "crc32": "bc335f33"
+   "taille": 21830,
+   "crc": 2224623838,
+   "crc32": "849910de"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/MEOWSTIC_1.png",
-   "taille": 34753,
-   "crc": 2016510483,
-   "crc32": "78318213"
+   "taille": 33060,
+   "crc": 1462696714,
+   "crc32": "572efb0a"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/MEOWSTIC_2.png",
-   "taille": 49147,
-   "crc": 762293225,
-   "crc32": "2d6fabe9"
+   "taille": 38130,
+   "crc": 1716819508,
+   "crc32": "66549634"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/METAGROSS.png",
@@ -9366,9 +9372,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/PURUGLY_101.png",
-   "taille": 22920,
-   "crc": 2319426160,
-   "crc32": "8a3fa270"
+   "taille": 56060,
+   "crc": 1042939300,
+   "crc32": "3e29fda4"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/RAICHU.png",
@@ -9450,9 +9456,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/SKUNTANK_101.png",
-   "taille": 25415,
-   "crc": 4009721292,
-   "crc32": "eeff7dcc"
+   "taille": 35497,
+   "crc": 2799674208,
+   "crc32": "a6dfa360"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/SLOWBRO.png",
@@ -9504,9 +9510,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/STARMIE_1.png",
-   "taille": 103828,
-   "crc": 4077343071,
-   "crc32": "f307515f"
+   "taille": 61413,
+   "crc": 4213350855,
+   "crc32": "fb22a1c7"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/TORTERRA.png",
@@ -9522,9 +9528,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/TOXICROAK_101.png",
-   "taille": 43830,
-   "crc": 3305588973,
-   "crc32": "c50748ed"
+   "taille": 31892,
+   "crc": 2877571932,
+   "crc32": "ab84435c"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/TRAPINCH.png",
@@ -9606,9 +9612,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/ZEBSTRIKA.png",
-   "taille": 55432,
-   "crc": 4029414823,
-   "crc32": "f02bfda7"
+   "taille": 26990,
+   "crc": 1566198202,
+   "crc32": "5d5a49ba"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/ZUBAT.png",
@@ -9696,9 +9702,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/BLITZLE.png",
-   "taille": 39012,
-   "crc": 164314633,
-   "crc32": "09cb3e09"
+   "taille": 5793,
+   "crc": 199565405,
+   "crc32": "0be5205d"
   },
   {
    "chemin": "Graphics/Pokemon/Back/BUIZEL.png",
@@ -9858,9 +9864,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/ESPURR.png",
-   "taille": 6407,
-   "crc": 3545360511,
-   "crc32": "d351e87f"
+   "taille": 14014,
+   "crc": 2568054263,
+   "crc32": "991165f7"
   },
   {
    "chemin": "Graphics/Pokemon/Back/FLOATZEL.png",
@@ -9912,9 +9918,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/GROTLE.png",
-   "taille": 9470,
-   "crc": 697585883,
-   "crc32": "299450db"
+   "taille": 9318,
+   "crc": 3584851760,
+   "crc32": "d5ac7f30"
   },
   {
    "chemin": "Graphics/Pokemon/Back/GYARADOS.png",
@@ -9942,9 +9948,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/HONCHKROW_101.png",
-   "taille": 36841,
-   "crc": 4083703542,
-   "crc32": "f3685ef6"
+   "taille": 21602,
+   "crc": 132885524,
+   "crc32": "07ebac14"
   },
   {
    "chemin": "Graphics/Pokemon/Back/INFERNAPE.png",
@@ -9966,15 +9972,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/KADABRA.png",
-   "taille": 26592,
-   "crc": 669498980,
-   "crc32": "27e7be64"
+   "taille": 28560,
+   "crc": 674426651,
+   "crc32": "2832ef1b"
   },
   {
    "chemin": "Graphics/Pokemon/Back/KADABRA_female.png",
-   "taille": 26592,
-   "crc": 669498980,
-   "crc32": "27e7be64"
+   "taille": 28560,
+   "crc": 674426651,
+   "crc32": "2832ef1b"
   },
   {
    "chemin": "Graphics/Pokemon/Back/KRICKETUNE_101.png",
@@ -10086,21 +10092,21 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/MEOWSTIC.png",
-   "taille": 10801,
-   "crc": 258155235,
-   "crc32": "0f6322e3"
+   "taille": 21414,
+   "crc": 2091552851,
+   "crc32": "7caa9053"
   },
   {
    "chemin": "Graphics/Pokemon/Back/MEOWSTIC_1.png",
-   "taille": 34924,
-   "crc": 3177054980,
-   "crc32": "bd5e0304"
+   "taille": 33099,
+   "crc": 2354685402,
+   "crc32": "8c59a5da"
   },
   {
    "chemin": "Graphics/Pokemon/Back/MEOWSTIC_2.png",
-   "taille": 47932,
-   "crc": 1364572536,
-   "crc32": "5155b978"
+   "taille": 37731,
+   "crc": 1473993069,
+   "crc32": "57db596d"
   },
   {
    "chemin": "Graphics/Pokemon/Back/METAGROSS.png",
@@ -10290,9 +10296,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/PURUGLY_101.png",
-   "taille": 24213,
-   "crc": 3413509350,
-   "crc32": "cb7604e6"
+   "taille": 57163,
+   "crc": 1750819174,
+   "crc32": "685b6166"
   },
   {
    "chemin": "Graphics/Pokemon/Back/RAICHU.png",
@@ -10374,9 +10380,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/SKUNTANK_101.png",
-   "taille": 25370,
-   "crc": 1925743879,
-   "crc32": "72c88507"
+   "taille": 35379,
+   "crc": 358655478,
+   "crc32": "1560a5f6"
   },
   {
    "chemin": "Graphics/Pokemon/Back/SLOWBRO.png",
@@ -10428,9 +10434,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/STARMIE_1.png",
-   "taille": 105004,
-   "crc": 14000435,
-   "crc32": "00d5a133"
+   "taille": 61858,
+   "crc": 873133410,
+   "crc32": "340af562"
   },
   {
    "chemin": "Graphics/Pokemon/Back/TORTERRA.png",
@@ -10446,9 +10452,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/TOXICROAK_101.png",
-   "taille": 43466,
-   "crc": 4061075040,
-   "crc32": "f20f1660"
+   "taille": 31974,
+   "crc": 1585127313,
+   "crc32": "5e7b1f91"
   },
   {
    "chemin": "Graphics/Pokemon/Back/TRAPINCH.png",
@@ -10530,9 +10536,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/ZEBSTRIKA.png",
-   "taille": 55888,
-   "crc": 691560492,
-   "crc32": "2938602c"
+   "taille": 26362,
+   "crc": 3280847169,
+   "crc32": "c38dc141"
   },
   {
    "chemin": "Graphics/Pokemon/Back/ZUBAT.png",
@@ -10650,9 +10656,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/BLITZLE.png",
-   "taille": 43434,
-   "crc": 3219934019,
-   "crc32": "bfec4b43"
+   "taille": 16518,
+   "crc": 524007239,
+   "crc32": "1f3bb747"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/BUIZEL.png",
@@ -10812,9 +10818,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/ESPURR.png",
-   "taille": 11528,
-   "crc": 3552418822,
-   "crc32": "d3bd9c06"
+   "taille": 15856,
+   "crc": 1336033106,
+   "crc32": "4fa23f52"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/FLOATZEL.png",
@@ -10896,9 +10902,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/HONCHKROW_101.png",
-   "taille": 35439,
-   "crc": 1253386765,
-   "crc32": "4ab52a0d"
+   "taille": 21686,
+   "crc": 4244459330,
+   "crc32": "fcfd4f42"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/INFERNAPE.png",
@@ -10920,15 +10926,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/KADABRA.png",
-   "taille": 46352,
-   "crc": 529044379,
-   "crc32": "1f88939b"
+   "taille": 45206,
+   "crc": 1846774462,
+   "crc32": "6e138abe"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/KADABRA_female.png",
-   "taille": 46352,
-   "crc": 529044379,
-   "crc32": "1f88939b"
+   "taille": 45206,
+   "crc": 1846774462,
+   "crc32": "6e138abe"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/KRICKETUNE_101.png",
@@ -11040,21 +11046,21 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/MEOWSTIC.png",
-   "taille": 12165,
-   "crc": 393096675,
-   "crc32": "176e2de3"
+   "taille": 32325,
+   "crc": 239122971,
+   "crc32": "0e40ba1b"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/MEOWSTIC_1.png",
-   "taille": 118323,
-   "crc": 3612603594,
-   "crc32": "d753f4ca"
+   "taille": 17824,
+   "crc": 2928222372,
+   "crc32": "ae8920a4"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/MEOWSTIC_2.png",
-   "taille": 53142,
-   "crc": 2017060354,
-   "crc32": "7839e602"
+   "taille": 46350,
+   "crc": 1108445840,
+   "crc32": "42118a90"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/MEOWSTIC_female.png",
@@ -11250,9 +11256,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/PURUGLY_101.png",
-   "taille": 31351,
-   "crc": 2975764243,
-   "crc32": "b15e8f13"
+   "taille": 79892,
+   "crc": 2769558829,
+   "crc32": "a5141d2d"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/RAICHU.png",
@@ -11334,9 +11340,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/SKUNTANK_101.png",
-   "taille": 30592,
-   "crc": 477803782,
-   "crc32": "1c7ab506"
+   "taille": 66943,
+   "crc": 4119497861,
+   "crc32": "f58a8c85"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/SLOWBRO.png",
@@ -11388,9 +11394,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/STARMIE_1.png",
-   "taille": 100858,
-   "crc": 3684363672,
-   "crc32": "db9aed98"
+   "taille": 68921,
+   "crc": 1529602237,
+   "crc32": "5b2be0bd"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/TORTERRA.png",
@@ -11406,9 +11412,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/TOXICROAK_101.png",
-   "taille": 58657,
-   "crc": 4130884990,
-   "crc32": "f6384d7e"
+   "taille": 35809,
+   "crc": 3041070363,
+   "crc32": "b5430d1b"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/TRAPINCH.png",
@@ -11490,9 +11496,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/ZEBSTRIKA.png",
-   "taille": 72842,
-   "crc": 2733683074,
-   "crc32": "a2f0b182"
+   "taille": 47153,
+   "crc": 2537434748,
+   "crc32": "973e2e7c"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/ZUBAT.png",
@@ -11580,9 +11586,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/BLITZLE.png",
-   "taille": 44098,
-   "crc": 2767971614,
-   "crc32": "a4fbe51e"
+   "taille": 16521,
+   "crc": 1332540275,
+   "crc32": "4f6cf373"
   },
   {
    "chemin": "Graphics/Pokemon/Front/BUIZEL.png",
@@ -11742,9 +11748,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/ESPURR.png",
-   "taille": 11319,
-   "crc": 53750071,
-   "crc32": "03342937"
+   "taille": 15719,
+   "crc": 711127466,
+   "crc32": "2a62f1aa"
   },
   {
    "chemin": "Graphics/Pokemon/Front/FLOATZEL.png",
@@ -11826,9 +11832,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/HONCHKROW_101.png",
-   "taille": 35462,
-   "crc": 4180346800,
-   "crc32": "f92b07b0"
+   "taille": 21578,
+   "crc": 1097712548,
+   "crc32": "416dc3a4"
   },
   {
    "chemin": "Graphics/Pokemon/Front/INFERNAPE.png",
@@ -11850,15 +11856,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/KADABRA.png",
-   "taille": 46407,
-   "crc": 1339558711,
-   "crc32": "4fd80b37"
+   "taille": 45269,
+   "crc": 2257437799,
+   "crc32": "868dc467"
   },
   {
    "chemin": "Graphics/Pokemon/Front/KADABRA_female.png",
-   "taille": 46407,
-   "crc": 1339558711,
-   "crc32": "4fd80b37"
+   "taille": 45269,
+   "crc": 2257437799,
+   "crc32": "868dc467"
   },
   {
    "chemin": "Graphics/Pokemon/Front/KRICKETUNE_101.png",
@@ -11970,21 +11976,21 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/MEOWSTIC.png",
-   "taille": 12072,
-   "crc": 1333599123,
-   "crc32": "4f7d1b93"
+   "taille": 31903,
+   "crc": 3311716011,
+   "crc32": "c564c6ab"
   },
   {
    "chemin": "Graphics/Pokemon/Front/MEOWSTIC_1.png",
-   "taille": 117240,
-   "crc": 1312991387,
-   "crc32": "4e42a89b"
+   "taille": 17198,
+   "crc": 2579934110,
+   "crc32": "99c6ab9e"
   },
   {
    "chemin": "Graphics/Pokemon/Front/MEOWSTIC_2.png",
-   "taille": 51553,
-   "crc": 445758648,
-   "crc32": "1a91bcb8"
+   "taille": 45244,
+   "crc": 1631394218,
+   "crc32": "613d19aa"
   },
   {
    "chemin": "Graphics/Pokemon/Front/METAGROSS.png",
@@ -12174,9 +12180,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/PURUGLY_101.png",
-   "taille": 31542,
-   "crc": 1072449860,
-   "crc32": "3fec4944"
+   "taille": 82032,
+   "crc": 828220086,
+   "crc32": "315da2b6"
   },
   {
    "chemin": "Graphics/Pokemon/Front/RAICHU.png",
@@ -12258,9 +12264,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/SKUNTANK_101.png",
-   "taille": 30128,
-   "crc": 1410853140,
-   "crc32": "5417e914"
+   "taille": 68182,
+   "crc": 1633163568,
+   "crc32": "61581930"
   },
   {
    "chemin": "Graphics/Pokemon/Front/SLOWBRO.png",
@@ -12312,9 +12318,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/STARMIE_1.png",
-   "taille": 101257,
-   "crc": 703980964,
-   "crc32": "29f5e5a4"
+   "taille": 68016,
+   "crc": 2575643355,
+   "crc32": "998532db"
   },
   {
    "chemin": "Graphics/Pokemon/Front/TORTERRA.png",
@@ -12330,9 +12336,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/TOXICROAK_101.png",
-   "taille": 58768,
-   "crc": 3364269976,
-   "crc32": "c886af98"
+   "taille": 36257,
+   "crc": 2978139117,
+   "crc32": "b182cbed"
   },
   {
    "chemin": "Graphics/Pokemon/Front/TRAPINCH.png",
@@ -12414,9 +12420,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/ZEBSTRIKA.png",
-   "taille": 73718,
-   "crc": 1092835808,
-   "crc32": "412359e0"
+   "taille": 47105,
+   "crc": 3618934823,
+   "crc32": "d7b49027"
   },
   {
    "chemin": "Graphics/Pokemon/Front/ZUBAT.png",
@@ -13158,9 +13164,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/STARMIE_1.png",
-   "taille": 3931,
-   "crc": 2624792881,
-   "crc32": "9c732931"
+   "taille": 4572,
+   "crc": 1266793745,
+   "crc32": "4b81bd11"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/TORTERRA.png",
@@ -13992,9 +13998,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons/STARMIE_1.png",
-   "taille": 3628,
-   "crc": 1671814199,
-   "crc32": "63a5dc37"
+   "taille": 4379,
+   "crc": 3166468454,
+   "crc32": "bcbc7966"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/TORTERRA.png",
@@ -14100,9 +14106,9 @@
   },
   {
    "chemin": "Graphics/Tilesets/Creditos.png",
-   "taille": 470711,
-   "crc": 3984118625,
-   "crc32": "ed78d361"
+   "taille": 472461,
+   "crc": 938264639,
+   "crc32": "37ecc83f"
   },
   {
    "chemin": "Graphics/Titles French/splash2.png",
@@ -14580,9 +14586,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 11446,
-   "crc": 2572069653,
-   "crc32": "994eab15"
+   "taille": 12252,
+   "crc": 206115080,
+   "crc32": "0c491108"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -14640,9 +14646,9 @@
   },
   {
    "chemin": "PBS/pokemon_metrics.txt",
-   "taille": 124815,
-   "crc": 1151432789,
-   "crc32": "44a17855"
+   "taille": 124819,
+   "crc": 4276558798,
+   "crc32": "fee71bce"
   },
   {
    "chemin": "PBS/pokemon_metrics_fakemon.txt",
@@ -14682,9 +14688,9 @@
   },
   {
    "chemin": "PBS/trainers.txt",
-   "taille": 244097,
-   "crc": 701387346,
-   "crc32": "29ce5252"
+   "taille": 244617,
+   "crc": 248072167,
+   "crc32": "0ec947e7"
   },
   {
    "chemin": "Plugins/999_AWN_Correctifs FR 01/001_Correctifs_FR_01.rb",
@@ -14736,9 +14742,9 @@
   },
   {
    "chemin": "Plugins/Cable Club/[001] Cable Club Client/009_RNG_Patch.rb",
-   "taille": 18881,
-   "crc": 3593139557,
-   "crc32": "d62af565"
+   "taille": 19845,
+   "crc": 3144074545,
+   "crc32": "bb66c531"
   },
   {
    "chemin": "Plugins/Challenge Modes/002_Rule Select.rb",
@@ -14757,6 +14763,12 @@
    "taille": 3976,
    "crc": 2606924183,
    "crc32": "9b628197"
+  },
+  {
+   "chemin": "Plugins/Deluxe Battle Kit/[000] Essentials Patches/[005] Updated Effects.rb",
+   "taille": 43358,
+   "crc": 748848332,
+   "crc32": "2ca284cc"
   },
   {
    "chemin": "Plugins/Deluxe Battle Kit/[002] Midbattle Scripting/[001] Midbattle Overwrites.rb",
@@ -14903,6 +14915,12 @@
    "crc32": "191346b0"
   },
   {
+   "chemin": "Plugins/Misc Scripts Lycaris/025_Animations_adversaire.rb",
+   "taille": 1620,
+   "crc": 3252115526,
+   "crc32": "c1d75846"
+  },
+  {
    "chemin": "Plugins/Modular UI Scenes/[001] Summary UI/[003] Summary Rewrites.rb",
    "taille": 15978,
    "crc": 382794507,
@@ -14991,12 +15009,6 @@
    "taille": 112264,
    "crc": 2773502971,
    "crc32": "a5504bfb"
-  },
-  {
-   "chemin": "errorlog.txt",
-   "taille": 1659,
-   "crc": 3689588468,
-   "crc32": "dbeaa6f4"
   },
   {
    "chemin": "espagnol_vu.txt",
