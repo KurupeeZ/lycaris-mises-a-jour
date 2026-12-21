@@ -1,7 +1,7 @@
 {
- "version": "1.2.6",
- "date": "2026-12-21 03:02",
- "nouveautes": "- Attaques à plusieurs coups (Combo-Griffe, Lame Tachyonique, Double Pied...) : chaque coup joue la nouvelle animation\n- Têtarte évolue en Tarpaud en gagnant un niveau avec la Roche Royale, de jour comme de nuit\n- La Mélokrikite n'est plus vendue par le vendeur de Méga-Gemmes de Céladopole\n- Pokédex : Mistigrix mâle et femelle peuvent méga-évoluer\n- Pokédex : la fiche « Données » ne bloque plus le jeu\n- Les gérants du casino parlent français\n- Pingoléon : aile le long du corps quand il marche à gauche\n- Galegon : nouvelle animation (bouche et eau qui bougent)",
+ "version": "1.2.7",
+ "date": "2026-12-21 13:42",
+ "nouveautes": "- Quand l'adversaire attaque, 106 attaques (Rafale Psy, Ultralaser, Laser Glace, Lance-Soleil, Surf...) jouent la nouvelle animation\n- Attaques à plusieurs coups (Combo-Griffe, Lame Tachyonique, Double Pied...) : chaque coup joue la nouvelle animation\n- Têtarte évolue en Tarpaud en gagnant un niveau avec la Roche Royale, de jour comme de nuit\n- Pokédex : Mistigrix mâle et femelle peuvent méga-évoluer\n- Pokédex : la fiche « Données » ne bloque plus le jeu\n- Les gérants du casino parlent français\n- Pingoléon : aile le long du corps quand il marche à gauche\n- Galegon : nouvelle animation (bouche et eau qui bougent)",
  "encodage": "base64",
  "fichiers": [
   {
@@ -606,9 +606,9 @@
   },
   {
    "chemin": "Data/PluginScripts.rxdata",
-   "taille": 1258525,
-   "crc": 4109426543,
-   "crc32": "f4f0df6f"
+   "taille": 1258684,
+   "crc": 2997862894,
+   "crc32": "b2afc1ee"
   },
   {
    "chemin": "Data/Scripts.rxdata",
@@ -14586,9 +14586,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 13269,
-   "crc": 1734659909,
-   "crc32": "6764cf45"
+   "taille": 13320,
+   "crc": 3776480058,
+   "crc32": "e118833a"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -14940,9 +14940,9 @@
   },
   {
    "chemin": "Plugins/Misc Scripts Lycaris/026_Animations_coups_multiples.rb",
-   "taille": 873,
-   "crc": 2723865088,
-   "crc32": "a25ae200"
+   "taille": 1201,
+   "crc": 1753776183,
+   "crc32": "68888037"
   },
   {
    "chemin": "Plugins/Misc Scripts Lycaris/027_PokeAPI_hors_ligne.rb",
