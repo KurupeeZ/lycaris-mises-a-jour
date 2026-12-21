@@ -1,7 +1,7 @@
 {
- "version": "1.2.5",
- "date": "2026-12-20 12:21",
- "nouveautes": "- Lyca a maintenant sa longue tresse quand elle se déplace : marche, course, vélo, surf, pêche, objet ramassé et carte du monde.",
+ "version": "1.2.6",
+ "date": "2026-12-21 03:02",
+ "nouveautes": "- Attaques à plusieurs coups (Combo-Griffe, Lame Tachyonique, Double Pied...) : chaque coup joue la nouvelle animation\n- Têtarte évolue en Tarpaud en gagnant un niveau avec la Roche Royale, de jour comme de nuit\n- La Mélokrikite n'est plus vendue par le vendeur de Méga-Gemmes de Céladopole\n- Pokédex : Mistigrix mâle et femelle peuvent méga-évoluer\n- Pokédex : la fiche « Données » ne bloque plus le jeu\n- Les gérants du casino parlent français\n- Pingoléon : aile le long du corps quand il marche à gauche\n- Galegon : nouvelle animation (bouche et eau qui bougent)",
  "encodage": "base64",
  "fichiers": [
   {
@@ -354,9 +354,9 @@
   },
   {
    "chemin": "Data/Map078.rxdata",
-   "taille": 46633,
-   "crc": 1350259137,
-   "crc32": "507b51c1"
+   "taille": 46648,
+   "crc": 776586294,
+   "crc32": "2e49c436"
   },
   {
    "chemin": "Data/Map080.rxdata",
@@ -606,9 +606,9 @@
   },
   {
    "chemin": "Data/PluginScripts.rxdata",
-   "taille": 1257319,
-   "crc": 4146202856,
-   "crc32": "f72208e8"
+   "taille": 1258525,
+   "crc": 4109426543,
+   "crc32": "f4f0df6f"
   },
   {
    "chemin": "Data/Scripts.rxdata",
@@ -672,9 +672,9 @@
   },
   {
    "chemin": "Data/species.dat",
-   "taille": 1321823,
-   "crc": 1250607400,
-   "crc32": "4a8ac128"
+   "taille": 1321829,
+   "crc": 3941591696,
+   "crc32": "eaefea90"
   },
   {
    "chemin": "Data/species_metrics.dat",
@@ -6108,9 +6108,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/EMPOLEON.png",
-   "taille": 29124,
-   "crc": 4178509634,
-   "crc32": "f90eff42"
+   "taille": 30027,
+   "crc": 2382144117,
+   "crc32": "8dfca275"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/ESPURR.png",
@@ -6774,9 +6774,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers/EMPOLEON.png",
-   "taille": 29438,
-   "crc": 88625084,
-   "crc32": "05484fbc"
+   "taille": 29594,
+   "crc": 3523972645,
+   "crc32": "d20b8e25"
   },
   {
    "chemin": "Graphics/Characters/Followers/ESPURR.png",
@@ -9066,9 +9066,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/LAIRON.png",
-   "taille": 24684,
-   "crc": 2926241848,
-   "crc32": "ae6ae838"
+   "taille": 15773,
+   "crc": 769659969,
+   "crc32": "2de01441"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/LAPRAS.png",
@@ -9990,9 +9990,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/LAIRON.png",
-   "taille": 24602,
-   "crc": 1835627687,
-   "crc32": "6d6974a7"
+   "taille": 15720,
+   "crc": 2590483565,
+   "crc32": "9a67a46d"
   },
   {
    "chemin": "Graphics/Pokemon/Back/LAPRAS.png",
@@ -10944,9 +10944,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/LAIRON.png",
-   "taille": 32254,
-   "crc": 1299183754,
-   "crc32": "4d6ff88a"
+   "taille": 22535,
+   "crc": 3827054735,
+   "crc32": "e41c388f"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/LAPRAS.png",
@@ -11874,9 +11874,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/LAIRON.png",
-   "taille": 32271,
-   "crc": 264186104,
-   "crc32": "0fbf28f8"
+   "taille": 22909,
+   "crc": 3282272904,
+   "crc32": "c3a38288"
   },
   {
    "chemin": "Graphics/Pokemon/Front/LAPRAS.png",
@@ -14586,9 +14586,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 12604,
-   "crc": 1457757381,
-   "crc32": "56e39cc5"
+   "taille": 13269,
+   "crc": 1734659909,
+   "crc32": "6764cf45"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -14628,9 +14628,9 @@
   },
   {
    "chemin": "PBS/pokemon.txt",
-   "taille": 1591178,
-   "crc": 3326794109,
-   "crc32": "c64ad97d"
+   "taille": 1591175,
+   "crc": 820549438,
+   "crc32": "30e8973e"
   },
   {
    "chemin": "PBS/pokemon_forms.txt",
@@ -14813,6 +14813,18 @@
    "crc32": "6e2d47c7"
   },
   {
+   "chemin": "Plugins/Hall de la Fama BW/005_hall_of_fame_gen3.rb",
+   "taille": 15828,
+   "crc": 448941348,
+   "crc32": "1ac24d24"
+  },
+  {
+   "chemin": "Plugins/Hall de la Fama BW/007_hall_of_fame_gen5.rb",
+   "taille": 42361,
+   "crc": 4076321180,
+   "crc32": "f2f7b99c"
+  },
+  {
    "chemin": "Plugins/Intro Versus/001_script_principal.rb",
    "taille": 30224,
    "crc": 3240092269,
@@ -14841,6 +14853,12 @@
    "taille": 20056,
    "crc": 4150195208,
    "crc32": "f75ef408"
+  },
+  {
+   "chemin": "Plugins/Misc Scripts Lycaris/000_Scripts_menores.rb",
+   "taille": 23817,
+   "crc": 979966409,
+   "crc32": "3a6919c9"
   },
   {
    "chemin": "Plugins/Misc Scripts Lycaris/006_Encuentros_clasico.rb",
@@ -14921,6 +14939,18 @@
    "crc32": "c1d75846"
   },
   {
+   "chemin": "Plugins/Misc Scripts Lycaris/026_Animations_coups_multiples.rb",
+   "taille": 873,
+   "crc": 2723865088,
+   "crc32": "a25ae200"
+  },
+  {
+   "chemin": "Plugins/Misc Scripts Lycaris/027_PokeAPI_hors_ligne.rb",
+   "taille": 776,
+   "crc": 4152392037,
+   "crc32": "f7807965"
+  },
+  {
    "chemin": "Plugins/Modular UI Scenes/[001] Summary UI/[003] Summary Rewrites.rb",
    "taille": 15978,
    "crc": 382794507,
@@ -14999,10 +15029,16 @@
    "crc32": "0487b811"
   },
   {
+   "chemin": "Plugins/[MUI] Pokedex Data Page/[002] Main Page.rb",
+   "taille": 27717,
+   "crc": 1682357911,
+   "crc32": "6446be97"
+  },
+  {
    "chemin": "Plugins/[MUI] Pokedex Data Page/[005] Data Messages.rb",
-   "taille": 53928,
-   "crc": 3475106719,
-   "crc32": "cf21eb9f"
+   "taille": 54094,
+   "crc": 176783844,
+   "crc32": "0a8981e4"
   },
   {
    "chemin": "Plugins/[SV] Summary Screen/[001] Base Plugin/[002] Summary Rewrites.rb",
