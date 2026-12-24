@@ -1,7 +1,7 @@
 {
- "version": "1.3.5",
- "date": "2026-12-24 17:36",
- "nouveautes": "- La Méga-Évolution a une grande scène en plein combat : la Gemme Sésame de ton dresseur, le cocon de cristal, la silhouette et le cri de la Méga\n- Toutes les petites animations de combat sont refaites, avec un son propre à chacune : statuts, stats, soin, objets, baies, niveau, chromatiques\n- La météo est refaite et reste visible pendant tout le combat\n- Les champs, les pièges et les protections ont leur nouvelle animation\n- Malédiction a ses deux animations : une pour le type Spectre, une pour les autres types\n- Sept effets qui ne montraient rien ont enfin leur animation, comme Piège de Fil, Rempart Brûlant ou la mer de feu",
+ "version": "1.3.6",
+ "date": "2026-12-24 18:37",
+ "nouveautes": "- CHEATER DEV, l'attaque la plus étrange du jeu, a sa propre grande scène animée, avec un son à elle\n- Le jeu te propose de télécharger cette animation au lancement (seulement la nouvelle si tu as déjà les autres)",
  "encodage": "base64",
  "fichiers": [
   {
@@ -606,9 +606,9 @@
   },
   {
    "chemin": "Data/PluginScripts.rxdata",
-   "taille": 1298929,
-   "crc": 1453846027,
-   "crc32": "56a7ee0b"
+   "taille": 1299008,
+   "crc": 894102577,
+   "crc32": "354aec31"
   },
   {
    "chemin": "Data/Scripts.rxdata",
@@ -684,9 +684,9 @@
   },
   {
    "chemin": "Data/species_metrics.dat",
-   "taille": 149851,
-   "crc": 999989640,
-   "crc32": "3b9aa188"
+   "taille": 149852,
+   "crc": 2982169087,
+   "crc32": "b1c049ff"
   },
   {
    "chemin": "Data/trainer_types.dat",
@@ -9168,9 +9168,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/KRICKETUNE_101.png",
-   "taille": 9233,
-   "crc": 4184274526,
-   "crc32": "f966f65e"
+   "taille": 49856,
+   "crc": 275091765,
+   "crc32": "10659135"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/LAIRON.png",
@@ -10104,9 +10104,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/KRICKETUNE_101.png",
-   "taille": 9206,
-   "crc": 3578596611,
-   "crc32": "d54d0d03"
+   "taille": 49772,
+   "crc": 2433423733,
+   "crc32": "910b1975"
   },
   {
    "chemin": "Graphics/Pokemon/Back/LAIRON.png",
@@ -11076,9 +11076,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/KRICKETUNE_101.png",
-   "taille": 26087,
-   "crc": 1186710883,
-   "crc32": "46bbc563"
+   "taille": 55121,
+   "crc": 1451006051,
+   "crc32": "567c9863"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/LAIRON.png",
@@ -12018,9 +12018,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/KRICKETUNE_101.png",
-   "taille": 26182,
-   "crc": 3499283786,
-   "crc32": "d092d54a"
+   "taille": 55791,
+   "crc": 4200944263,
+   "crc32": "fa655287"
   },
   {
    "chemin": "Graphics/Pokemon/Front/LAIRON.png",
@@ -12900,9 +12900,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/KRICKETUNE_101.png",
-   "taille": 3017,
-   "crc": 3972396446,
-   "crc32": "ecc5f59e"
+   "taille": 2205,
+   "crc": 3540174119,
+   "crc32": "d302c527"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/LAIRON.png",
@@ -13734,9 +13734,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons/KRICKETUNE_101.png",
-   "taille": 3015,
-   "crc": 2897367444,
-   "crc32": "acb25194"
+   "taille": 2152,
+   "crc": 4160819828,
+   "crc32": "f8011274"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/LAIRON.png",
@@ -14742,9 +14742,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 16051,
-   "crc": 4206965996,
-   "crc32": "fac134ec"
+   "taille": 16300,
+   "crc": 3708840471,
+   "crc32": "dd106a17"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -14808,9 +14808,9 @@
   },
   {
    "chemin": "PBS/pokemon_metrics_fakemon.txt",
-   "taille": 19355,
-   "crc": 429438398,
-   "crc32": "1998b5be"
+   "taille": 19358,
+   "crc": 2326344314,
+   "crc32": "8aa9327a"
   },
   {
    "chemin": "PBS/pokemon_metrics_female.txt",
@@ -15120,9 +15120,9 @@
   },
   {
    "chemin": "Plugins/Misc Scripts Lycaris/028_Attaques_cinema.rb",
-   "taille": 97452,
-   "crc": 91397130,
-   "crc32": "05729c0a"
+   "taille": 97665,
+   "crc": 918406771,
+   "crc32": "36bdc673"
   },
   {
    "chemin": "Plugins/Misc Scripts Lycaris/029_Rayons_adversaire.rb",
