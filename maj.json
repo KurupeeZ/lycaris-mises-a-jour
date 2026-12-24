@@ -1,7 +1,7 @@
 {
- "version": "1.3",
- "date": "2026-12-24 11:18",
- "nouveautes": "- Les 851 attaques du jeu ont une toute nouvelle animation, avec un son propre à chacune\n- Ces animations se téléchargent dans le jeu, qui te le propose au lancement (2,8 Go, wifi conseillé, pause possible)\n- Quand l'adversaire attaque, les rayons ne sont plus coupés en morceaux\n- Méga-Lockpin : nouveau design Champion de boxe, shiny argent\n- Zébibron et Zéblitz : nouveaux designs, shiny automne\n- Nouveaux dos : Luxray, Ouisticram, Méga-Léviator et Méga-Métalosse\n- Alakazam a ses quatre oreilles de face comme de dos\n- Tarpaud, Chamallot et Camérupt femelles ont leur forme Lycaris\n- Sprites corrigés : Ronflex, Méga-Ronflex, Lokhlass, Méga-Lokhlass, Nosferalto, Ramoloss, Boskara, Méga-Ectoplasma et Cefireon shiny",
+ "version": "1.3.1",
+ "date": "2026-12-24 11:42",
+ "nouveautes": "",
  "encodage": "base64",
  "fichiers": [
   {
@@ -606,9 +606,9 @@
   },
   {
    "chemin": "Data/PluginScripts.rxdata",
-   "taille": 1289505,
-   "crc": 2685473712,
-   "crc32": "a01113b0"
+   "taille": 1290987,
+   "crc": 3148915169,
+   "crc32": "bbb0a1e1"
   },
   {
    "chemin": "Data/Scripts.rxdata",
@@ -14646,9 +14646,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 14338,
-   "crc": 1811962092,
-   "crc32": "6c0058ec"
+   "taille": 14470,
+   "crc": 3200537353,
+   "crc32": "bec45309"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -15018,9 +15018,9 @@
   },
   {
    "chemin": "Plugins/Misc Scripts Lycaris/028_Attaques_cinema.rb",
-   "taille": 77886,
-   "crc": 571670653,
-   "crc32": "2213007d"
+   "taille": 81685,
+   "crc": 374233261,
+   "crc32": "164e58ad"
   },
   {
    "chemin": "Plugins/Misc Scripts Lycaris/029_Rayons_adversaire.rb",
