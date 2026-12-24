@@ -1,7 +1,7 @@
 {
- "version": "1.3.1",
- "date": "2026-12-24 11:42",
- "nouveautes": "",
+ "version": "1.3.2",
+ "date": "2026-12-24 12:00",
+ "nouveautes": "- Sur téléphone, les nouvelles animations d'attaque ne se mélangent plus et s'affichent au bon endroit",
  "encodage": "base64",
  "fichiers": [
   {
@@ -606,9 +606,9 @@
   },
   {
    "chemin": "Data/PluginScripts.rxdata",
-   "taille": 1290987,
-   "crc": 3148915169,
-   "crc32": "bbb0a1e1"
+   "taille": 1291502,
+   "crc": 700475308,
+   "crc32": "29c067ac"
   },
   {
    "chemin": "Data/Scripts.rxdata",
@@ -14646,9 +14646,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 14470,
-   "crc": 3200537353,
-   "crc32": "bec45309"
+   "taille": 14621,
+   "crc": 1336220421,
+   "crc32": "4fa51b05"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -15018,9 +15018,9 @@
   },
   {
    "chemin": "Plugins/Misc Scripts Lycaris/028_Attaques_cinema.rb",
-   "taille": 81685,
-   "crc": 374233261,
-   "crc32": "164e58ad"
+   "taille": 83532,
+   "crc": 3720722949,
+   "crc32": "ddc5ba05"
   },
   {
    "chemin": "Plugins/Misc Scripts Lycaris/029_Rayons_adversaire.rb",
