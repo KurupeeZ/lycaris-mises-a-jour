@@ -1,7 +1,7 @@
 {
- "version": "1.3.3",
- "date": "2026-12-24 12:56",
- "nouveautes": "- Sur téléphone, le téléchargement des nouvelles animations d'attaque ne s'arrête plus dès le début",
+ "version": "1.3.4",
+ "date": "2026-12-24 13:06",
+ "nouveautes": "- Sur téléphone, le téléchargement des nouvelles animations d'attaque ne s'arrête plus en route",
  "encodage": "base64",
  "fichiers": [
   {
@@ -606,9 +606,9 @@
   },
   {
    "chemin": "Data/PluginScripts.rxdata",
-   "taille": 1292321,
-   "crc": 4141358921,
-   "crc32": "f6d81f49"
+   "taille": 1292455,
+   "crc": 2909611956,
+   "crc32": "ad6d27b4"
   },
   {
    "chemin": "Data/Scripts.rxdata",
@@ -14646,9 +14646,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 14837,
-   "crc": 1399468947,
-   "crc32": "536a3393"
+   "taille": 14971,
+   "crc": 964777986,
+   "crc32": "39815802"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -14910,9 +14910,9 @@
   },
   {
    "chemin": "Plugins/Lycaris Mises a jour/telecharger_animations.rb",
-   "taille": 16395,
-   "crc": 3246649635,
-   "crc32": "c183f123"
+   "taille": 16704,
+   "crc": 1448224969,
+   "crc32": "565228c9"
   },
   {
    "chemin": "Plugins/Lycaris Nouvelle Partie/ecran_partie.rb",
