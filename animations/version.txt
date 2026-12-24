@@ -1,0 +1,3 @@
+version=c72fa943
+attaques=4
+taille=39698510
