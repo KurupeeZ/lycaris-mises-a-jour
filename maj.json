@@ -1,7 +1,7 @@
 {
- "version": "1.3.4",
- "date": "2026-12-24 13:06",
- "nouveautes": "- Sur téléphone, le téléchargement des nouvelles animations d'attaque ne s'arrête plus en route",
+ "version": "1.3.5",
+ "date": "2026-12-24 17:36",
+ "nouveautes": "- La Méga-Évolution a une grande scène en plein combat : la Gemme Sésame de ton dresseur, le cocon de cristal, la silhouette et le cri de la Méga\n- Toutes les petites animations de combat sont refaites, avec un son propre à chacune : statuts, stats, soin, objets, baies, niveau, chromatiques\n- La météo est refaite et reste visible pendant tout le combat\n- Les champs, les pièges et les protections ont leur nouvelle animation\n- Malédiction a ses deux animations : une pour le type Spectre, une pour les autres types\n- Sept effets qui ne montraient rien ont enfin leur animation, comme Piège de Fil, Rempart Brûlant ou la mer de feu",
  "encodage": "base64",
  "fichiers": [
   {
@@ -606,9 +606,9 @@
   },
   {
    "chemin": "Data/PluginScripts.rxdata",
-   "taille": 1292455,
-   "crc": 2909611956,
-   "crc32": "ad6d27b4"
+   "taille": 1298929,
+   "crc": 1453846027,
+   "crc32": "56a7ee0b"
   },
   {
    "chemin": "Data/Scripts.rxdata",
@@ -7859,6 +7859,102 @@
    "crc32": "b980a0e1"
   },
   {
+   "chemin": "Graphics/Meteo/braise.png",
+   "taille": 237,
+   "crc": 3835575297,
+   "crc32": "e49e3c01"
+  },
+  {
+   "chemin": "Graphics/Meteo/deluge_loin.png",
+   "taille": 35900,
+   "crc": 926987544,
+   "crc32": "3740b518"
+  },
+  {
+   "chemin": "Graphics/Meteo/deluge_pres.png",
+   "taille": 53131,
+   "crc": 3572023192,
+   "crc32": "d4e8bf98"
+  },
+  {
+   "chemin": "Graphics/Meteo/fournaise_1.png",
+   "taille": 81898,
+   "crc": 619067549,
+   "crc32": "24e6389d"
+  },
+  {
+   "chemin": "Graphics/Meteo/fournaise_2.png",
+   "taille": 85375,
+   "crc": 2412154815,
+   "crc32": "8fc68fbf"
+  },
+  {
+   "chemin": "Graphics/Meteo/froid.png",
+   "taille": 36511,
+   "crc": 449341308,
+   "crc32": "1ac8677c"
+  },
+  {
+   "chemin": "Graphics/Meteo/grelons.png",
+   "taille": 1104,
+   "crc": 2997962999,
+   "crc32": "b2b148f7"
+  },
+  {
+   "chemin": "Graphics/Meteo/pluie_loin.png",
+   "taille": 17606,
+   "crc": 2451318280,
+   "crc32": "921c2608"
+  },
+  {
+   "chemin": "Graphics/Meteo/pluie_pres.png",
+   "taille": 19729,
+   "crc": 179535422,
+   "crc32": "0ab37e3e"
+  },
+  {
+   "chemin": "Graphics/Meteo/poussiere.png",
+   "taille": 236,
+   "crc": 905040447,
+   "crc32": "35f1d23f"
+  },
+  {
+   "chemin": "Graphics/Meteo/rayons_1.png",
+   "taille": 59899,
+   "crc": 3977438526,
+   "crc32": "ed12e53e"
+  },
+  {
+   "chemin": "Graphics/Meteo/rayons_2.png",
+   "taille": 59342,
+   "crc": 3172408114,
+   "crc32": "bd171b32"
+  },
+  {
+   "chemin": "Graphics/Meteo/rides.png",
+   "taille": 1282,
+   "crc": 1909117801,
+   "crc32": "71cad369"
+  },
+  {
+   "chemin": "Graphics/Meteo/sable_grains.png",
+   "taille": 10838,
+   "crc": 2200126200,
+   "crc32": "832342f8"
+  },
+  {
+   "chemin": "Graphics/Meteo/sable_voile.png",
+   "taille": 263994,
+   "crc": 1998958646,
+   "crc32": "7725b036"
+  },
+  {
+   "chemin": "Graphics/Meteo/vents.png",
+   "taille": 36643,
+   "crc": 146824358,
+   "crc32": "08c05ca6"
+  },
+  {
    "chemin": "Graphics/Pictures French/pokemonIntro11.png",
    "taille": 4368,
    "crc": 511705496,
@@ -14646,9 +14742,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 14971,
-   "crc": 964777986,
-   "crc32": "39815802"
+   "taille": 16051,
+   "crc": 4206965996,
+   "crc32": "fac134ec"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -14825,6 +14921,12 @@
    "crc32": "9b628197"
   },
   {
+   "chemin": "Plugins/Continuos Weather Animations/002_Meteo_continue.rb",
+   "taille": 6754,
+   "crc": 1732227200,
+   "crc32": "673fb080"
+  },
+  {
    "chemin": "Plugins/Deluxe Battle Kit/[000] Essentials Patches/[005] Updated Effects.rb",
    "taille": 43358,
    "crc": 748848332,
@@ -14910,9 +15012,9 @@
   },
   {
    "chemin": "Plugins/Lycaris Mises a jour/telecharger_animations.rb",
-   "taille": 16704,
-   "crc": 1448224969,
-   "crc32": "565228c9"
+   "taille": 16703,
+   "crc": 3076951605,
+   "crc32": "b7668e35"
   },
   {
    "chemin": "Plugins/Lycaris Nouvelle Partie/ecran_partie.rb",
@@ -15018,9 +15120,9 @@
   },
   {
    "chemin": "Plugins/Misc Scripts Lycaris/028_Attaques_cinema.rb",
-   "taille": 83532,
-   "crc": 3720722949,
-   "crc32": "ddc5ba05"
+   "taille": 97452,
+   "crc": 91397130,
+   "crc32": "05729c0a"
   },
   {
    "chemin": "Plugins/Misc Scripts Lycaris/029_Rayons_adversaire.rb",
