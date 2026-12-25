@@ -1,7 +1,7 @@
 {
- "version": "1.3.9",
- "date": "2026-12-25 14:33",
- "nouveautes": "- Pokédex : la fiche d'Évoli montre enfin toutes ses évolutions, avec Zéphyrali, Aciali et Sablali. Un texte trop long passe tout seul à la suite\n- Les méthodes d'évolution du Pokédex sont entièrement en français",
+ "version": "1.3.10",
+ "date": "2026-12-25 17:38",
+ "nouveautes": "- Tour Pokémon : la scène avec Uranus ne reste plus bloquée après son cri",
  "encodage": "base64",
  "fichiers": [
   {
@@ -606,9 +606,9 @@
   },
   {
    "chemin": "Data/PluginScripts.rxdata",
-   "taille": 1307622,
-   "crc": 1867320543,
-   "crc32": "6f4d0cdf"
+   "taille": 1307797,
+   "crc": 1357352621,
+   "crc32": "50e78ead"
   },
   {
    "chemin": "Data/Scripts.rxdata",
@@ -14898,9 +14898,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 17822,
-   "crc": 3253452363,
-   "crc32": "c1ebbe4b"
+   "taille": 17923,
+   "crc": 3674302738,
+   "crc32": "db016912"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -15234,9 +15234,9 @@
   },
   {
    "chemin": "Plugins/Misc Scripts Lycaris/020_Scenario_Galaxie.rb",
-   "taille": 30440,
-   "crc": 2647604386,
-   "crc32": "9dcf3ca2"
+   "taille": 30898,
+   "crc": 1558266960,
+   "crc32": "5ce14450"
   },
   {
    "chemin": "Plugins/Misc Scripts Lycaris/021_Reapprentissage_Celadopole.rb",
