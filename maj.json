@@ -1,7 +1,7 @@
 {
- "version": "1.3.6",
- "date": "2026-12-24 18:37",
- "nouveautes": "- CHEATER DEV, l'attaque la plus étrange du jeu, a sa propre grande scène animée, avec un son à elle\n- Le jeu te propose de télécharger cette animation au lancement (seulement la nouvelle si tu as déjà les autres)",
+ "version": "1.3.7",
+ "date": "2026-12-25 11:18",
+ "nouveautes": "- Trois nouvelles évolutions d'Évoli : Zéphyrali (Vol), Aciali (Acier) et Sablali (Sol). À toi de trouver l'objet qui les fait évoluer\n- Royali et Zéphirali quittent le jeu : si tu en avais un, il devient Aciali ou Zéphyrali au chargement de ta partie\n- Méga-Lockpin change de tenue : la championne arrive sur le ring dans son peignoir de boxe\n- Pièges d'entrée (Piège de Roc, Picots, Pics Toxik, Toile Gluante) : leur animation se joue enfin, avec une petite animation quand un Pokémon marche dessus ou les enlève\n- Agatha a revu son équipe pour ses combats les plus durs\n- Apireine a retrouvé ses deux yeux",
  "encodage": "base64",
  "fichiers": [
   {
@@ -77,10 +77,10 @@
    "crc32": "b2cef5a6"
   },
   {
-   "chemin": "Audio/SE/Cries/CEFIREON.ogg",
-   "taille": 13540,
-   "crc": 777027149,
-   "crc32": "2e507e4d"
+   "chemin": "Audio/SE/Cries/ACIALI.ogg",
+   "taille": 16146,
+   "crc": 3790016712,
+   "crc32": "e1e710c8"
   },
   {
    "chemin": "Audio/SE/Cries/EMPOLEON_101.ogg",
@@ -125,10 +125,10 @@
    "crc32": "c9ce9a60"
   },
   {
-   "chemin": "Audio/SE/Cries/ROYALEON.wav",
-   "taille": 93468,
-   "crc": 670897830,
-   "crc32": "27fd16a6"
+   "chemin": "Audio/SE/Cries/SABLALI.ogg",
+   "taille": 17417,
+   "crc": 4184994884,
+   "crc32": "f971f444"
   },
   {
    "chemin": "Audio/SE/Cries/SKUNTANK_101.ogg",
@@ -179,6 +179,12 @@
    "crc32": "0008d713"
   },
   {
+   "chemin": "Audio/SE/Cries/ZEPHYRALI.ogg",
+   "taille": 13540,
+   "crc": 777027149,
+   "crc32": "2e507e4d"
+  },
+  {
    "chemin": "Audio/SE/Nigerundayo.ogg",
    "taille": 74130,
    "crc": 2252123646,
@@ -193,8 +199,8 @@
   {
    "chemin": "Data/CommonEvents.rxdata",
    "taille": 235205,
-   "crc": 4152967448,
-   "crc32": "f7894118"
+   "crc": 4137165621,
+   "crc32": "f6982335"
   },
   {
    "chemin": "Data/Map002.rxdata",
@@ -606,9 +612,9 @@
   },
   {
    "chemin": "Data/PluginScripts.rxdata",
-   "taille": 1299008,
-   "crc": 894102577,
-   "crc32": "354aec31"
+   "taille": 1302355,
+   "crc": 692608777,
+   "crc32": "29485f09"
   },
   {
    "chemin": "Data/Scripts.rxdata",
@@ -630,9 +636,9 @@
   },
   {
    "chemin": "Data/cinema_bouches.dat",
-   "taille": 79219,
-   "crc": 2427221143,
-   "crc32": "90ac7497"
+   "taille": 79264,
+   "crc": 958881341,
+   "crc32": "39275e3d"
   },
   {
    "chemin": "Data/encounters.dat",
@@ -672,21 +678,21 @@
   },
   {
    "chemin": "Data/regional_dexes.dat",
-   "taille": 5950,
-   "crc": 3942141660,
-   "crc32": "eaf84edc"
+   "taille": 5958,
+   "crc": 2410084553,
+   "crc32": "8fa6f8c9"
   },
   {
    "chemin": "Data/species.dat",
-   "taille": 1321829,
-   "crc": 3941591696,
-   "crc32": "eaefea90"
+   "taille": 1323209,
+   "crc": 14133132,
+   "crc32": "00d7a78c"
   },
   {
    "chemin": "Data/species_metrics.dat",
-   "taille": 149852,
-   "crc": 2982169087,
-   "crc32": "b1c049ff"
+   "taille": 149958,
+   "crc": 2260174656,
+   "crc32": "86b78740"
   },
   {
    "chemin": "Data/trainer_types.dat",
@@ -696,9 +702,9 @@
   },
   {
    "chemin": "Data/trainers.dat",
-   "taille": 186619,
-   "crc": 520746147,
-   "crc32": "1f09f4a3"
+   "taille": 186658,
+   "crc": 2732445963,
+   "crc32": "a2ddd10b"
   },
   {
    "chemin": "Graphics/Animations/a_la_queue_moderne.png",
@@ -5963,6 +5969,12 @@
    "crc32": "b49781f7"
   },
   {
+   "chemin": "Graphics/Characters/Followers shiny/ACIALI.png",
+   "taille": 12765,
+   "crc": 260619916,
+   "crc32": "0f88be8c"
+  },
+  {
    "chemin": "Graphics/Characters/Followers shiny/AGGRON.png",
    "taille": 21156,
    "crc": 1041892841,
@@ -6473,6 +6485,12 @@
    "crc32": "858aa285"
   },
   {
+   "chemin": "Graphics/Characters/Followers shiny/SABLALI.png",
+   "taille": 6559,
+   "crc": 1985291215,
+   "crc32": "765523cf"
+  },
+  {
    "chemin": "Graphics/Characters/Followers shiny/SALAMENCE.png",
    "taille": 26282,
    "crc": 3561507167,
@@ -6617,6 +6635,12 @@
    "crc32": "6648a6d9"
   },
   {
+   "chemin": "Graphics/Characters/Followers shiny/ZEPHYRALI.png",
+   "taille": 11385,
+   "crc": 3976008495,
+   "crc32": "ecfd132f"
+  },
+  {
    "chemin": "Graphics/Characters/Followers shiny/ZUBAT.png",
    "taille": 10054,
    "crc": 184488596,
@@ -6627,6 +6651,12 @@
    "taille": 15847,
    "crc": 3047255287,
    "crc32": "b5a16cf7"
+  },
+  {
+   "chemin": "Graphics/Characters/Followers/ACIALI.png",
+   "taille": 13093,
+   "crc": 2103084217,
+   "crc32": "7d5a84b9"
   },
   {
    "chemin": "Graphics/Characters/Followers/AGGRON.png",
@@ -7139,6 +7169,12 @@
    "crc32": "98bb40e4"
   },
   {
+   "chemin": "Graphics/Characters/Followers/SABLALI.png",
+   "taille": 6642,
+   "crc": 3676044670,
+   "crc32": "db1bfd7e"
+  },
+  {
    "chemin": "Graphics/Characters/Followers/SALAMENCE.png",
    "taille": 26591,
    "crc": 197245038,
@@ -7281,6 +7317,12 @@
    "taille": 15053,
    "crc": 4218291815,
    "crc32": "fb6e0667"
+  },
+  {
+   "chemin": "Graphics/Characters/Followers/ZEPHYRALI.png",
+   "taille": 11431,
+   "crc": 749833287,
+   "crc32": "2cb18c47"
   },
   {
    "chemin": "Graphics/Characters/Followers/ZUBAT.png",
@@ -8813,6 +8855,12 @@
    "crc32": "e4bcfd3f"
   },
   {
+   "chemin": "Graphics/Pokemon/Back shiny/ACIALI.png",
+   "taille": 21210,
+   "crc": 789221609,
+   "crc32": "2f0a90e9"
+  },
+  {
    "chemin": "Graphics/Pokemon/Back shiny/AGGRON.png",
    "taille": 61609,
    "crc": 1001704808,
@@ -9198,9 +9246,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/LOPUNNY_1.png",
-   "taille": 46067,
-   "crc": 1186360661,
-   "crc32": "46b66d55"
+   "taille": 18293,
+   "crc": 714041919,
+   "crc32": "2a8f6a3f"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/LUXIO.png",
@@ -9533,6 +9581,12 @@
    "crc32": "d81d5a5e"
   },
   {
+   "chemin": "Graphics/Pokemon/Back shiny/SABLALI.png",
+   "taille": 20782,
+   "crc": 1330387712,
+   "crc32": "4f4c1b00"
+  },
+  {
    "chemin": "Graphics/Pokemon/Back shiny/SALAMENCE.png",
    "taille": 78404,
    "crc": 1486572048,
@@ -9731,6 +9785,12 @@
    "crc32": "da7fb157"
   },
   {
+   "chemin": "Graphics/Pokemon/Back shiny/ZEPHYRALI.png",
+   "taille": 32186,
+   "crc": 2137839278,
+   "crc32": "7f6cd6ae"
+  },
+  {
    "chemin": "Graphics/Pokemon/Back shiny/ZUBAT.png",
    "taille": 28310,
    "crc": 3242992109,
@@ -9747,6 +9807,12 @@
    "taille": 17387,
    "crc": 1590380810,
    "crc32": "5ecb490a"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Back/ACIALI.png",
+   "taille": 21481,
+   "crc": 2049047709,
+   "crc32": "7a21fc9d"
   },
   {
    "chemin": "Graphics/Pokemon/Back/AGGRON.png",
@@ -10134,9 +10200,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/LOPUNNY_1.png",
-   "taille": 46696,
-   "crc": 4178058605,
-   "crc32": "f9081d6d"
+   "taille": 18419,
+   "crc": 1315479327,
+   "crc32": "4e689f1f"
   },
   {
    "chemin": "Graphics/Pokemon/Back/LUXIO.png",
@@ -10469,6 +10535,12 @@
    "crc32": "0dcbd0e4"
   },
   {
+   "chemin": "Graphics/Pokemon/Back/SABLALI.png",
+   "taille": 22090,
+   "crc": 3469310367,
+   "crc32": "cec9799f"
+  },
+  {
    "chemin": "Graphics/Pokemon/Back/SALAMENCE.png",
    "taille": 79583,
    "crc": 708945740,
@@ -10667,6 +10739,12 @@
    "crc32": "06e7f574"
   },
   {
+   "chemin": "Graphics/Pokemon/Back/ZEPHYRALI.png",
+   "taille": 32147,
+   "crc": 1544674506,
+   "crc32": "5c11dcca"
+  },
+  {
    "chemin": "Graphics/Pokemon/Back/ZUBAT.png",
    "taille": 28983,
    "crc": 1428574539,
@@ -10679,6 +10757,12 @@
    "crc32": "c2a2a16d"
   },
   {
+   "chemin": "Graphics/Pokemon/Footprints/ACIALI.png",
+   "taille": 330,
+   "crc": 1573209135,
+   "crc32": "5dc5442f"
+  },
+  {
    "chemin": "Graphics/Pokemon/Footprints/MANGLAME.png",
    "taille": 358,
    "crc": 3903672303,
@@ -10689,6 +10773,12 @@
    "taille": 301,
    "crc": 839081026,
    "crc32": "32035c42"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Footprints/SABLALI.png",
+   "taille": 330,
+   "crc": 1573209135,
+   "crc32": "5dc5442f"
   },
   {
    "chemin": "Graphics/Pokemon/Footprints/SPECTRALI.png",
@@ -10709,10 +10799,22 @@
    "crc32": "3c125771"
   },
   {
+   "chemin": "Graphics/Pokemon/Footprints/ZEPHYRALI.png",
+   "taille": 330,
+   "crc": 1573209135,
+   "crc32": "5dc5442f"
+  },
+  {
    "chemin": "Graphics/Pokemon/Front shiny/ABRA.png",
    "taille": 18932,
    "crc": 4039806970,
    "crc32": "f0ca8ffa"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Front shiny/ACIALI.png",
+   "taille": 31152,
+   "crc": 4260398260,
+   "crc32": "fdf084b4"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/AGGRON.png",
@@ -10851,12 +10953,6 @@
    "taille": 8732,
    "crc": 1312018304,
    "crc32": "4e33cf80"
-  },
-  {
-   "chemin": "Graphics/Pokemon/Front shiny/CEFIREON.png",
-   "taille": 26130,
-   "crc": 3340698262,
-   "crc32": "c71f0296"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/CHARIZARD.png",
@@ -11106,9 +11202,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/LOPUNNY_1.png",
-   "taille": 26576,
-   "crc": 2030561465,
-   "crc32": "7907e8b9"
+   "taille": 15037,
+   "crc": 3929700429,
+   "crc32": "ea3a784d"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/LUXIO.png",
@@ -11447,6 +11543,12 @@
    "crc32": "6401ae75"
   },
   {
+   "chemin": "Graphics/Pokemon/Front shiny/SABLALI.png",
+   "taille": 9428,
+   "crc": 2639154527,
+   "crc32": "9d4e4d5f"
+  },
+  {
    "chemin": "Graphics/Pokemon/Front shiny/SALAMENCE.png",
    "taille": 85670,
    "crc": 3397178803,
@@ -11592,9 +11694,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/VESPIQUEN.png",
-   "taille": 22835,
-   "crc": 1817597831,
-   "crc32": "6c565787"
+   "taille": 22643,
+   "crc": 4132349693,
+   "crc32": "f64ea6fd"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/VIBRAVA.png",
@@ -11645,6 +11747,12 @@
    "crc32": "36ecbe16"
   },
   {
+   "chemin": "Graphics/Pokemon/Front shiny/ZEPHYRALI.png",
+   "taille": 39681,
+   "crc": 3368388024,
+   "crc32": "c8c585b8"
+  },
+  {
    "chemin": "Graphics/Pokemon/Front shiny/ZUBAT.png",
    "taille": 36879,
    "crc": 874159737,
@@ -11661,6 +11769,12 @@
    "taille": 18476,
    "crc": 592625577,
    "crc32": "2352bfa9"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Front/ACIALI.png",
+   "taille": 31502,
+   "crc": 2401169674,
+   "crc32": "8f1ef10a"
   },
   {
    "chemin": "Graphics/Pokemon/Front/AGGRON.png",
@@ -12048,9 +12162,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/LOPUNNY_1.png",
-   "taille": 26533,
-   "crc": 2182186432,
-   "crc32": "821185c0"
+   "taille": 15388,
+   "crc": 3993582443,
+   "crc32": "ee093b6b"
   },
   {
    "chemin": "Graphics/Pokemon/Front/LUXIO.png",
@@ -12383,6 +12497,12 @@
    "crc32": "c309ec91"
   },
   {
+   "chemin": "Graphics/Pokemon/Front/SABLALI.png",
+   "taille": 10059,
+   "crc": 1436270648,
+   "crc32": "559bc038"
+  },
+  {
    "chemin": "Graphics/Pokemon/Front/SALAMENCE.png",
    "taille": 87493,
    "crc": 593547422,
@@ -12528,9 +12648,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/VESPIQUEN.png",
-   "taille": 22394,
-   "crc": 1942159564,
-   "crc32": "73c300cc"
+   "taille": 21919,
+   "crc": 3091520914,
+   "crc32": "b844dd92"
   },
   {
    "chemin": "Graphics/Pokemon/Front/VIBRAVA.png",
@@ -12581,6 +12701,12 @@
    "crc32": "d369cac7"
   },
   {
+   "chemin": "Graphics/Pokemon/Front/ZEPHYRALI.png",
+   "taille": 40028,
+   "crc": 1498680635,
+   "crc32": "59540d3b"
+  },
+  {
    "chemin": "Graphics/Pokemon/Front/ZUBAT.png",
    "taille": 37705,
    "crc": 4102349285,
@@ -12597,6 +12723,12 @@
    "taille": 1626,
    "crc": 639145128,
    "crc32": "261894a8"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Icons shiny/ACIALI.png",
+   "taille": 1584,
+   "crc": 3173319554,
+   "crc32": "bd250382"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/AGGRON.png",
@@ -12930,9 +13062,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/LOPUNNY_1.png",
-   "taille": 5524,
-   "crc": 1401277522,
-   "crc32": "5385cc52"
+   "taille": 4992,
+   "crc": 569737682,
+   "crc32": "21f581d2"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/LUXIO.png",
@@ -13235,6 +13367,12 @@
    "crc32": "4a83c01c"
   },
   {
+   "chemin": "Graphics/Pokemon/Icons shiny/SABLALI.png",
+   "taille": 1826,
+   "crc": 3190193123,
+   "crc32": "be267be3"
+  },
+  {
    "chemin": "Graphics/Pokemon/Icons shiny/SALAMENCE.png",
    "taille": 4484,
    "crc": 744580963,
@@ -13421,6 +13559,12 @@
    "crc32": "4766b715"
   },
   {
+   "chemin": "Graphics/Pokemon/Icons shiny/ZEPHYRALI.png",
+   "taille": 2137,
+   "crc": 2766097890,
+   "crc32": "a4df4de2"
+  },
+  {
    "chemin": "Graphics/Pokemon/Icons shiny/ZUBAT.png",
    "taille": 2503,
    "crc": 306636883,
@@ -13431,6 +13575,12 @@
    "taille": 1629,
    "crc": 2764190387,
    "crc32": "a4c232b3"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Icons/ACIALI.png",
+   "taille": 1658,
+   "crc": 2019096388,
+   "crc32": "7858f744"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/AGGRON.png",
@@ -13764,9 +13914,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons/LOPUNNY_1.png",
-   "taille": 5468,
-   "crc": 1440763405,
-   "crc32": "55e04e0d"
+   "taille": 4877,
+   "crc": 559614081,
+   "crc32": "215b0881"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/LUXIO.png",
@@ -14069,6 +14219,12 @@
    "crc32": "2c8efa5c"
   },
   {
+   "chemin": "Graphics/Pokemon/Icons/SABLALI.png",
+   "taille": 1858,
+   "crc": 2674990197,
+   "crc32": "9f711c75"
+  },
+  {
    "chemin": "Graphics/Pokemon/Icons/SALAMENCE.png",
    "taille": 4494,
    "crc": 3306214563,
@@ -14253,6 +14409,12 @@
    "taille": 2504,
    "crc": 268908011,
    "crc32": "100735eb"
+  },
+  {
+   "chemin": "Graphics/Pokemon/Icons/ZEPHYRALI.png",
+   "taille": 2144,
+   "crc": 3413504479,
+   "crc32": "cb75f1df"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/ZUBAT.png",
@@ -14742,9 +14904,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 16300,
-   "crc": 3708840471,
-   "crc32": "dd106a17"
+   "taille": 17109,
+   "crc": 1674423839,
+   "crc32": "63cdae1f"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -14784,9 +14946,9 @@
   },
   {
    "chemin": "PBS/pokemon.txt",
-   "taille": 1591175,
-   "crc": 820549438,
-   "crc32": "30e8973e"
+   "taille": 1594076,
+   "crc": 584938697,
+   "crc32": "22dd74c9"
   },
   {
    "chemin": "PBS/pokemon_forms.txt",
@@ -14802,9 +14964,9 @@
   },
   {
    "chemin": "PBS/pokemon_metrics.txt",
-   "taille": 124844,
-   "crc": 492192577,
-   "crc32": "1d564341"
+   "taille": 124995,
+   "crc": 3864246868,
+   "crc32": "e653ba54"
   },
   {
    "chemin": "PBS/pokemon_metrics_fakemon.txt",
@@ -14821,8 +14983,8 @@
   {
    "chemin": "PBS/pokemon_metrics_forms.txt",
    "taille": 22007,
-   "crc": 2202753044,
-   "crc32": "834b5814"
+   "crc": 2259985651,
+   "crc32": "86b4a4f3"
   },
   {
    "chemin": "PBS/pokemon_metrics_gmax.txt",
@@ -14832,9 +14994,9 @@
   },
   {
    "chemin": "PBS/regional_dexes.txt",
-   "taille": 5427,
-   "crc": 2047965418,
-   "crc32": "7a1178ea"
+   "taille": 5434,
+   "crc": 974684470,
+   "crc32": "3a188136"
   },
   {
    "chemin": "PBS/trainer_types.txt",
@@ -14844,9 +15006,9 @@
   },
   {
    "chemin": "PBS/trainers.txt",
-   "taille": 244617,
-   "crc": 248072167,
-   "crc32": "0ec947e7"
+   "taille": 244765,
+   "crc": 1041721227,
+   "crc32": "3e17678b"
   },
   {
    "chemin": "Plugins/999_AWN_Correctifs FR 01/001_Correctifs_FR_01.rb",
@@ -15120,15 +15282,27 @@
   },
   {
    "chemin": "Plugins/Misc Scripts Lycaris/028_Attaques_cinema.rb",
-   "taille": 97665,
-   "crc": 918406771,
-   "crc32": "36bdc673"
+   "taille": 98853,
+   "crc": 1346640854,
+   "crc32": "50441bd6"
   },
   {
    "chemin": "Plugins/Misc Scripts Lycaris/029_Rayons_adversaire.rb",
    "taille": 5449,
    "crc": 3169008993,
    "crc32": "bce33d61"
+  },
+  {
+   "chemin": "Plugins/Misc Scripts Lycaris/030_Pieges_entree.rb",
+   "taille": 5754,
+   "crc": 1393005454,
+   "crc32": "5307938e"
+  },
+  {
+   "chemin": "Plugins/Misc Scripts Lycaris/031_Conversion_evolutions_evoli.rb",
+   "taille": 2460,
+   "crc": 3010383696,
+   "crc32": "b36ecf50"
   },
   {
    "chemin": "Plugins/Modular UI Scenes/[001] Summary UI/[003] Summary Rewrites.rb",
@@ -15209,6 +15383,12 @@
    "crc32": "81ed6f65"
   },
   {
+   "chemin": "Plugins/Torre Batalla/002_Datos_TB.rb",
+   "taille": 47404,
+   "crc": 2256331849,
+   "crc32": "867ce449"
+  },
+  {
    "chemin": "Plugins/[DBK] Animated Pokémon System/[005] Pokemon Sprites.rb",
    "taille": 13492,
    "crc": 76003345,
@@ -15240,32 +15420,50 @@
   }
  ],
  "supprimer": [
+  "Audio/SE/Cries/CEFIREON.ogg",
   "Audio/SE/Cries/CHARIZARD_1.ogg",
+  "Audio/SE/Cries/ROYALEON.wav",
+  "Graphics/Characters/Followers shiny/CEFIREON.png",
+  "Graphics/Characters/Followers shiny/ROYALEON.png",
+  "Graphics/Characters/Followers/CEFIREON.png",
+  "Graphics/Characters/Followers/ROYALEON.png",
   "Graphics/Pokemon/Back shiny/BLASTOISE_2.png",
+  "Graphics/Pokemon/Back shiny/CEFIREON.png",
   "Graphics/Pokemon/Back shiny/CHARIZARD_1.png",
   "Graphics/Pokemon/Back shiny/GENGAR_2.png",
+  "Graphics/Pokemon/Back shiny/ROYALEON.png",
   "Graphics/Pokemon/Back shiny/VENUSAUR_2.png",
   "Graphics/Pokemon/Back/BLASTOISE_2.png",
+  "Graphics/Pokemon/Back/CEFIREON.png",
   "Graphics/Pokemon/Back/CHARIZARD_1.png",
   "Graphics/Pokemon/Back/GENGAR_2.png",
+  "Graphics/Pokemon/Back/ROYALEON.png",
   "Graphics/Pokemon/Back/VENUSAUR_2.png",
   "Graphics/Pokemon/Front shiny/BLASTOISE_2.png",
+  "Graphics/Pokemon/Front shiny/CEFIREON.png",
   "Graphics/Pokemon/Front shiny/CHARIZARD_1.png",
   "Graphics/Pokemon/Front shiny/GENGAR_2.png",
+  "Graphics/Pokemon/Front shiny/ROYALEON.png",
   "Graphics/Pokemon/Front shiny/VENUSAUR_2.png",
   "Graphics/Pokemon/Front/BLASTOISE_2.png",
+  "Graphics/Pokemon/Front/CEFIREON.png",
   "Graphics/Pokemon/Front/CHARIZARD_1.png",
   "Graphics/Pokemon/Front/GENGAR_2.png",
+  "Graphics/Pokemon/Front/ROYALEON.png",
   "Graphics/Pokemon/Front/VENUSAUR_2.png",
   "Graphics/Pokemon/Icons shiny/BLASTOISE_2.png",
+  "Graphics/Pokemon/Icons shiny/CEFIREON.png",
   "Graphics/Pokemon/Icons shiny/CHARIZARD_1.png",
   "Graphics/Pokemon/Icons shiny/CHARIZARD_3.png",
   "Graphics/Pokemon/Icons shiny/GENGAR_2.png",
+  "Graphics/Pokemon/Icons shiny/ROYALEON.png",
   "Graphics/Pokemon/Icons shiny/VENUSAUR_2.png",
   "Graphics/Pokemon/Icons/BLASTOISE_2.png",
+  "Graphics/Pokemon/Icons/CEFIREON.png",
   "Graphics/Pokemon/Icons/CHARIZARD_1.png",
   "Graphics/Pokemon/Icons/CHARIZARD_3.png",
   "Graphics/Pokemon/Icons/GENGAR_2.png",
+  "Graphics/Pokemon/Icons/ROYALEON.png",
   "Graphics/Pokemon/Icons/VENUSAUR_2.png"
  ]
 }
