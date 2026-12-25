@@ -1,7 +1,7 @@
 {
- "version": "1.3.8",
- "date": "2026-12-25 13:15",
- "nouveautes": "- Pokédex sur téléphone : la recherche par nom (la loupe) ne bloque plus le jeu, tu écris avec une grille de lettres. Pareil pour la recherche du Sac et des Boîtes\n- Les fiches du Pokédex sont plus légères\n- La recherche du Pokédex et du Sac trouve les noms même sans les accents\n- Les anciennes formes d'Añil quittent le jeu : si tu avais un de ces Pokémon, il reprend sa forme normale au chargement de ta partie",
+ "version": "1.3.9",
+ "date": "2026-12-25 14:33",
+ "nouveautes": "- Pokédex : la fiche d'Évoli montre enfin toutes ses évolutions, avec Zéphyrali, Aciali et Sablali. Un texte trop long passe tout seul à la suite\n- Les méthodes d'évolution du Pokédex sont entièrement en français",
  "encodage": "base64",
  "fichiers": [
   {
@@ -606,9 +606,9 @@
   },
   {
    "chemin": "Data/PluginScripts.rxdata",
-   "taille": 1305847,
-   "crc": 1462866586,
-   "crc32": "5731929a"
+   "taille": 1307622,
+   "crc": 1867320543,
+   "crc32": "6f4d0cdf"
   },
   {
    "chemin": "Data/Scripts.rxdata",
@@ -14898,9 +14898,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 17572,
-   "crc": 202134573,
-   "crc32": "0c0c542d"
+   "taille": 17822,
+   "crc": 3253452363,
+   "crc32": "c1ebbe4b"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -15321,6 +15321,12 @@
    "taille": 2303,
    "crc": 619549474,
    "crc32": "24ed9322"
+  },
+  {
+   "chemin": "Plugins/Misc Scripts Lycaris/035_Fiche_evolutions.rb",
+   "taille": 4614,
+   "crc": 1041673860,
+   "crc32": "3e16ae84"
   },
   {
    "chemin": "Plugins/Modular UI Scenes/[001] Summary UI/[003] Summary Rewrites.rb",
