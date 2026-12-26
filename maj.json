@@ -1,7 +1,7 @@
 {
- "version": "1.3.10",
- "date": "2026-12-25 17:38",
- "nouveautes": "- Tour Pokémon : la scène avec Uranus ne reste plus bloquée après son cri",
+ "version": "1.3.11",
+ "date": "2026-12-26 14:15",
+ "nouveautes": "- Certains Pokémon ont reçu une amélioration graphique.",
  "encodage": "base64",
  "fichiers": [
   {
@@ -631,8 +631,8 @@
   {
    "chemin": "Data/cinema_bouches.dat",
    "taille": 79264,
-   "crc": 958881341,
-   "crc32": "39275e3d"
+   "crc": 3516667789,
+   "crc32": "d19c178d"
   },
   {
    "chemin": "Data/encounters.dat",
@@ -684,9 +684,9 @@
   },
   {
    "chemin": "Data/species_metrics.dat",
-   "taille": 136984,
-   "crc": 3427313836,
-   "crc32": "cc48a8ac"
+   "taille": 136988,
+   "crc": 3088073011,
+   "crc32": "b8104133"
   },
   {
    "chemin": "Data/trainer_types.dat",
@@ -5880,9 +5880,9 @@
   },
   {
    "chemin": "Graphics/Characters/068.png",
-   "taille": 20390,
-   "crc": 818061501,
-   "crc32": "30c2a0bd"
+   "taille": 18246,
+   "crc": 2909314775,
+   "crc32": "ad689ed7"
   },
   {
    "chemin": "Graphics/Characters/079.png",
@@ -6234,21 +6234,21 @@
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/MACHAMP.png",
-   "taille": 20405,
-   "crc": 2896401453,
-   "crc32": "aca3942d"
+   "taille": 18444,
+   "crc": 2025746578,
+   "crc32": "78be7092"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/MACHOKE.png",
-   "taille": 13225,
-   "crc": 850224264,
-   "crc32": "32ad6488"
+   "taille": 12980,
+   "crc": 2097373264,
+   "crc32": "7d036050"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/MACHOP.png",
-   "taille": 6299,
-   "crc": 2774370494,
-   "crc32": "a55d88be"
+   "taille": 6475,
+   "crc": 2440505451,
+   "crc32": "9177286b"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/MAGNEMITE.png",
@@ -6498,9 +6498,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/SHELGON.png",
-   "taille": 19434,
-   "crc": 3850268834,
-   "crc32": "e57e70a2"
+   "taille": 14985,
+   "crc": 3700033482,
+   "crc32": "dc8a07ca"
   },
   {
    "chemin": "Graphics/Characters/Followers shiny/SHINX.png",
@@ -6918,9 +6918,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers/MACHAMP.png",
-   "taille": 20390,
-   "crc": 818061501,
-   "crc32": "30c2a0bd"
+   "taille": 18246,
+   "crc": 2909314775,
+   "crc32": "ad689ed7"
   },
   {
    "chemin": "Graphics/Characters/Followers/MACHOKE.png",
@@ -7182,9 +7182,9 @@
   },
   {
    "chemin": "Graphics/Characters/Followers/SHELGON.png",
-   "taille": 20998,
-   "crc": 2322963285,
-   "crc32": "8a759b55"
+   "taille": 15233,
+   "crc": 2251166956,
+   "crc32": "862e14ec"
   },
   {
    "chemin": "Graphics/Characters/Followers/SHINX.png",
@@ -8898,9 +8898,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/BAGON.png",
-   "taille": 11592,
-   "crc": 3573212001,
-   "crc32": "d4fae361"
+   "taille": 9264,
+   "crc": 2465614154,
+   "crc32": "92f6494a"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/BELDUM.png",
@@ -9270,27 +9270,27 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/MACHAMP.png",
-   "taille": 30460,
-   "crc": 569242984,
-   "crc32": "21edf568"
+   "taille": 27194,
+   "crc": 1363846628,
+   "crc32": "514aa5e4"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/MACHAMP_1.png",
-   "taille": 23571,
-   "crc": 3929345405,
-   "crc32": "ea350d7d"
+   "taille": 39919,
+   "crc": 40581700,
+   "crc32": "026b3a44"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/MACHOKE.png",
-   "taille": 37617,
-   "crc": 1907095871,
-   "crc32": "71abf93f"
+   "taille": 38234,
+   "crc": 848799332,
+   "crc32": "3297a664"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/MACHOP.png",
-   "taille": 16986,
-   "crc": 2775973725,
-   "crc32": "a575ff5d"
+   "taille": 16386,
+   "crc": 2800610909,
+   "crc32": "a6edee5d"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/MAGNEMITE.png",
@@ -9582,15 +9582,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/SALAMENCE.png",
-   "taille": 78404,
-   "crc": 1486572048,
-   "crc32": "589b4a10"
+   "taille": 32646,
+   "crc": 2183130073,
+   "crc32": "821febd9"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/SALAMENCE_1.png",
-   "taille": 18710,
-   "crc": 759108409,
-   "crc32": "2d3f1339"
+   "taille": 95306,
+   "crc": 724021461,
+   "crc32": "2b27b0d5"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/SEVIPER.png",
@@ -9600,9 +9600,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/SHELGON.png",
-   "taille": 12222,
-   "crc": 3369993254,
-   "crc32": "c8de0426"
+   "taille": 18660,
+   "crc": 731147791,
+   "crc32": "2b946e0f"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/SHINX.png",
@@ -9852,9 +9852,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/BAGON.png",
-   "taille": 11667,
-   "crc": 4241713342,
-   "crc32": "fcd368be"
+   "taille": 9419,
+   "crc": 3360439335,
+   "crc32": "c84c3c27"
   },
   {
    "chemin": "Graphics/Pokemon/Back/BELDUM.png",
@@ -10224,15 +10224,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/MACHAMP.png",
-   "taille": 29584,
-   "crc": 651430673,
-   "crc32": "26d40b11"
+   "taille": 27398,
+   "crc": 3883330339,
+   "crc32": "e776eb23"
   },
   {
    "chemin": "Graphics/Pokemon/Back/MACHAMP_1.png",
-   "taille": 22810,
-   "crc": 2250938190,
-   "crc32": "862a974e"
+   "taille": 39777,
+   "crc": 3586358591,
+   "crc32": "d5c37d3f"
   },
   {
    "chemin": "Graphics/Pokemon/Back/MACHOKE.png",
@@ -10536,15 +10536,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/SALAMENCE.png",
-   "taille": 79583,
-   "crc": 708945740,
-   "crc32": "2a41a74c"
+   "taille": 32937,
+   "crc": 876932054,
+   "crc32": "3444ebd6"
   },
   {
    "chemin": "Graphics/Pokemon/Back/SALAMENCE_1.png",
-   "taille": 19012,
-   "crc": 1904407217,
-   "crc32": "7182f2b1"
+   "taille": 100322,
+   "crc": 965456859,
+   "crc32": "398bb3db"
   },
   {
    "chemin": "Graphics/Pokemon/Back/SEVIPER.png",
@@ -10554,9 +10554,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/SHELGON.png",
-   "taille": 12413,
-   "crc": 2436763978,
-   "crc32": "913e114a"
+   "taille": 19201,
+   "crc": 276209616,
+   "crc32": "10769fd0"
   },
   {
    "chemin": "Graphics/Pokemon/Back/SHINX.png",
@@ -11226,27 +11226,27 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/MACHAMP.png",
-   "taille": 31996,
-   "crc": 2982775617,
-   "crc32": "b1c98b41"
+   "taille": 34450,
+   "crc": 4240275334,
+   "crc32": "fcbd7786"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/MACHAMP_1.png",
-   "taille": 28120,
-   "crc": 3944471089,
-   "crc32": "eb1bda31"
+   "taille": 69297,
+   "crc": 1610650173,
+   "crc32": "6000923d"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/MACHOKE.png",
-   "taille": 30585,
-   "crc": 3457559900,
-   "crc32": "ce162d5c"
+   "taille": 30724,
+   "crc": 896394020,
+   "crc32": "356de324"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/MACHOP.png",
-   "taille": 15255,
-   "crc": 168568899,
-   "crc32": "0a0c2843"
+   "taille": 15356,
+   "crc": 2158694393,
+   "crc32": "80ab0ff9"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/MAGNEMITE.png",
@@ -11544,15 +11544,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/SALAMENCE.png",
-   "taille": 85670,
-   "crc": 3397178803,
-   "crc32": "ca7cd5b3"
+   "taille": 27797,
+   "crc": 1342317308,
+   "crc32": "500222fc"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/SALAMENCE_1.png",
-   "taille": 101005,
-   "crc": 513682034,
-   "crc32": "1e9e2a72"
+   "taille": 90188,
+   "crc": 1315698931,
+   "crc32": "4e6bf8f3"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/SEVIPER.png",
@@ -11562,9 +11562,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/SHELGON.png",
-   "taille": 14459,
-   "crc": 2557214260,
-   "crc32": "986bfe34"
+   "taille": 25407,
+   "crc": 2282020485,
+   "crc32": "8804de85"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/SHINX.png",
@@ -12186,15 +12186,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/MACHAMP.png",
-   "taille": 31599,
-   "crc": 1273491498,
-   "crc32": "4be7f02a"
+   "taille": 34297,
+   "crc": 1116236250,
+   "crc32": "428869da"
   },
   {
    "chemin": "Graphics/Pokemon/Front/MACHAMP_1.png",
-   "taille": 26794,
-   "crc": 1914673642,
-   "crc32": "721f99ea"
+   "taille": 67978,
+   "crc": 2130820787,
+   "crc32": "7f01beb3"
   },
   {
    "chemin": "Graphics/Pokemon/Front/MACHOKE.png",
@@ -12498,15 +12498,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/SALAMENCE.png",
-   "taille": 87493,
-   "crc": 593547422,
-   "crc32": "2360d09e"
+   "taille": 27657,
+   "crc": 4098877244,
+   "crc32": "f44fe73c"
   },
   {
    "chemin": "Graphics/Pokemon/Front/SALAMENCE_1.png",
-   "taille": 102254,
-   "crc": 2412767435,
-   "crc32": "8fcfe8cb"
+   "taille": 87122,
+   "crc": 2205400757,
+   "crc32": "8373beb5"
   },
   {
    "chemin": "Graphics/Pokemon/Front/SEVIPER.png",
@@ -12516,9 +12516,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/SHELGON.png",
-   "taille": 15007,
-   "crc": 4238971559,
-   "crc32": "fca992a7"
+   "taille": 25796,
+   "crc": 1990512723,
+   "crc32": "76a4d053"
   },
   {
    "chemin": "Graphics/Pokemon/Front/SHINX.png",
@@ -13074,27 +13074,27 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/MACHAMP.png",
-   "taille": 1296,
-   "crc": 116740484,
-   "crc32": "06f55184"
+   "taille": 3631,
+   "crc": 3446202647,
+   "crc32": "cd68e117"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/MACHAMP_1.png",
-   "taille": 2572,
-   "crc": 2387011434,
-   "crc32": "8e46e76a"
+   "taille": 4121,
+   "crc": 2342161079,
+   "crc32": "8b9a8ab7"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/MACHOKE.png",
-   "taille": 1149,
-   "crc": 2741074800,
-   "crc32": "a3617b70"
+   "taille": 1193,
+   "crc": 1349741653,
+   "crc32": "50736c55"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/MACHOP.png",
-   "taille": 843,
-   "crc": 2351214476,
-   "crc32": "8c24af8c"
+   "taille": 811,
+   "crc": 2672054329,
+   "crc32": "9f445039"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/MAGNEMITE.png",
@@ -13374,9 +13374,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/SALAMENCE_1.png",
-   "taille": 3625,
-   "crc": 2701048557,
-   "crc32": "a0febaed"
+   "taille": 4169,
+   "crc": 3769756376,
+   "crc32": "e0b1ead8"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/SEVIPER.png",
@@ -13386,9 +13386,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/SHELGON.png",
-   "taille": 2554,
-   "crc": 767388838,
-   "crc32": "2dbd6ca6"
+   "taille": 3051,
+   "crc": 3738280925,
+   "crc32": "ded1a3dd"
   },
   {
    "chemin": "Graphics/Pokemon/Icons shiny/SHINX.png",
@@ -13926,15 +13926,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons/MACHAMP.png",
-   "taille": 1365,
-   "crc": 1656156951,
-   "crc32": "62b6f317"
+   "taille": 3450,
+   "crc": 1602208988,
+   "crc32": "5f7fc4dc"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/MACHAMP_1.png",
-   "taille": 2816,
-   "crc": 3673492530,
-   "crc32": "daf50c32"
+   "taille": 3828,
+   "crc": 1757642335,
+   "crc32": "68c37e5f"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/MACHOKE.png",
@@ -14226,9 +14226,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons/SALAMENCE_1.png",
-   "taille": 3681,
-   "crc": 3271467735,
-   "crc32": "c2fea2d7"
+   "taille": 4182,
+   "crc": 731301605,
+   "crc32": "2b96c6e5"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/SEVIPER.png",
@@ -14238,9 +14238,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Icons/SHELGON.png",
-   "taille": 2550,
-   "crc": 3067030271,
-   "crc32": "b6cf2aff"
+   "taille": 3049,
+   "crc": 3270636843,
+   "crc32": "c2f1f52b"
   },
   {
    "chemin": "Graphics/Pokemon/Icons/SHINX.png",
@@ -14898,9 +14898,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 17923,
-   "crc": 3674302738,
-   "crc32": "db016912"
+   "taille": 18001,
+   "crc": 3392811634,
+   "crc32": "ca3a3272"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -14958,9 +14958,9 @@
   },
   {
    "chemin": "PBS/pokemon_metrics.txt",
-   "taille": 124995,
-   "crc": 3864246868,
-   "crc32": "e653ba54"
+   "taille": 124974,
+   "crc": 592768701,
+   "crc32": "2354eebd"
   },
   {
    "chemin": "PBS/pokemon_metrics_fakemon.txt",
@@ -14976,15 +14976,15 @@
   },
   {
    "chemin": "PBS/pokemon_metrics_forms.txt",
-   "taille": 22007,
-   "crc": 2259985651,
-   "crc32": "86b4a4f3"
+   "taille": 21988,
+   "crc": 834061212,
+   "crc32": "31b6c39c"
   },
   {
    "chemin": "PBS/pokemon_metrics_gmax.txt",
-   "taille": 3655,
-   "crc": 2279129774,
-   "crc32": "87d8c2ae"
+   "taille": 3657,
+   "crc": 1995386609,
+   "crc32": "76ef2ef1"
   },
   {
    "chemin": "PBS/regional_dexes.txt",
