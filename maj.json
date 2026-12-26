@@ -1,7 +1,7 @@
 {
- "version": "1.3.11",
- "date": "2026-12-26 14:15",
- "nouveautes": "- Certains Pokémon ont reçu une amélioration graphique.",
+ "version": "1.3.12",
+ "date": "2026-12-26 17:12",
+ "nouveautes": "- Sylphe SARL : Blue peut maintenant méga-évoluer son starter.",
  "encodage": "base64",
  "fichiers": [
   {
@@ -696,9 +696,9 @@
   },
   {
    "chemin": "Data/trainers.dat",
-   "taille": 186658,
-   "crc": 2732445963,
-   "crc32": "a2ddd10b"
+   "taille": 186673,
+   "crc": 2088823792,
+   "crc32": "7c80ebf0"
   },
   {
    "chemin": "Graphics/Animations/a_la_queue_moderne.png",
@@ -14898,9 +14898,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 18001,
-   "crc": 3392811634,
-   "crc32": "ca3a3272"
+   "taille": 18085,
+   "crc": 3707082425,
+   "crc32": "dcf596b9"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -15000,9 +15000,9 @@
   },
   {
    "chemin": "PBS/trainers.txt",
-   "taille": 244765,
-   "crc": 1041721227,
-   "crc32": "3e17678b"
+   "taille": 244822,
+   "crc": 1486171338,
+   "crc32": "58952cca"
   },
   {
    "chemin": "Plugins/999_AWN_Correctifs FR 01/001_Correctifs_FR_01.rb",
