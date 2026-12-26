@@ -1,7 +1,7 @@
 {
- "version": "1.3.12",
- "date": "2026-12-26 17:12",
- "nouveautes": "- Sylphe SARL : Blue peut maintenant méga-évoluer son starter.",
+ "version": "1.3.13",
+ "date": "2026-12-26 17:27",
+ "nouveautes": "- Les dresseurs commencent maintenant le combat avec le bon Pokémon.",
  "encodage": "base64",
  "fichiers": [
   {
@@ -606,9 +606,9 @@
   },
   {
    "chemin": "Data/PluginScripts.rxdata",
-   "taille": 1307797,
-   "crc": 1357352621,
-   "crc32": "50e78ead"
+   "taille": 1307857,
+   "crc": 889859536,
+   "crc32": "350a2dd0"
   },
   {
    "chemin": "Data/Scripts.rxdata",
@@ -14898,9 +14898,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 18085,
-   "crc": 3707082425,
-   "crc32": "dcf596b9"
+   "taille": 18174,
+   "crc": 2519303504,
+   "crc32": "96298550"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -15015,6 +15015,12 @@
    "taille": 28265,
    "crc": 3141752069,
    "crc32": "bb435505"
+  },
+  {
+   "chemin": "Plugins/Advanced AI System/1_Core/0_Settings.rb",
+   "taille": 16554,
+   "crc": 4225125232,
+   "crc32": "fbd64b70"
   },
   {
    "chemin": "Plugins/Advanced AI System/2_Move_Intelligence/Move_Memory.rb",
