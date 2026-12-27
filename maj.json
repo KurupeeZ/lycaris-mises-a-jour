@@ -1,7 +1,7 @@
 {
- "version": "1.4",
- "date": "2026-12-27 01:07",
- "nouveautes": "- Certains Pokémon ont reçu une amélioration graphique.",
+ "version": "1.4.1",
+ "date": "2026-12-27 14:39",
+ "nouveautes": "- Le Pokémon qui te suit ne disparaît plus après un Surf. S'il avait déjà disparu, il revient au chargement de ta partie.\n- Surf est plus fluide.",
  "encodage": "base64",
  "fichiers": [
   {
@@ -606,9 +606,9 @@
   },
   {
    "chemin": "Data/PluginScripts.rxdata",
-   "taille": 1307857,
-   "crc": 889859536,
-   "crc32": "350a2dd0"
+   "taille": 1308832,
+   "crc": 1527238503,
+   "crc32": "5b07cf67"
   },
   {
    "chemin": "Data/Scripts.rxdata",
@@ -14898,9 +14898,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 18249,
-   "crc": 3119277197,
-   "crc32": "b9ec648d"
+   "taille": 18422,
+   "crc": 3961563253,
+   "crc32": "ec20a875"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -15132,15 +15132,27 @@
   },
   {
    "chemin": "Plugins/Following Pokemon EX/Main Module/Event_Sprite Commands.rb",
-   "taille": 8613,
-   "crc": 1604601814,
-   "crc32": "5fa447d6"
+   "taille": 9187,
+   "crc": 1536410818,
+   "crc32": "5b93c4c2"
+  },
+  {
+   "chemin": "Plugins/Following Pokemon EX/New Event Type/Following Event.rb",
+   "taille": 16714,
+   "crc": 2936936119,
+   "crc32": "af0e16b7"
+  },
+  {
+   "chemin": "Plugins/Following Pokemon EX/Script Additions/Field Moves.rb",
+   "taille": 9888,
+   "crc": 713260860,
+   "crc32": "2a837f3c"
   },
   {
    "chemin": "Plugins/Following Pokemon EX/Script Additions/Refresh.rb",
-   "taille": 16459,
-   "crc": 1848461255,
-   "crc32": "6e2d47c7"
+   "taille": 17008,
+   "crc": 576862360,
+   "crc32": "22623898"
   },
   {
    "chemin": "Plugins/Hall de la Fama BW/005_hall_of_fame_gen3.rb",
