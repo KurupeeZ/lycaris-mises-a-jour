@@ -1,7 +1,7 @@
 {
- "version": "1.3.13",
- "date": "2026-12-26 17:27",
- "nouveautes": "- Les dresseurs commencent maintenant le combat avec le bon Pokémon.",
+ "version": "1.4",
+ "date": "2026-12-27 01:07",
+ "nouveautes": "- Certains Pokémon ont reçu une amélioration graphique.",
  "encodage": "base64",
  "fichiers": [
   {
@@ -684,9 +684,9 @@
   },
   {
    "chemin": "Data/species_metrics.dat",
-   "taille": 136988,
-   "crc": 3088073011,
-   "crc32": "b8104133"
+   "taille": 137005,
+   "crc": 223938376,
+   "crc32": "0d590748"
   },
   {
    "chemin": "Data/trainer_types.dat",
@@ -9120,15 +9120,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/GENGAR.png",
-   "taille": 84363,
-   "crc": 4184389305,
-   "crc32": "f968b6b9"
+   "taille": 14640,
+   "crc": 3328822016,
+   "crc32": "c669cb00"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/GENGAR_1.png",
-   "taille": 16189,
-   "crc": 2699144694,
-   "crc32": "a0e1adf6"
+   "taille": 19936,
+   "crc": 3475657171,
+   "crc32": "cf2a51d3"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/GOLBAT.png",
@@ -9222,15 +9222,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/LAPRAS.png",
-   "taille": 23294,
-   "crc": 2119025220,
-   "crc32": "7e4dc244"
+   "taille": 11409,
+   "crc": 3155249507,
+   "crc32": "bc114963"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/LAPRAS_1.png",
-   "taille": 14415,
-   "crc": 1652608542,
-   "crc32": "6280ce1e"
+   "taille": 32862,
+   "crc": 4086265472,
+   "crc32": "f38f7680"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/LOPUNNY.png",
@@ -9534,9 +9534,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/RAICHU.png",
-   "taille": 83864,
-   "crc": 2743631779,
-   "crc32": "a3887fa3"
+   "taille": 83939,
+   "crc": 4084360033,
+   "crc32": "f3726361"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/RAICHU_2.png",
@@ -9552,9 +9552,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/RAICHU_female.png",
-   "taille": 63188,
-   "crc": 886940735,
-   "crc32": "34dda43f"
+   "taille": 83939,
+   "crc": 4084360033,
+   "crc32": "f3726361"
   },
   {
    "chemin": "Graphics/Pokemon/Back shiny/REGICE.png",
@@ -10074,15 +10074,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/GENGAR.png",
-   "taille": 84981,
-   "crc": 2077353500,
-   "crc32": "7bd1e61c"
+   "taille": 15249,
+   "crc": 2913004864,
+   "crc32": "ada0ed40"
   },
   {
    "chemin": "Graphics/Pokemon/Back/GENGAR_1.png",
-   "taille": 16122,
-   "crc": 1676704007,
-   "crc32": "63f07907"
+   "taille": 21056,
+   "crc": 2588201406,
+   "crc32": "9a44d1be"
   },
   {
    "chemin": "Graphics/Pokemon/Back/GOLBAT.png",
@@ -10176,15 +10176,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/LAPRAS.png",
-   "taille": 23287,
-   "crc": 2649565479,
-   "crc32": "9ded2927"
+   "taille": 11391,
+   "crc": 846645206,
+   "crc32": "3276c7d6"
   },
   {
    "chemin": "Graphics/Pokemon/Back/LAPRAS_1.png",
-   "taille": 14133,
-   "crc": 4014597827,
-   "crc32": "ef49e6c3"
+   "taille": 33765,
+   "crc": 3844010677,
+   "crc32": "e51ef2b5"
   },
   {
    "chemin": "Graphics/Pokemon/Back/LOPUNNY.png",
@@ -10488,9 +10488,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/RAICHU.png",
-   "taille": 84781,
-   "crc": 3980181961,
-   "crc32": "ed3cc1c9"
+   "taille": 84698,
+   "crc": 4218865862,
+   "crc32": "fb76c8c6"
   },
   {
    "chemin": "Graphics/Pokemon/Back/RAICHU_2.png",
@@ -10506,9 +10506,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Back/RAICHU_female.png",
-   "taille": 63530,
-   "crc": 3361997781,
-   "crc32": "c86403d5"
+   "taille": 84698,
+   "crc": 4218865862,
+   "crc32": "fb76c8c6"
   },
   {
    "chemin": "Graphics/Pokemon/Back/REGICE.png",
@@ -10950,9 +10950,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/CHARIZARD.png",
-   "taille": 133621,
-   "crc": 210944921,
-   "crc32": "0c92c399"
+   "taille": 44393,
+   "crc": 2027830344,
+   "crc32": "78de3c48"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/CHARIZARD_2.png",
@@ -11178,15 +11178,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/LAPRAS.png",
-   "taille": 25002,
-   "crc": 1279115815,
-   "crc32": "4c3dc227"
+   "taille": 14191,
+   "crc": 1158305135,
+   "crc32": "450a556f"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/LAPRAS_1.png",
-   "taille": 24156,
-   "crc": 3047389760,
-   "crc32": "b5a37a40"
+   "taille": 36264,
+   "crc": 3040312858,
+   "crc32": "b5377e1a"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/LOPUNNY.png",
@@ -11514,9 +11514,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/RAICHU_female.png",
-   "taille": 103888,
-   "crc": 1324590454,
-   "crc32": "4ef3a576"
+   "taille": 59749,
+   "crc": 687178144,
+   "crc32": "28f581a0"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/REGICE.png",
@@ -11706,9 +11706,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/VOLCARTOR.png",
-   "taille": 18639,
-   "crc": 3004390714,
-   "crc32": "b3135d3a"
+   "taille": 20296,
+   "crc": 244509915,
+   "crc32": "0e92ecdb"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/WAILMER.png",
@@ -11910,9 +11910,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/CHARIZARD.png",
-   "taille": 140031,
-   "crc": 2530788998,
-   "crc32": "96d8c686"
+   "taille": 47277,
+   "crc": 1383859086,
+   "crc32": "527c038e"
   },
   {
    "chemin": "Graphics/Pokemon/Front/CHARIZARD_2.png",
@@ -12138,15 +12138,15 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/LAPRAS.png",
-   "taille": 26718,
-   "crc": 974786598,
-   "crc32": "3a1a1026"
+   "taille": 14352,
+   "crc": 163528800,
+   "crc32": "09bf4060"
   },
   {
    "chemin": "Graphics/Pokemon/Front/LAPRAS_1.png",
-   "taille": 25258,
-   "crc": 4219306819,
-   "crc32": "fb7d8343"
+   "taille": 37369,
+   "crc": 2262411250,
+   "crc32": "86d9a7f2"
   },
   {
    "chemin": "Graphics/Pokemon/Front/LOPUNNY.png",
@@ -12468,9 +12468,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/RAICHU_female.png",
-   "taille": 102861,
-   "crc": 2208388390,
-   "crc32": "83a15526"
+   "taille": 59090,
+   "crc": 2900772600,
+   "crc32": "ace646f8"
   },
   {
    "chemin": "Graphics/Pokemon/Front/REGICE.png",
@@ -12660,9 +12660,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/VOLCARTOR.png",
-   "taille": 18822,
-   "crc": 2242794584,
-   "crc32": "85ae5458"
+   "taille": 21137,
+   "crc": 2543913632,
+   "crc32": "97a10aa0"
   },
   {
    "chemin": "Graphics/Pokemon/Front/WAILMER.png",
@@ -14898,9 +14898,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 18174,
-   "crc": 2519303504,
-   "crc32": "96298550"
+   "taille": 18249,
+   "crc": 3119277197,
+   "crc32": "b9ec648d"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -14958,9 +14958,9 @@
   },
   {
    "chemin": "PBS/pokemon_metrics.txt",
-   "taille": 124974,
-   "crc": 592768701,
-   "crc32": "2354eebd"
+   "taille": 124756,
+   "crc": 1580364141,
+   "crc32": "5e32716d"
   },
   {
    "chemin": "PBS/pokemon_metrics_fakemon.txt",
@@ -14971,20 +14971,20 @@
   {
    "chemin": "PBS/pokemon_metrics_female.txt",
    "taille": 1844,
-   "crc": 1040332651,
-   "crc32": "3e02376b"
+   "crc": 1979221188,
+   "crc32": "75f884c4"
   },
   {
    "chemin": "PBS/pokemon_metrics_forms.txt",
-   "taille": 21988,
-   "crc": 834061212,
-   "crc32": "31b6c39c"
+   "taille": 22008,
+   "crc": 292914508,
+   "crc32": "1175854c"
   },
   {
    "chemin": "PBS/pokemon_metrics_gmax.txt",
-   "taille": 3657,
-   "crc": 1995386609,
-   "crc32": "76ef2ef1"
+   "taille": 3698,
+   "crc": 61371024,
+   "crc32": "03a87290"
   },
   {
    "chemin": "PBS/regional_dexes.txt",
