@@ -1,7 +1,7 @@
 {
- "version": "1.4.1",
- "date": "2026-12-27 14:39",
- "nouveautes": "- Le Pokémon qui te suit ne disparaît plus après un Surf. S'il avait déjà disparu, il revient au chargement de ta partie.\n- Surf est plus fluide.",
+ "version": "1.4.2",
+ "date": "2026-12-29 16:57",
+ "nouveautes": "- Ajustement des boss après le 7e badge\n- Trou Noir : précision augmentée à 70 %\n- Corrections après une défaite contre certains boss",
  "encodage": "base64",
  "fichiers": [
   {
@@ -539,10 +539,22 @@
    "crc32": "42427a4b"
   },
   {
+   "chemin": "Data/Map198.rxdata",
+   "taille": 80750,
+   "crc": 156240300,
+   "crc32": "095009ac"
+  },
+  {
    "chemin": "Data/Map199.rxdata",
    "taille": 64432,
    "crc": 1699703562,
    "crc32": "654f6b0a"
+  },
+  {
+   "chemin": "Data/Map201.rxdata",
+   "taille": 43778,
+   "crc": 3919341751,
+   "crc32": "e99c68b7"
   },
   {
    "chemin": "Data/Map202.rxdata",
@@ -606,9 +618,9 @@
   },
   {
    "chemin": "Data/PluginScripts.rxdata",
-   "taille": 1308832,
-   "crc": 1527238503,
-   "crc32": "5b07cf67"
+   "taille": 1309115,
+   "crc": 4164530035,
+   "crc32": "f839af73"
   },
   {
    "chemin": "Data/Scripts.rxdata",
@@ -661,8 +673,8 @@
   {
    "chemin": "Data/moves.dat",
    "taille": 202676,
-   "crc": 742900559,
-   "crc32": "2c47c34f"
+   "crc": 954265771,
+   "crc32": "38e0f0ab"
   },
   {
    "chemin": "Data/player_metadata.dat",
@@ -696,9 +708,9 @@
   },
   {
    "chemin": "Data/trainers.dat",
-   "taille": 186673,
-   "crc": 2088823792,
-   "crc32": "7c80ebf0"
+   "taille": 193320,
+   "crc": 1191236636,
+   "crc32": "4700d41c"
   },
   {
    "chemin": "Graphics/Animations/a_la_queue_moderne.png",
@@ -14898,9 +14910,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 18422,
-   "crc": 3961563253,
-   "crc32": "ec20a875"
+   "taille": 18585,
+   "crc": 588901690,
+   "crc32": "2319ed3a"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -14935,8 +14947,8 @@
   {
    "chemin": "PBS/moves.txt",
    "taille": 270360,
-   "crc": 2320092236,
-   "crc32": "8a49cc4c"
+   "crc": 3369820472,
+   "crc32": "c8db6138"
   },
   {
    "chemin": "PBS/pokemon.txt",
@@ -15000,9 +15012,9 @@
   },
   {
    "chemin": "PBS/trainers.txt",
-   "taille": 244822,
-   "crc": 1486171338,
-   "crc32": "58952cca"
+   "taille": 249945,
+   "crc": 290138319,
+   "crc32": "114b28cf"
   },
   {
    "chemin": "Plugins/999_AWN_Correctifs FR 01/001_Correctifs_FR_01.rb",
@@ -15141,6 +15153,12 @@
    "taille": 16714,
    "crc": 2936936119,
    "crc32": "af0e16b7"
+  },
+  {
+   "chemin": "Plugins/Following Pokemon EX/New Event Type/Misc.rb",
+   "taille": 6581,
+   "crc": 1202326124,
+   "crc32": "47aa0a6c"
   },
   {
    "chemin": "Plugins/Following Pokemon EX/Script Additions/Field Moves.rb",
