@@ -1,7 +1,7 @@
 {
- "version": "1.4.2",
- "date": "2026-12-29 16:57",
- "nouveautes": "- Ajustement des boss après le 7e badge\n- Trou Noir : précision augmentée à 70 %\n- Corrections après une défaite contre certains boss",
+ "version": "1.4.3",
+ "date": "2026-12-29 22:29",
+ "nouveautes": "- Méga-Torterra : dessin de face plus net, en normal et en shiny.",
  "encodage": "base64",
  "fichiers": [
   {
@@ -11658,9 +11658,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/TORTERRA_101.png",
-   "taille": 57869,
-   "crc": 2230786354,
-   "crc32": "84f71932"
+   "taille": 43607,
+   "crc": 1838716480,
+   "crc32": "6d989640"
   },
   {
    "chemin": "Graphics/Pokemon/Front shiny/TOXICROAK_101.png",
@@ -12612,9 +12612,9 @@
   },
   {
    "chemin": "Graphics/Pokemon/Front/TORTERRA_101.png",
-   "taille": 58313,
-   "crc": 3359660067,
-   "crc32": "c8405823"
+   "taille": 43670,
+   "crc": 444629853,
+   "crc32": "1a80835d"
   },
   {
    "chemin": "Graphics/Pokemon/Front/TOXICROAK_101.png",
@@ -14910,9 +14910,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 18585,
-   "crc": 588901690,
-   "crc32": "2319ed3a"
+   "taille": 18670,
+   "crc": 782664893,
+   "crc32": "2ea684bd"
   },
   {
    "chemin": "PBS/abilities.txt",
