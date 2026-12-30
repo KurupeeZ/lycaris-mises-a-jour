@@ -1,7 +1,7 @@
 {
- "version": "1.4.5",
- "date": "2026-12-30 15:56",
- "nouveautes": "- Les boss posent mieux leurs murs, leurs pièges et leurs boosts, selon le Pokémon que tu as sur le terrain.\n- Hache de Pierre et Lune Rouge sont enfin utilisées par les dresseurs.",
+ "version": "1.4.6",
+ "date": "2026-12-30 16:54",
+ "nouveautes": "- Ajustement des événements post-Ligue.",
  "encodage": "base64",
  "fichiers": [
   {
@@ -198,9 +198,9 @@
   },
   {
    "chemin": "Data/Map002.rxdata",
-   "taille": 71088,
-   "crc": 515815875,
-   "crc32": "1ebeb9c3"
+   "taille": 71858,
+   "crc": 259442818,
+   "crc32": "0f76c882"
   },
   {
    "chemin": "Data/Map004.rxdata",
@@ -270,9 +270,9 @@
   },
   {
    "chemin": "Data/Map029.rxdata",
-   "taille": 105975,
-   "crc": 3451426615,
-   "crc32": "cdb89737"
+   "taille": 105973,
+   "crc": 3997396548,
+   "crc32": "ee436e44"
   },
   {
    "chemin": "Data/Map038.rxdata",
@@ -601,8 +601,8 @@
   {
    "chemin": "Data/Map220.rxdata",
    "taille": 21463,
-   "crc": 2200428204,
-   "crc32": "8327deac"
+   "crc": 1921687189,
+   "crc32": "728a9e95"
   },
   {
    "chemin": "Data/MapInfos.rxdata",
@@ -666,9 +666,9 @@
   },
   {
    "chemin": "Data/messages_french_game.dat",
-   "taille": 2405034,
-   "crc": 3325620653,
-   "crc32": "c638f1ad"
+   "taille": 2406245,
+   "crc": 3434299095,
+   "crc32": "ccb33ed7"
   },
   {
    "chemin": "Data/moves.dat",
@@ -14910,9 +14910,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 19085,
-   "crc": 2452099598,
-   "crc32": "9228120e"
+   "taille": 19145,
+   "crc": 3270836489,
+   "crc32": "c2f50109"
   },
   {
    "chemin": "PBS/abilities.txt",
