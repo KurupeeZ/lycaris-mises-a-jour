@@ -1,7 +1,7 @@
 {
- "version": "1.4.4",
- "date": "2026-12-30 12:46",
- "nouveautes": "- Les boss sont bien plus malins, dès la première Arène : ils choisissent mieux leurs attaques et leurs changements de Pokémon, et ne répètent plus la même attaque pour rien.",
+ "version": "1.4.5",
+ "date": "2026-12-30 15:56",
+ "nouveautes": "- Les boss posent mieux leurs murs, leurs pièges et leurs boosts, selon le Pokémon que tu as sur le terrain.\n- Hache de Pierre et Lune Rouge sont enfin utilisées par les dresseurs.",
  "encodage": "base64",
  "fichiers": [
   {
@@ -618,9 +618,9 @@
   },
   {
    "chemin": "Data/PluginScripts.rxdata",
-   "taille": 1317482,
-   "crc": 1990419030,
-   "crc32": "76a36256"
+   "taille": 1319946,
+   "crc": 2118926093,
+   "crc32": "7e4c3f0d"
   },
   {
    "chemin": "Data/Scripts.rxdata",
@@ -14910,9 +14910,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 18876,
-   "crc": 531277136,
-   "crc32": "1faaa550"
+   "taille": 19085,
+   "crc": 2452099598,
+   "crc32": "9228120e"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -15042,9 +15042,9 @@
   },
   {
    "chemin": "Plugins/Advanced AI System/7_Integration/Zz_IA_Boss_Lycaris.rb",
-   "taille": 25914,
-   "crc": 294029700,
-   "crc32": "11868984"
+   "taille": 33745,
+   "crc": 2605063846,
+   "crc32": "9b461ea6"
   },
   {
    "chemin": "Plugins/BW Key Items/BW Key Item.rb",
