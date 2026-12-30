@@ -1,7 +1,7 @@
 {
- "version": "1.4.3",
- "date": "2026-12-29 22:29",
- "nouveautes": "- Méga-Torterra : dessin de face plus net, en normal et en shiny.",
+ "version": "1.4.4",
+ "date": "2026-12-30 12:46",
+ "nouveautes": "- Les boss sont bien plus malins, dès la première Arène : ils choisissent mieux leurs attaques et leurs changements de Pokémon, et ne répètent plus la même attaque pour rien.",
  "encodage": "base64",
  "fichiers": [
   {
@@ -618,9 +618,9 @@
   },
   {
    "chemin": "Data/PluginScripts.rxdata",
-   "taille": 1309115,
-   "crc": 4164530035,
-   "crc32": "f839af73"
+   "taille": 1317482,
+   "crc": 1990419030,
+   "crc32": "76a36256"
   },
   {
    "chemin": "Data/Scripts.rxdata",
@@ -703,8 +703,8 @@
   {
    "chemin": "Data/trainer_types.dat",
    "taille": 19181,
-   "crc": 137990020,
-   "crc32": "08398f84"
+   "crc": 2114761673,
+   "crc32": "7e0cb3c9"
   },
   {
    "chemin": "Data/trainers.dat",
@@ -14910,9 +14910,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 18670,
-   "crc": 782664893,
-   "crc32": "2ea684bd"
+   "taille": 18876,
+   "crc": 531277136,
+   "crc32": "1faaa550"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -15006,9 +15006,9 @@
   },
   {
    "chemin": "PBS/trainer_types.txt",
-   "taille": 28297,
-   "crc": 830671505,
-   "crc32": "31830a91"
+   "taille": 28357,
+   "crc": 3623797490,
+   "crc32": "d7fec2f2"
   },
   {
    "chemin": "PBS/trainers.txt",
@@ -15039,6 +15039,12 @@
    "taille": 11221,
    "crc": 926465993,
    "crc32": "3738bfc9"
+  },
+  {
+   "chemin": "Plugins/Advanced AI System/7_Integration/Zz_IA_Boss_Lycaris.rb",
+   "taille": 25914,
+   "crc": 294029700,
+   "crc32": "11868984"
   },
   {
    "chemin": "Plugins/BW Key Items/BW Key Item.rb",
