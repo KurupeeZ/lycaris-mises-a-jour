@@ -1,7 +1,7 @@
 {
- "version": "1.4.6",
- "date": "2026-12-30 16:54",
- "nouveautes": "- Ajustement des événements post-Ligue.",
+ "version": "1.4.7",
+ "date": "2026-12-30 17:33",
+ "nouveautes": "- Les boss posent leur toile, leurs pièges et leurs murs avant de changer de Pokémon.",
  "encodage": "base64",
  "fichiers": [
   {
@@ -618,9 +618,9 @@
   },
   {
    "chemin": "Data/PluginScripts.rxdata",
-   "taille": 1319946,
-   "crc": 2118926093,
-   "crc32": "7e4c3f0d"
+   "taille": 1320204,
+   "crc": 1864682818,
+   "crc32": "6f24cd42"
   },
   {
    "chemin": "Data/Scripts.rxdata",
@@ -14910,9 +14910,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 19145,
-   "crc": 3270836489,
-   "crc32": "c2f50109"
+   "taille": 19254,
+   "crc": 2433264557,
+   "crc32": "9108abad"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -15042,9 +15042,9 @@
   },
   {
    "chemin": "Plugins/Advanced AI System/7_Integration/Zz_IA_Boss_Lycaris.rb",
-   "taille": 33745,
-   "crc": 2605063846,
-   "crc32": "9b461ea6"
+   "taille": 35288,
+   "crc": 2598683796,
+   "crc32": "9ae4c494"
   },
   {
    "chemin": "Plugins/BW Key Items/BW Key Item.rb",
