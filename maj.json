@@ -1,7 +1,7 @@
 {
- "version": "1.4.7",
- "date": "2026-12-30 17:33",
- "nouveautes": "- Les boss posent leur toile, leurs pièges et leurs murs avant de changer de Pokémon.",
+ "version": "1.4.8",
+ "date": "2026-12-31 11:19",
+ "nouveautes": "- Les boss prévoient mieux tes changements de Pokémon et gardent leurs Pokémon importants pour la suite du combat.\n- Choc Météore, Rayon Spectral et Photo-Geyser ne provoquent plus d'erreur quand il n'y a plus de cible.",
  "encodage": "base64",
  "fichiers": [
   {
@@ -618,9 +618,9 @@
   },
   {
    "chemin": "Data/PluginScripts.rxdata",
-   "taille": 1320204,
-   "crc": 1864682818,
-   "crc32": "6f24cd42"
+   "taille": 1321937,
+   "crc": 3718755039,
+   "crc32": "dda7b2df"
   },
   {
    "chemin": "Data/Scripts.rxdata",
@@ -14910,9 +14910,9 @@
   },
   {
    "chemin": "NOUVEAUTES.txt",
-   "taille": 19254,
-   "crc": 2433264557,
-   "crc32": "9108abad"
+   "taille": 19504,
+   "crc": 873373195,
+   "crc32": "340e9e0b"
   },
   {
    "chemin": "PBS/abilities.txt",
@@ -15042,9 +15042,9 @@
   },
   {
    "chemin": "Plugins/Advanced AI System/7_Integration/Zz_IA_Boss_Lycaris.rb",
-   "taille": 35288,
-   "crc": 2598683796,
-   "crc32": "9ae4c494"
+   "taille": 40203,
+   "crc": 955387961,
+   "crc32": "38f21039"
   },
   {
    "chemin": "Plugins/BW Key Items/BW Key Item.rb",
@@ -15369,6 +15369,12 @@
    "taille": 4614,
    "crc": 1041673860,
    "crc32": "3e16ae84"
+  },
+  {
+   "chemin": "Plugins/Misc Scripts Lycaris/036_Attaque_sans_cible.rb",
+   "taille": 607,
+   "crc": 791628321,
+   "crc32": "2f2f4a21"
   },
   {
    "chemin": "Plugins/Modular UI Scenes/[001] Summary UI/[003] Summary Rewrites.rb",
